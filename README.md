@@ -60,6 +60,17 @@ Projet complet (conception matérielle KiCad, dossier de fabrication DIY/usine, 
 
 ---
 
-## Origine / Crédits
+## Crédits & Projets utilisés
 
-Le firmware dans `firmware/Remora-STM32H7xx-PIO/` est adapté des dépôts open-source [remora-cnc/Remora-STM32H7xx-PIO](https://github.com/remora-cnc/Remora-STM32H7xx-PIO) et [remora-cnc/remora-core](https://github.com/remora-cnc/remora-core).
+Ce projet s'appuie sur les travaux open-source suivants :
+
+| Projet | Lien | Utilisation dans ce dépôt | Licence |
+| :--- | :--- | :--- | :--- |
+| **Remora-STM32H7xx-PIO** (Scott Alford / Remora CNC) | https://github.com/scottalford75/Remora-STM32H7xx-PIO | Base du firmware PlatformIO STM32H7xx et intégration LinuxCNC (`remora-core`, protocole UDP/TFTP) | GPL-3.0 |
+| **WIZnet ioLibrary_Driver** | https://github.com/Wiznet/ioLibrary_Driver | Pilote matériel SPI du contrôleur Ethernet **W5500** (`lib/W5500_Networking/ioLibrary_Driver/`) | MIT / BSD |
+| **WeActStudio MiniSTM32H7xx** | https://github.com/WeActStudio/MiniSTM32H7xx | Documentation matérielle, brochage et références de la carte **WeAct MiniSTM32H743VIT6** | Open-source (WeAct Studio) |
+
+### Modifications apportées par rapport aux dépôts d'origine
+- Adaptation matérielle pour la carte **WeAct Studio MiniSTM32H743VIT6** (HSE 25 MHz, USB CDC, bus SPI2 W5500 à 18,75 MHz) avec deux cibles PlatformIO (`WeAct_H743_ETH` et `WeAct_H743_ETH_TestBench`).
+- Conception complète de la carte Breakout CNC v3.4 sous KiCad (`hardware_Kicad/` + dossier `fab_diy_v3.4/`) avec 4 signaux `ENABLE` séparés (`PE1`, `PB7`, `PA15`, `PC7`).
+- Adaptation du composant LinuxCNC `remora-eth-3.0.c` pour GCC 14 / LinuxCNC 2.9 et script TFTP autonome `upload_config.py`.

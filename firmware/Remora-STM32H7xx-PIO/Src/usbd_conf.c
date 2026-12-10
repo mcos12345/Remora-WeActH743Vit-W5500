@@ -1,7 +1,7 @@
 #ifdef USE_USB_CDC
 
-/* Couche basse du middleware USB Device au-dessus du HAL PCD (STM32H743, OTG_FS).
- * Brochage : PA11 = USB_DM, PA12 = USB_DP (connecteur USB-C de la carte WeAct H743). */
+/* USB Device middleware low-level layer over HAL PCD (STM32H743, OTG_FS).
+ * Pinout: PA11 = USB_DM, PA12 = USB_DP (WeAct H743 onboard USB-C connector). */
 
 #include "stm32h7xx.h"
 #include "stm32h7xx_hal.h"
@@ -14,7 +14,7 @@ PCD_HandleTypeDef hpcd_USB_OTG_FS;
 static USBD_StatusTypeDef USBD_Get_USB_Status(HAL_StatusTypeDef hal_status);
 
 /* ------------------------------------------------------------------ */
-/*  Initialisation matérielle (appelée par HAL_PCD_Init)               */
+/*  Hardware initialization (called by HAL_PCD_Init)                   */
 /* ------------------------------------------------------------------ */
 
 void HAL_PCD_MspInit(PCD_HandleTypeDef *pcdHandle)
@@ -27,8 +27,8 @@ void HAL_PCD_MspInit(PCD_HandleTypeDef *pcdHandle)
     RCC_PeriphCLKInitTypeDef pclk = {0};
     RCC_CRSInitTypeDef crs = {0};
 
-    /* Horloge USB 48 MHz = HSI48, resynchronisé sur les SOF USB par le CRS
-     * (préserve intacte la configuration PLL1/PLL2 480 MHz de Remora). */
+    /* 48 MHz USB clock = HSI48, synchronized to USB SOF via CRS
+     * (keeps Remora's 480 MHz PLL1/PLL2 clock configuration untouched). */
     osc.OscillatorType = RCC_OSCILLATORTYPE_HSI48;
     osc.HSI48State     = RCC_HSI48_ON;
     osc.PLL.PLLState   = RCC_PLL_NONE;
@@ -50,7 +50,7 @@ void HAL_PCD_MspInit(PCD_HandleTypeDef *pcdHandle)
 
     __HAL_RCC_USB2_OTG_FS_CLK_ENABLE();
 
-    /* Clock Recovery System : synchro sur les SOF du port USB2 (= OTG_FS) */
+    /* Clock Recovery System: sync to USB2 (= OTG_FS) SOF packets */
     __HAL_RCC_CRS_CLK_ENABLE();
     crs.Prescaler             = RCC_CRS_SYNC_DIV1;
     crs.Source                = RCC_CRS_SYNC_SOURCE_USB2;
@@ -60,8 +60,8 @@ void HAL_PCD_MspInit(PCD_HandleTypeDef *pcdHandle)
     crs.HSI48CalibrationValue = 32;
     HAL_RCCEx_CRSConfig(&crs);
 
-    /* Priorité strictement inférieure aux timers temps réel (TIM3=1, TIM2=2, TIM4=3),
-     * au DMA SPI2 (4/5), à SPI2 (6) et à SysTick (7) pour ne jamais ajouter de gigue. */
+    /* Priority strictly below realtime timers (TIM3=1, TIM2=2, TIM4=3),
+     * SPI2 DMA (4/5), SPI2 (6), and SysTick (7) to never add step jitter. */
     HAL_NVIC_SetPriority(OTG_FS_IRQn, 8U, 0U);
     HAL_NVIC_EnableIRQ(OTG_FS_IRQn);
   }
@@ -83,7 +83,7 @@ void OTG_FS_IRQHandler(void)
 }
 
 /* ------------------------------------------------------------------ */
-/*  Callbacks HAL PCD -> USBD_LL                                       */
+/*  HAL PCD -> USBD_LL callbacks                                       */
 /* ------------------------------------------------------------------ */
 
 void HAL_PCD_SetupStageCallback(PCD_HandleTypeDef *hpcd)
@@ -143,7 +143,7 @@ void HAL_PCD_DisconnectCallback(PCD_HandleTypeDef *hpcd)
 }
 
 /* ------------------------------------------------------------------ */
-/*  Interface bas niveau du middleware (USBD_LL_*)                     */
+/*  Middleware low-level interface (USBD_LL_*)                         */
 /* ------------------------------------------------------------------ */
 
 USBD_StatusTypeDef USBD_LL_Init(USBD_HandleTypeDef *pdev)
@@ -160,7 +160,7 @@ USBD_StatusTypeDef USBD_LL_Init(USBD_HandleTypeDef *pdev)
   hpcd_USB_OTG_FS.Init.low_power_enable        = DISABLE;
   hpcd_USB_OTG_FS.Init.lpm_enable              = DISABLE;
   hpcd_USB_OTG_FS.Init.battery_charging_enable = DISABLE;
-  hpcd_USB_OTG_FS.Init.vbus_sensing_enable     = DISABLE;   /* VBUS non relié à PA9 */
+  hpcd_USB_OTG_FS.Init.vbus_sensing_enable     = DISABLE;   /* VBUS not wired to PA9 */
   hpcd_USB_OTG_FS.Init.use_dedicated_ep1       = DISABLE;
 
   if (HAL_PCD_Init(&hpcd_USB_OTG_FS) != HAL_OK)
@@ -257,12 +257,12 @@ void USBD_LL_Delay(uint32_t Delay)
 }
 
 /* ------------------------------------------------------------------ */
-/*  Allocation statique pour la classe CDC                             */
+/*  Static allocation for CDC class                                    */
 /* ------------------------------------------------------------------ */
 
 void *USBD_static_malloc(uint32_t size)
 {
-  static uint32_t mem[(sizeof(USBD_CDC_HandleTypeDef) / 4U) + 1U];   /* aligné 32 bits */
+  static uint32_t mem[(sizeof(USBD_CDC_HandleTypeDef) / 4U) + 1U];   /* 32-bit aligned */
   (void)size;
   return mem;
 }

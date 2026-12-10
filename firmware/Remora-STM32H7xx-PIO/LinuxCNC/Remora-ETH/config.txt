@@ -14,14 +14,14 @@
 		{
 			"Thread": "Servo",
 			"Type": "Blink",
-			"Comment": "LED de vie carte WeAct H743 (PE3)",
+			"Comment": "WeAct H743 onboard heartbeat LED (PE3)",
 			"Pin": "PE_3",
 			"Frequency": 2
 		},
 		{
 			"Thread": "Base",
 			"Type": "Stepgen",
-			"Comment": "Joint 0 - Axe X (DM556 via SN74HCT245N U3.2/A0)",
+			"Comment": "Joint 0 - X Axis (DM556 via SN74HCT245N U3.2/A0)",
 			"Joint Number": 0,
 			"Step Pin": "PA_0",
 			"Direction Pin": "PA_4",
@@ -30,7 +30,7 @@
 		{
 			"Thread": "Base",
 			"Type": "Stepgen",
-			"Comment": "Joint 1 - Axe Y1 Gauche (DM556 via SN74HCT245N U3.3/A1)",
+			"Comment": "Joint 1 - Y1 Left Axis (DM556 via SN74HCT245N U3.3/A1)",
 			"Joint Number": 1,
 			"Step Pin": "PA_1",
 			"Direction Pin": "PA_5",
@@ -39,7 +39,7 @@
 		{
 			"Thread": "Base",
 			"Type": "Stepgen",
-			"Comment": "Joint 2 - Axe Z (DM556 via SN74HCT245N U3.4/A2)",
+			"Comment": "Joint 2 - Z Axis (DM556 via SN74HCT245N U3.4/A2)",
 			"Joint Number": 2,
 			"Step Pin": "PA_2",
 			"Direction Pin": "PA_6",
@@ -48,7 +48,7 @@
 		{
 			"Thread": "Base",
 			"Type": "Stepgen",
-			"Comment": "Joint 3 - Axe Y2 Droit (DM556 via SN74HCT245N U3.5/A3)",
+			"Comment": "Joint 3 - Y2 Right Axis (DM556 via SN74HCT245N U3.5/A3)",
 			"Joint Number": 3,
 			"Step Pin": "PA_3",
 			"Direction Pin": "PA_7",
@@ -57,7 +57,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "PWM",
-			"Comment": "Broche 0-10V via RC + LM358 x3 (TIM1_CH1 sur PA8, 20 kHz)",
+			"Comment": "0-10V Spindle via RC + LM358 x3 (TIM1_CH1 on PA8, 20 kHz)",
 			"SP[i]": 0,
 			"PWM Pin": "PA_8",
 			"PWM Max": 256,
@@ -69,7 +69,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Sortie 00 - Spindle Enable (J7)",
+			"Comment": "Output 00 - Spindle Enable (J7)",
 			"Pin": "PC_4",
 			"Mode": "Output",
 			"Data Bit": 0,
@@ -79,7 +79,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Sortie 01 - Spindle Dir (J7)",
+			"Comment": "Output 01 - Spindle Dir (J7)",
 			"Pin": "PB_0",
 			"Mode": "Output",
 			"Data Bit": 1,
@@ -89,7 +89,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Sortie 02 - Coolant Flood M8 (J7)",
+			"Comment": "Output 02 - Coolant Flood M8 (J7)",
 			"Pin": "PE_7",
 			"Mode": "Output",
 			"Data Bit": 2,
@@ -99,7 +99,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 00 - Limite X (PC817C Pull-Up externe)",
+			"Comment": "Input 00 - X Limit (PC817C external pull-up)",
 			"Pin": "PB_12",
 			"Mode": "Input",
 			"Data Bit": 0,
@@ -109,7 +109,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 01 - Limite Y1 (PC817C Pull-Up externe)",
+			"Comment": "Input 01 - Y1 Limit (PC817C external pull-up)",
 			"Pin": "PB_13",
 			"Mode": "Input",
 			"Data Bit": 1,
@@ -119,7 +119,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 02 - Limite Z (PC817C Pull-Up externe)",
+			"Comment": "Input 02 - Z Limit (PC817C external pull-up)",
 			"Pin": "PB_14",
 			"Mode": "Input",
 			"Data Bit": 2,
@@ -129,7 +129,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 03 - Limite Y2 (PC817C Pull-Up externe)",
+			"Comment": "Input 03 - Y2 Limit (PC817C external pull-up)",
 			"Pin": "PB_15",
 			"Mode": "Input",
 			"Data Bit": 3,
@@ -139,7 +139,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 04 - Z-Probe (PC817C Pull-Up externe)",
+			"Comment": "Input 04 - Z-Probe (PC817C external pull-up)",
 			"Pin": "PC_5",
 			"Mode": "Input",
 			"Data Bit": 4,
@@ -149,7 +149,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 05 - Arret Urgence E-Stop (PC817C Pull-Up externe)",
+			"Comment": "Input 05 - Emergency Stop E-Stop (PC817C external pull-up)",
 			"Pin": "PE_9",
 			"Mode": "Input",
 			"Data Bit": 5,
@@ -159,7 +159,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 06 - Feed Hold (PC817C Pull-Up externe)",
+			"Comment": "Input 06 - Feed Hold (PC817C external pull-up)",
 			"Pin": "PE_8",
 			"Mode": "Input",
 			"Data Bit": 6,
@@ -169,7 +169,7 @@
 		{
 			"Thread": "Servo",
 			"Type": "Digital Pin",
-			"Comment": "Entree 07 - Cycle Start (PC817C Pull-Up externe)",
+			"Comment": "Input 07 - Cycle Start (PC817C external pull-up)",
 			"Pin": "PE_15",
 			"Mode": "Input",
 			"Data Bit": 7,

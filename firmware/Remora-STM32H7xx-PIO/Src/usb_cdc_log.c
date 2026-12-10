@@ -5,14 +5,14 @@
 #include <stdbool.h>
 #include <stddef.h>
 
-/* Taille du journal de démarrage rejoué à l'ouverture du terminal (/dev/ttyACM0) */
+/* Boot log buffer size replayed whenever the host opens /dev/ttyACM0 */
 #define USB_BOOT_LOG_SIZE   4096U
 
-/* Tampon circulaire non bloquant (puissance de 2) pour les logs live */
+/* Non-blocking circular ring buffer (power of 2) for live logs */
 #define USB_TX_RING_SIZE    2048U
 #define USB_TX_RING_MASK    (USB_TX_RING_SIZE - 1U)
 
-/* Envoi strictement inférieur à 64 octets (EP Full Speed MPS) pour éviter tout ZLP */
+/* Strictly less than 64 bytes (Full-Speed EP MPS) to avoid ZLP issues */
 #define USB_CDC_MAX_CHUNK   63U
 
 static uint8_t  s_boot_log[USB_BOOT_LOG_SIZE];
@@ -34,7 +34,7 @@ static void ring_push_byte(uint8_t b)
 {
   uint16_t next = (uint16_t)((s_ring_head + 1U) & USB_TX_RING_MASK);
   if (next == s_ring_tail) {
-    /* Non bloquant : si plein, on abandonne l'octet le plus ancien */
+    /* Non-blocking: overwrite the oldest byte when full */
     s_ring_tail = (uint16_t)((s_ring_tail + 1U) & USB_TX_RING_MASK);
   }
   s_tx_ring[s_ring_head] = b;
@@ -85,8 +85,8 @@ void USB_CDC_Poll(void)
   bool ready = (CDC_IsHostReady() != 0U);
 
   if (ready && !s_was_ready) {
-    /* Le PC vient d'ouvrir le port série virtuel (DTR actif) :
-     * on rejoue le journal de démarrage capturé sans jamais bloquer. */
+    /* Host just opened the virtual serial port (DTR asserted):
+     * replay the captured boot log without ever blocking. */
     s_was_ready       = true;
     s_ring_head       = 0U;
     s_ring_tail       = 0U;

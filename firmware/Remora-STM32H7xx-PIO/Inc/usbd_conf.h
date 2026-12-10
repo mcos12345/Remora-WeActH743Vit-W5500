@@ -11,7 +11,7 @@ extern "C" {
 #include <stdlib.h>
 #include <string.h>
 
-/* Configuration du middleware STM32_USB_Device_Library (classe CDC seule) */
+/* STM32_USB_Device_Library middleware configuration (CDC class only) */
 #define USBD_MAX_NUM_INTERFACES        1U
 #define USBD_MAX_NUM_CONFIGURATION     1U
 #define USBD_MAX_STR_DESC_SIZ          512U
@@ -22,17 +22,17 @@ extern "C" {
 #define USBD_CLASS_USER_STRING_DESC    0U
 #define USBD_CLASS_BOS_ENABLED         0U
 
-/* Numéro de l'interface "full speed" (OTG_FS, broches PA11/PA12) */
+/* Full-Speed interface index (OTG_FS, pins PA11/PA12) */
 #define DEVICE_FS                      0
 
-/* Gestion mémoire : allocation statique uniquement */
+/* Memory management: static allocation only */
 #define USBD_malloc         (void *)USBD_static_malloc
 #define USBD_free           USBD_static_free
 #define USBD_memset         memset
 #define USBD_memcpy         memcpy
 #define USBD_Delay          HAL_Delay
 
-/* Traces désactivées */
+/* Debug traces disabled */
 #define USBD_UsrLog(...)    do {} while (0)
 #define USBD_ErrLog(...)    do {} while (0)
 #define USBD_DbgLog(...)    do {} while (0)

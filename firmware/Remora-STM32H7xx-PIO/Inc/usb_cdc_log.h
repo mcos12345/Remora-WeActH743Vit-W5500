@@ -8,24 +8,24 @@ extern "C" {
 #include <stdint.h>
 
 /**
- * @brief Initialise USB OTG_FS CDC (PA11/PA12, HSI48+CRS) et le journal non bloquant.
+ * @brief Initialize USB OTG_FS CDC (PA11/PA12, HSI48+CRS) and the non-blocking log buffer.
  */
 void USB_CDC_Init(void);
 
 /**
- * @brief Ajoute un caractère au buffer circulaire non bloquant et au journal de boot.
- *        Ne bloque jamais le thread temps réel même si le port série PC est fermé.
+ * @brief Append a character to the non-blocking ring buffer and boot log.
+ *        Never blocks the realtime thread even when the host serial port is closed.
  */
 void USB_CDC_PutChar(char c);
 
 /**
- * @brief Pompe de façon non bloquante le journal de boot puis le buffer TX vers USB CDC.
- *        À appeler périodiquement depuis la boucle principale / comms::tasks().
+ * @brief Non-blocking pump that flushes the boot log and live TX ring buffer over USB CDC.
+ *        Call periodically from the main loop / comms::tasks().
  */
 void USB_CDC_Poll(void);
 
 /**
- * @brief Fige l'enregistrement du journal de démarrage (après la phase d'init).
+ * @brief Freeze boot log recording (after the initialization phase).
  */
 void USB_CDC_EndBootLog(void);
 

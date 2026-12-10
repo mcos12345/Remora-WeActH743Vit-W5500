@@ -96,7 +96,7 @@ int main(void)
     uart->init();
 
 #ifdef USE_USB_CDC
-    /* USB CDC virtuel non bloquant sur PA11/PA12 (HSI48+CRS) pour logs PC  */
+    /* Non-blocking virtual USB CDC console on PA11/PA12 (HSI48+CRS) for PC logs */
     USB_CDC_Init();
 #endif
 

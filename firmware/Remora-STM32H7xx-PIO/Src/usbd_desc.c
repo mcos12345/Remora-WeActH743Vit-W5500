@@ -5,8 +5,8 @@
 #include "usbd_conf.h"
 #include "usbd_ctlreq.h"
 
-#define USBD_VID                      0x0483   /* VID STMicroelectronics */
-#define USBD_PID_FS                   0x5740   /* PID Virtual COM Port ST */
+#define USBD_VID                      0x0483   /* STMicroelectronics VID */
+#define USBD_PID_FS                   0x5740   /* ST Virtual COM Port PID */
 #define USBD_LANGID_STRING            1033
 #define USBD_MANUFACTURER_STRING      "Remora CNC / WeAct H743"
 #define USBD_PRODUCT_STRING_FS        "Remora H743 W5500 Diagnostic CDC"
@@ -112,7 +112,7 @@ static uint8_t *FS_SerialStrDescriptor(USBD_SpeedTypeDef speed, uint16_t *length
   (void)speed;
   *length = USB_SIZ_STRING_SERIAL;
 
-  /* Numéro de série dérivé de l'identifiant unique du STM32 */
+  /* Serial number derived from the STM32 unique device ID */
   uint32_t deviceserial0 = HAL_GetUIDw0();
   uint32_t deviceserial1 = HAL_GetUIDw1();
   uint32_t deviceserial2 = HAL_GetUIDw2();

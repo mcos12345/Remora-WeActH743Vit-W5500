@@ -27,13 +27,13 @@ def _wait_ack(sock, expected_block, expected_peer=None):
         opcode, arg = struct.unpack("!HH", pkt[:4])
         if opcode == TFTP_OP_ERROR:
             msg = pkt[4:].split(b"\x00", 1)[0].decode("ascii", errors="replace")
-            raise RuntimeError(f"Erreur TFTP serveur (code {arg}): {msg}")
+            raise RuntimeError(f"TFTP server error (code {arg}): {msg}")
         if opcode == TFTP_OP_ACK and arg == (expected_block & 0xFFFF):
             return addr
 
 
 def tftp_upload_bytes(host, port, remote_name, data, timeout=5.0, retries=5):
-    """Upload raw bytes to a RFC 1350 TFTP server using Python standard library only."""
+    """Upload raw bytes to an RFC 1350 TFTP server using the Python standard library only."""
     wrq = struct.pack("!H", TFTP_OP_WRQ) + remote_name.encode("ascii") + b"\x00octet\x00"
 
     with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as sock:
@@ -48,7 +48,7 @@ def tftp_upload_bytes(host, port, remote_name, data, timeout=5.0, retries=5):
             except socket.timeout:
                 if attempt == retries:
                     raise TimeoutError(
-                        f"Aucune reponse TFTP (WRQ/ACK0) depuis {host}:{port} apres {retries} essais."
+                        f"No TFTP response (WRQ/ACK0) from {host}:{port} after {retries} attempts."
                     )
 
         blocks = [data[i:i + TFTP_BLOCK_SIZE] for i in range(0, len(data), TFTP_BLOCK_SIZE)]
@@ -66,13 +66,13 @@ def tftp_upload_bytes(host, port, remote_name, data, timeout=5.0, retries=5):
                 except socket.timeout:
                     if attempt == retries:
                         raise TimeoutError(
-                            f"Timeout TFTP au bloc {idx}/{len(blocks)} vers {peer[0]}:{peer[1]}."
+                            f"TFTP timeout at block {idx}/{len(blocks)} to {peer[0]}:{peer[1]}."
                         )
 
 
 def main():
     if len(sys.argv) < 2:
-        print(f"Usage: {sys.argv[0]} <config.txt> [ip_carte (defaut 10.10.10.10)] [port (defaut 69)]")
+        print(f"Usage: {sys.argv[0]} <config.txt> [board_ip (default 10.10.10.10)] [port (default 69)]")
         sys.exit(1)
 
     config_path = sys.argv[1]
@@ -82,9 +82,9 @@ def main():
     with open(config_path, "r", encoding="utf-8") as json_file:
         try:
             json.load(json_file)
-            print("JSON valide, preparation de l'envoi TFTP...")
+            print("Valid JSON, preparing TFTP upload...")
         except ValueError as exc:
-            print(f"ERREUR: fichier JSON invalide : {exc}")
+            print(f"ERROR: invalid JSON file: {exc}")
             sys.exit(1)
 
     with open(config_path, "rb") as f:
@@ -93,7 +93,7 @@ def main():
     json_length = len(config)
     length_words = math.ceil(json_length / 4)
     mod = json_length % 4
-    print(f"Taille JSON (octets) = {json_length}, (mots 32-bit) = {length_words}, modulo = {mod}")
+    print(f"JSON size (bytes) = {json_length}, (32-bit words) = {length_words}, mod 4 = {mod}")
 
     if mod > 0:
         config += bytes(4 - mod)
@@ -108,9 +108,9 @@ def main():
 
     payload = bytes(metadata) + config
 
-    print(f"Envoi TFTP vers {target_ip}:{target_port} ({len(payload)} octets) ...")
+    print(f"Uploading over TFTP to {target_ip}:{target_port} ({len(payload)} bytes)...")
     tftp_upload_bytes(target_ip, target_port, "config", payload, timeout=5.0, retries=5)
-    print("Upload termine ! Verifiez le port serie / redemarrez si necessaire.")
+    print("Upload complete! Check serial logs / reboot board if needed.")
 
 
 if __name__ == "__main__":

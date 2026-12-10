@@ -9,17 +9,17 @@ extern "C" {
 
 extern USBD_HandleTypeDef hUsbDeviceFS;
 
-/* Initialise la pile USB et démarre l'énumération (port série virtuel) */
+/* Initialize the USB stack and start enumeration (virtual COM port) */
 void USB_Device_Init(void);
 
-/* 1 si le PC a ouvert le port série (DTR actif) et que l'USB est configuré */
+/* Returns 1 if the host has opened the serial port (DTR asserted) and USB is configured */
 uint8_t CDC_IsHostReady(void);
 
-/* 1 si une émission est encore en cours */
+/* Returns 1 if a USB transmission is currently in progress */
 uint8_t CDC_TxBusy(void);
 
-/* Émission non bloquante : USBD_OK (0) ou USBD_BUSY (1).
- * Le tampon doit rester valide jusqu'à la fin de l'émission. */
+/* Non-blocking transmit: returns USBD_OK (0) or USBD_BUSY (1).
+ * The buffer must remain valid until transmission completes. */
 uint8_t CDC_Transmit_FS(uint8_t *Buf, uint16_t Len);
 
 #ifdef __cplusplus

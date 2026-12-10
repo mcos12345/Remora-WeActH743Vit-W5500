@@ -62,7 +62,9 @@ Stepgen::Stepgen(int32_t _threadFreq, int _jointNumber, const char* _enable, con
       mask(1 << _jointNumber),  // Mask for checking the joint number
       isEnabled(false),
       isForward(false),
-      isStepping(false)
+      isStepping(false),
+      stepStartCycles(0U),
+      minPulseCycles((SystemCoreClock / 1000000UL) * 5UL)
 {
 	usesModulePost = _usesModulePost;
 }
@@ -121,6 +123,19 @@ void Stepgen::makePulses()
     frequencyCommand = *ptrFrequencyCommand;
     DDSaddValue = frequencyCommand * frequencyScale;
 
+    // Update DIR pin ahead of STEP pulse so DM556 >= 5 us DIR setup time is guaranteed
+    bool dirChanged = false;
+    if (DDSaddValue != 0)
+    {
+        bool newForward = (DDSaddValue > 0);
+        if (newForward != isForward)
+        {
+            isForward = newForward;
+            directionPin.set(isForward);
+            dirChanged = true;
+        }
+    }
+
     // Save the current DDS accumulator value and update it
     int32_t stepNow = DDSaccumulator;
     DDSaccumulator += DDSaddValue;
@@ -129,14 +144,20 @@ void Stepgen::makePulses()
     stepNow ^= DDSaccumulator;
     stepNow &= (1L << stepBit);  // Check for the step bit
 
-    // Determine direction based on the sign of DDSaddValue
-    isForward = DDSaddValue > 0;
-
-    // If a step is to be made, set the direction and step pins accordingly
+    // If a step is to be made, set the step pin accordingly
     if (stepNow)
     {
-        directionPin.set(isForward);  // Set direction pin
+#if defined(DWT) && defined(DWT_CTRL_CYCCNTENA_Msk)
+        if (dirChanged && (DWT->CTRL & DWT_CTRL_CYCCNTENA_Msk))
+        {
+            uint32_t dirStart = DWT->CYCCNT;
+            while ((uint32_t)(DWT->CYCCNT - dirStart) < minPulseCycles) {}
+        }
+#endif
         stepPin.set(true);  // Set the step pin
+#if defined(DWT) && defined(DWT_CTRL_CYCCNTENA_Msk)
+        stepStartCycles = DWT->CYCCNT;
+#endif
         rawCount += (isForward ? 1 : -1);  // Update rawCount based on direction
         *ptrFeedback = rawCount;  // Update the feedback with the raw count
         isStepping = true;  // Indicate that stepping is occurring
@@ -150,8 +171,17 @@ void Stepgen::makePulses()
  */
 void Stepgen::stopPulses()
 {
-    stepPin.set(false);  // Reset step pin to low
-    isStepping = false;  // Indicate that stepping has stopped
+    if (isStepping)
+    {
+#if defined(DWT) && defined(DWT_CTRL_CYCCNTENA_Msk)
+        if (DWT->CTRL & DWT_CTRL_CYCCNTENA_Msk)
+        {
+            while ((uint32_t)(DWT->CYCCNT - stepStartCycles) < minPulseCycles) {}
+        }
+#endif
+        stepPin.set(false);  // Reset step pin to low
+        isStepping = false;  // Indicate that stepping has stopped
+    }
 }
 
 /**

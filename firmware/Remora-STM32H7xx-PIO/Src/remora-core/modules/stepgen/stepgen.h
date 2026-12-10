@@ -45,6 +45,8 @@ private:
 	bool isEnabled;                			/**< Flag indicating whether the step generator is enabled */
 	bool isForward;                			/**< Current direction (forward or backward) */
 	bool isStepping;               			/**< Flag indicating whether stepping is occurring */
+	uint32_t stepStartCycles;      			/**< DWT cycle timestamp at STEP rising edge */
+	uint32_t minPulseCycles;       			/**< Minimum STEP pulse width / DIR setup in CPU cycles (5 us) */
 
 	void makePulses();             			/**< Generates step pulses */
 	void stopPulses();             			/**< Stops the pulse generation */

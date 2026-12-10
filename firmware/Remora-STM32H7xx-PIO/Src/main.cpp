@@ -79,6 +79,12 @@ int main(void)
     HAL_Init();
     SystemClock_Config();
 
+    /* Enable Cortex-M7 DWT cycle counter for accurate STEP/DIR pulse timing (DM556 >= 5 us) */
+    CoreDebug->DEMCR |= CoreDebug_DEMCR_TRCENA_Msk;
+    *(volatile uint32_t *)0xE0001FB0UL = 0xC5ACCE55UL; /* DWT_LAR unlock (Cortex-M7) */
+    DWT->CYCCNT = 0UL;
+    DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;
+
     /* Enable instruction cache                                               */
     SCB_InvalidateICache();
     SCB_EnableICache();

@@ -1,0 +1,34 @@
+(footprint "Module_LM2596_Voltmeter_66x36mm"
+	(version 20240108)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Module Abaisseur DC-DC LM2596 3A avec Voltmètre LED Digital — 66x36x14mm — 4 trous M3 entraxe 60.96x31.09mm — Borniers et pastilles VIN/VOUT")
+	(tags "LM2596 Buck Step-Down Voltmeter LED Display 66x36mm Power DC-DC")
+	(attr through_hole)
+	(property "Reference" "MOD_LM2596" (at 0 -21 0) (layer "F.SilkS") (uuid "b20894e4-7d5b-43d2-a720-333013da5e01") (effects (font (size 1.27 1.27) (thickness 0.18))))
+	(property "Value" "LM2596_Buck_Voltmeter" (at 0 21 0) (layer "F.Fab") (uuid "8f7e9712-4c28-44fa-9540-023a4a2ef693") (effects (font (size 1.27 1.27) (thickness 0.18))))
+	(property "Footprint" "WeActStudio:Module_LM2596_Voltmeter_66x36mm" (at 0 0 0) (layer "F.Fab") (uuid "2a5cc3b8-67a6-4444-8bf2-2b62ca70fa51") (effects (font (size 1 1)) (hide yes)))
+	
+	(fp_rect (start -33 -18) (end 33 18) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "24305fcf-52ce-4ff6-8344-93ff29bbef27"))
+	(fp_rect (start -33.5 -18.5) (end 33.5 18.5) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "1ae4fa13-e4d6-4e58-963e-2ae349e54d89"))
+	
+	(fp_text user "LM2596 BUCK (66x36mm)" (at 0 -14 0) (layer "F.SilkS") (uuid "9924c563-fc88-4c29-87c2-a8ce6f43e490") (effects (font (size 1.3 1.3) (thickness 0.18) (bold yes))))
+	(fp_text user "VOLTMETRE LED" (at 0 0 0) (layer "F.SilkS") (uuid "2e259e86-455b-4f59-b1be-5517fa4286eb") (effects (font (size 1.2 1.2) (thickness 0.15))))
+	(fp_rect (start -14 -7) (end 14 7) (stroke (width 0.12) (type solid)) (layer "F.SilkS") (uuid "4f7a26ba-8b20-43a7-8c6e-dcda38e83344"))
+	
+	(fp_text user "VIN+" (at -24 -7.35 0) (layer "F.SilkS") (uuid "e46f6d07-bf30-4e78-be7c-a49ef8f0b78c") (effects (font (size 1.0 1.0) (thickness 0.15))))
+	(fp_text user "VIN-" (at -24 7.35 0) (layer "F.SilkS") (uuid "4045f42c-7b24-4f36-8483-fa4c0ef857eb") (effects (font (size 1.0 1.0) (thickness 0.15))))
+	(fp_text user "VOUT+" (at 23 -7.35 0) (layer "F.SilkS") (uuid "4ff20023-397a-4c2a-89a3-9799424c51ea") (effects (font (size 1.0 1.0) (thickness 0.15))))
+	(fp_text user "VOUT-" (at 23 7.35 0) (layer "F.SilkS") (uuid "479ba0a5-f376-47b2-8414-0498b58405eb") (effects (font (size 1.0 1.0) (thickness 0.15))))
+	
+	(pad "" np_thru_hole circle (at -30.48 -15.54) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "9ebff88b-a796-417a-8b83-d5e1b2123512"))
+	(pad "" np_thru_hole circle (at 30.48 -15.54) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "5f7b88ec-d502-45e3-85b4-d754388e3678"))
+	(pad "" np_thru_hole circle (at -30.48 15.54) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "167ca9f0-2503-4f9e-a89e-4e4eeef20902"))
+	(pad "" np_thru_hole circle (at 30.48 15.54) (size 3.2 3.2) (drill 3.2) (layers "*.Cu" "*.Mask") (uuid "c6204ee1-b76e-4458-ba81-54a73e6da801"))
+	
+	(pad "1" thru_hole rect (at -29.0 -7.35) (size 2.5 2.5) (drill 1.4) (layers "*.Cu" "*.Mask") (uuid "2a60bf65-1d01-4be5-a4b5-5d9c22822a10"))
+	(pad "2" thru_hole circle (at -29.0 7.35) (size 2.5 2.5) (drill 1.4) (layers "*.Cu" "*.Mask") (uuid "4ea76f1c-7f55-46ae-b328-98e945cda778"))
+	(pad "3" thru_hole rect (at 29.0 -7.35) (size 2.5 2.5) (drill 1.4) (layers "*.Cu" "*.Mask") (uuid "1f1f7ef3-547e-4078-abf1-ea8ef960b73c"))
+	(pad "4" thru_hole circle (at 29.0 7.35) (size 2.5 2.5) (drill 1.4) (layers "*.Cu" "*.Mask") (uuid "800b6fb8-9c59-4d69-8041-3b7c25c3fe80"))
+)

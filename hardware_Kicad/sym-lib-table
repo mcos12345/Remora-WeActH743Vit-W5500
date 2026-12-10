@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "WeActStudio") (type "KiCad") (uri "${KIPRJMOD}/WeActStudio_STM32H743.kicad_sym") (options "") (descr "WeAct Studio STM32H743 Mini CoreBoard v1.2"))
+)

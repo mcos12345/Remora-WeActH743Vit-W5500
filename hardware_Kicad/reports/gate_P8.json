@@ -1,0 +1,810 @@
+{
+  "tool": "gate",
+  "version": "0.1",
+  "phase": "P8",
+  "verdict": "INCOMPLETE",
+  "counts": {
+    "checks": 5,
+    "errors_total": 0,
+    "errors_waived": 0,
+    "errors_unwaived": 0,
+    "reviews_open": 42,
+    "incomplete_open": 0,
+    "assumptions_open": 0,
+    "assumptions_due": 0,
+    "checks_missing": 0
+  },
+  "evidence": [
+    {
+      "check": "intent",
+      "tool": "validate_intent",
+      "coverage": "full",
+      "counts": {
+        "block": 0,
+        "review": 0,
+        "incomplete": 0,
+        "info": 0
+      },
+      "findings": []
+    },
+    {
+      "check": "drc",
+      "tool": "kicad-cli",
+      "coverage": "full",
+      "counts": {
+        "block": 0,
+        "review": 39,
+        "incomplete": 0,
+        "info": 0
+      },
+      "findings": [
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'D_DO-41_SOD81_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+          "ref": "035abcca-be9b-442a-a6bc-bb665d71384f",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+          "ref": "1012402c-d8f6-4a5f-8071-f700c21fe72c",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "10fb9ff4-9ee1-4f76-92d5-629ff2424a63",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "12a5eb85-7196-4df1-9b67-eea072bbc728",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+          "ref": "1c4bc958-ce27-416f-8070-cf36bf0dbda4",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+          "ref": "230b68d7-2c59-4514-a62b-84cdad56a2ca",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "283f7a93-87f5-4598-a879-cec4302b0af0",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "2d5c4d65-4804-4203-a05c-e4999c7769b1",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "30f606c2-bcbc-4427-b0d2-dcce8538ce47",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "35202726-230a-4cf7-80d9-f69aa7b38b1f",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "37b8bf8a-d984-4d34-b448-7330fae75734",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "442ff52e-dc28-4c80-afba-b61fcfacd214",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "446044e4-fd7d-4169-a7ee-948b9e537c32",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "4be5f6f0-38ff-4c89-bfb5-0013c1cc0a12",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'Fuse_BelFuse_0ZRE0055FF_L14.0mm_W4.1mm' ne correspond pas à la copie en librairie 'Fuse'",
+          "ref": "50af9832-d930-4112-9a98-5dbfab702ac2",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "5708da2b-ac53-4cf1-a8ed-1b29bed5ee0b",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "6440897f-9ad6-4666-b639-18688da44095",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "6cbc335c-fdce-4832-af3b-0e6681beed79",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "729834b4-0984-4d54-967b-bf7b9e4c73a1",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "7360b43d-1a82-4be4-bf10-e565fde1dc46",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'D_DO-15_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+          "ref": "8efbad24-feb3-4649-a821-8e0d5d2732ea",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "971ba365-6027-49c6-8ab4-2dbb50c18a1d",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+          "ref": "994d52fe-7848-439c-89b9-e09f13a378f2",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "9a185035-ea8f-4452-9964-9b7f8d99a5b5",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "a60c9086-4c73-4cff-be6c-debb5a876b8e",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "b0a5ca78-7cb1-4cea-b889-d7eda191e7c1",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+          "ref": "bc799262-809b-42c2-a641-4b6b4191c5a5",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "c0168bab-1501-4416-91e7-77e21ccaad27",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "c27bb63b-7124-4b50-b8f1-5951a4d5b2f9",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'CP_Radial_D5.0mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+          "ref": "c2b84522-2ff9-4f7a-9244-cba279cb9f3d",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'WeActStudio_STM32H743_Mini_2x22' ne correspond pas à la copie en librairie 'WeActStudio'",
+          "ref": "c738a821-99c6-41c8-acc9-a30fca1b9b14",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+          "ref": "ca7e56f2-1093-4a84-90a2-d601888830e0",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'DIP-8_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+          "ref": "d17c1fd2-36ad-4247-9f81-0c77384e01eb",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'D_DO-15_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+          "ref": "d2f0caac-14d4-4e7d-94c8-83b48a2c99ac",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+          "ref": "d8a84ea3-9bd8-43b9-b2dc-2353655dfdee",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'Module_W5500_Ethernet_55x28mm' ne correspond pas à la copie en librairie 'WeActStudio'",
+          "ref": "e1bef7ba-f14a-4c7a-803e-7420b446daec",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+          "ref": "e94d6b5b-8e1d-41e7-9cf6-5cc11854d2d8",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+          "ref": "fb821826-eb93-454c-8980-d10b7c296b4d",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "DRC_unknown",
+          "effect": "review",
+          "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+          "ref": "ff8c7eb3-b5d8-4fdf-aaf6-3629324b2f4b",
+          "detail": null,
+          "waiver_policy": null
+        }
+      ]
+    },
+    {
+      "check": "erc",
+      "tool": "kicad-erc",
+      "coverage": "full",
+      "counts": {
+        "block": 0,
+        "review": 0,
+        "incomplete": 0,
+        "info": 0
+      },
+      "findings": []
+    },
+    {
+      "check": "overlap",
+      "tool": "pcb_overlap",
+      "coverage": "full",
+      "counts": {
+        "block": 0,
+        "review": 0,
+        "incomplete": 0,
+        "info": 0
+      },
+      "findings": []
+    },
+    {
+      "check": "lint",
+      "tool": "lint_dru",
+      "coverage": "full",
+      "counts": {
+        "block": 0,
+        "review": 3,
+        "incomplete": 0,
+        "info": 0
+      },
+      "findings": [
+        {
+          "code": "L009",
+          "effect": "review",
+          "message": "子树内含未理解节点",
+          "ref": "DIY_Signal_Clearance_0.35mm",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "L009",
+          "effect": "review",
+          "message": "子树内含未理解节点",
+          "ref": "DIY_Min_Track_Width_0.8mm",
+          "detail": null,
+          "waiver_policy": null
+        },
+        {
+          "code": "L009",
+          "effect": "review",
+          "message": "子树内含未理解节点",
+          "ref": "DIY_GND_Isolation_1.0mm",
+          "detail": null,
+          "waiver_policy": null
+        }
+      ]
+    }
+  ],
+  "findings": {
+    "unwaived_blocks": [],
+    "reviews": [
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'D_DO-41_SOD81_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+        "ref": "035abcca-be9b-442a-a6bc-bb665d71384f",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+        "ref": "1012402c-d8f6-4a5f-8071-f700c21fe72c",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "10fb9ff4-9ee1-4f76-92d5-629ff2424a63",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "12a5eb85-7196-4df1-9b67-eea072bbc728",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+        "ref": "1c4bc958-ce27-416f-8070-cf36bf0dbda4",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+        "ref": "230b68d7-2c59-4514-a62b-84cdad56a2ca",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "283f7a93-87f5-4598-a879-cec4302b0af0",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "2d5c4d65-4804-4203-a05c-e4999c7769b1",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "30f606c2-bcbc-4427-b0d2-dcce8538ce47",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "35202726-230a-4cf7-80d9-f69aa7b38b1f",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "37b8bf8a-d984-4d34-b448-7330fae75734",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "442ff52e-dc28-4c80-afba-b61fcfacd214",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "446044e4-fd7d-4169-a7ee-948b9e537c32",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "4be5f6f0-38ff-4c89-bfb5-0013c1cc0a12",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'Fuse_BelFuse_0ZRE0055FF_L14.0mm_W4.1mm' ne correspond pas à la copie en librairie 'Fuse'",
+        "ref": "50af9832-d930-4112-9a98-5dbfab702ac2",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "5708da2b-ac53-4cf1-a8ed-1b29bed5ee0b",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "6440897f-9ad6-4666-b639-18688da44095",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "6cbc335c-fdce-4832-af3b-0e6681beed79",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "729834b4-0984-4d54-967b-bf7b9e4c73a1",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "7360b43d-1a82-4be4-bf10-e565fde1dc46",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'D_DO-15_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+        "ref": "8efbad24-feb3-4649-a821-8e0d5d2732ea",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "971ba365-6027-49c6-8ab4-2dbb50c18a1d",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+        "ref": "994d52fe-7848-439c-89b9-e09f13a378f2",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "9a185035-ea8f-4452-9964-9b7f8d99a5b5",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "a60c9086-4c73-4cff-be6c-debb5a876b8e",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "b0a5ca78-7cb1-4cea-b889-d7eda191e7c1",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+        "ref": "bc799262-809b-42c2-a641-4b6b4191c5a5",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "c0168bab-1501-4416-91e7-77e21ccaad27",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "c27bb63b-7124-4b50-b8f1-5951a4d5b2f9",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'CP_Radial_D5.0mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+        "ref": "c2b84522-2ff9-4f7a-9244-cba279cb9f3d",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'WeActStudio_STM32H743_Mini_2x22' ne correspond pas à la copie en librairie 'WeActStudio'",
+        "ref": "c738a821-99c6-41c8-acc9-a30fca1b9b14",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+        "ref": "ca7e56f2-1093-4a84-90a2-d601888830e0",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'DIP-8_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+        "ref": "d17c1fd2-36ad-4247-9f81-0c77384e01eb",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'D_DO-15_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+        "ref": "d2f0caac-14d4-4e7d-94c8-83b48a2c99ac",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+        "ref": "d8a84ea3-9bd8-43b9-b2dc-2353655dfdee",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'Module_W5500_Ethernet_55x28mm' ne correspond pas à la copie en librairie 'WeActStudio'",
+        "ref": "e1bef7ba-f14a-4c7a-803e-7420b446daec",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+        "ref": "e94d6b5b-8e1d-41e7-9cf6-5cc11854d2d8",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+        "ref": "fb821826-eb93-454c-8980-d10b7c296b4d",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "drc",
+        "code": "DRC_unknown",
+        "effect": "review",
+        "message": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+        "ref": "ff8c7eb3-b5d8-4fdf-aaf6-3629324b2f4b",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "lint",
+        "code": "L009",
+        "effect": "review",
+        "message": "子树内含未理解节点",
+        "ref": "DIY_Signal_Clearance_0.35mm",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "lint",
+        "code": "L009",
+        "effect": "review",
+        "message": "子树内含未理解节点",
+        "ref": "DIY_Min_Track_Width_0.8mm",
+        "detail": null,
+        "waiver_policy": null
+      },
+      {
+        "check": "lint",
+        "code": "L009",
+        "effect": "review",
+        "message": "子树内含未理解节点",
+        "ref": "DIY_GND_Isolation_1.0mm",
+        "detail": null,
+        "waiver_policy": null
+      }
+    ],
+    "incomplete": []
+  },
+  "waivers_applied": [],
+  "waivers_rejected": [],
+  "assumptions_open": [],
+  "assumptions_due": [],
+  "assumptions_invalid": [],
+  "missing_checks": [],
+  "reasons": [
+    "42 条 finding 待复核"
+  ]
+}

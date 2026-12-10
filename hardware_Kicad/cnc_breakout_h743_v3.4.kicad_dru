@@ -1,0 +1,17 @@
+(version 1)
+
+(rule "DIY_Signal_Clearance_0.35mm"
+  (priority 1)
+  (constraint clearance (min 0.35mm))
+)
+
+(rule "DIY_Min_Track_Width_0.6mm"
+  (priority 10)
+  (constraint track_width (min 0.6mm))
+)
+
+(rule "DIY_GND_Isolation_1.0mm"
+  (priority 100)
+  (condition "A.NetName == 'GND' || B.NetName == 'GND'")
+  (constraint clearance (min 1.0mm))
+)

@@ -1,0 +1,623 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-09T00:33:25",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "cnc_breakout_h743_v3.4.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "L’empreinte 'D_DO-41_SOD81_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D4",
+                    "pos": {
+                        "x": 104.0,
+                        "y": 131.0
+                    },
+                    "uuid": "035abcca-be9b-442a-a6bc-bb665d71384f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C17",
+                    "pos": {
+                        "x": 138.0,
+                        "y": 121.0
+                    },
+                    "uuid": "1012402c-d8f6-4a5f-8071-f700c21fe72c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP7",
+                    "pos": {
+                        "x": 170.0,
+                        "y": 131.0
+                    },
+                    "uuid": "10fb9ff4-9ee1-4f76-92d5-629ff2424a63"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP5",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 127.0
+                    },
+                    "uuid": "12a5eb85-7196-4df1-9b67-eea072bbc728"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C16",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 121.0
+                    },
+                    "uuid": "1c4bc958-ce27-416f-8070-cf36bf0dbda4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J18",
+                    "pos": {
+                        "x": 189.0,
+                        "y": 129.0
+                    },
+                    "uuid": "230b68d7-2c59-4514-a62b-84cdad56a2ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP2",
+                    "pos": {
+                        "x": 50.0,
+                        "y": 131.0
+                    },
+                    "uuid": "283f7a93-87f5-4598-a879-cec4302b0af0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R33",
+                    "pos": {
+                        "x": 169.0,
+                        "y": 120.0
+                    },
+                    "uuid": "2d5c4d65-4804-4203-a05c-e4999c7769b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R47",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 126.0
+                    },
+                    "uuid": "30f606c2-bcbc-4427-b0d2-dcce8538ce47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R42",
+                    "pos": {
+                        "x": 90.0,
+                        "y": 132.0
+                    },
+                    "uuid": "35202726-230a-4cf7-80d9-f69aa7b38b1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R37",
+                    "pos": {
+                        "x": 53.0,
+                        "y": 120.0
+                    },
+                    "uuid": "37b8bf8a-d984-4d34-b448-7330fae75734"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R45",
+                    "pos": {
+                        "x": 123.0,
+                        "y": 132.0
+                    },
+                    "uuid": "442ff52e-dc28-4c80-afba-b61fcfacd214"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R35",
+                    "pos": {
+                        "x": 24.0,
+                        "y": 126.0
+                    },
+                    "uuid": "446044e4-fd7d-4169-a7ee-948b9e537c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R44",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 126.0
+                    },
+                    "uuid": "4be5f6f0-38ff-4c89-bfb5-0013c1cc0a12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'Fuse_BelFuse_0ZRE0055FF_L14.0mm_W4.1mm' ne correspond pas à la copie en librairie 'Fuse'",
+            "items": [
+                {
+                    "description": "Empreinte F1",
+                    "pos": {
+                        "x": 44.0,
+                        "y": 126.0
+                    },
+                    "uuid": "50af9832-d930-4112-9a98-5dbfab702ac2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R36",
+                    "pos": {
+                        "x": 26.0,
+                        "y": 132.0
+                    },
+                    "uuid": "5708da2b-ac53-4cf1-a8ed-1b29bed5ee0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP1",
+                    "pos": {
+                        "x": 39.0,
+                        "y": 131.0
+                    },
+                    "uuid": "6440897f-9ad6-4666-b639-18688da44095"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP3",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 127.0
+                    },
+                    "uuid": "6cbc335c-fdce-4832-af3b-0e6681beed79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R39",
+                    "pos": {
+                        "x": 57.0,
+                        "y": 132.0
+                    },
+                    "uuid": "729834b4-0984-4d54-967b-bf7b9e4c73a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R43",
+                    "pos": {
+                        "x": 119.0,
+                        "y": 120.0
+                    },
+                    "uuid": "7360b43d-1a82-4be4-bf10-e565fde1dc46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'D_DO-15_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D3",
+                    "pos": {
+                        "x": 71.0,
+                        "y": 131.0
+                    },
+                    "uuid": "8efbad24-feb3-4649-a821-8e0d5d2732ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R38",
+                    "pos": {
+                        "x": 55.0,
+                        "y": 126.0
+                    },
+                    "uuid": "971ba365-6027-49c6-8ab4-2dbb50c18a1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D2",
+                    "pos": {
+                        "x": 47.0,
+                        "y": 32.0
+                    },
+                    "uuid": "994d52fe-7848-439c-89b9-e09f13a378f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R34",
+                    "pos": {
+                        "x": 22.0,
+                        "y": 120.0
+                    },
+                    "uuid": "9a185035-ea8f-4452-9964-9b7f8d99a5b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R40",
+                    "pos": {
+                        "x": 86.0,
+                        "y": 120.0
+                    },
+                    "uuid": "a60c9086-4c73-4cff-be6c-debb5a876b8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R41",
+                    "pos": {
+                        "x": 88.0,
+                        "y": 126.0
+                    },
+                    "uuid": "b0a5ca78-7cb1-4cea-b889-d7eda191e7c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Empreinte U3",
+                    "pos": {
+                        "x": 154.0,
+                        "y": 106.0
+                    },
+                    "uuid": "bc799262-809b-42c2-a641-4b6b4191c5a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP6",
+                    "pos": {
+                        "x": 143.0,
+                        "y": 131.0
+                    },
+                    "uuid": "c0168bab-1501-4416-91e7-77e21ccaad27"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R48",
+                    "pos": {
+                        "x": 156.0,
+                        "y": 132.0
+                    },
+                    "uuid": "c27bb63b-7124-4b50-b8f1-5951a4d5b2f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D5.0mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C6",
+                    "pos": {
+                        "x": 148.0,
+                        "y": 66.0
+                    },
+                    "uuid": "c2b84522-2ff9-4f7a-9244-cba279cb9f3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'WeActStudio_STM32H743_Mini_2x22' ne correspond pas à la copie en librairie 'WeActStudio'",
+            "items": [
+                {
+                    "description": "Empreinte U1",
+                    "pos": {
+                        "x": 76.0,
+                        "y": 20.0
+                    },
+                    "uuid": "c738a821-99c6-41c8-acc9-a30fca1b9b14"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C15",
+                    "pos": {
+                        "x": 72.0,
+                        "y": 121.0
+                    },
+                    "uuid": "ca7e56f2-1093-4a84-90a2-d601888830e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'DIP-8_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Empreinte U4",
+                    "pos": {
+                        "x": 160.0,
+                        "y": 67.0
+                    },
+                    "uuid": "d17c1fd2-36ad-4247-9f81-0c77384e01eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'D_DO-15_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D5",
+                    "pos": {
+                        "x": 192.5,
+                        "y": 82.5
+                    },
+                    "uuid": "d2f0caac-14d4-4e7d-94c8-83b48a2c99ac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Empreinte U2",
+                    "pos": {
+                        "x": 94.0,
+                        "y": 106.0
+                    },
+                    "uuid": "d8a84ea3-9bd8-43b9-b2dc-2353655dfdee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'Module_W5500_Ethernet_55x28mm' ne correspond pas à la copie en librairie 'WeActStudio'",
+            "items": [
+                {
+                    "description": "Empreinte J8",
+                    "pos": {
+                        "x": 142.0,
+                        "y": 18.0
+                    },
+                    "uuid": "e1bef7ba-f14a-4c7a-803e-7420b446daec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R46",
+                    "pos": {
+                        "x": 152.0,
+                        "y": 120.0
+                    },
+                    "uuid": "e94d6b5b-8e1d-41e7-9cf6-5cc11854d2d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D1",
+                    "pos": {
+                        "x": 37.0,
+                        "y": 32.0
+                    },
+                    "uuid": "fb821826-eb93-454c-8980-d10b7c296b4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP4",
+                    "pos": {
+                        "x": 79.0,
+                        "y": 127.0
+                    },
+                    "uuid": "ff8c7eb3-b5d8-4fdf-aaf6-3629324b2f4b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

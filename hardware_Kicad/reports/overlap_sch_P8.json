@@ -1,0 +1,59 @@
+{
+  "tool": "pcb_overlap",
+  "version": "0.1",
+  "inputs": [
+    "c:\\Users\\rachi\\Desktop\\rachid\\v3.4\\cnc_breakout_h743_v3.4.kicad_sch"
+  ],
+  "checks": [
+    {
+      "kind": "schematic",
+      "stats": {
+        "sheets": 8,
+        "symbols": 191,
+        "resolved": 189,
+        "unresolved": 2,
+        "no_geometry": 1
+      }
+    }
+  ],
+  "findings": [
+    {
+      "kind": "unresolved_symbol",
+      "severity": "warning",
+      "ref_a": "U1",
+      "ref_b": "WeActStudio:WeActStudio_STM32H743",
+      "area_mm2": 0.0,
+      "penetration_mm": 0.0,
+      "distance_mm": 0.0,
+      "where": "cnc_breakout_weact_stm32h743_—_grblhal.kicad_sch",
+      "detail": "符号库未解析，未参与几何判定",
+      "confidence": "none",
+      "geometry": "none",
+      "gate_effect": "incomplete"
+    },
+    {
+      "kind": "unresolved_symbol",
+      "severity": "warning",
+      "ref_a": "U4",
+      "ref_b": "WeActStudio:LM358",
+      "area_mm2": 0.0,
+      "penetration_mm": 0.0,
+      "distance_mm": 0.0,
+      "where": "j_—_options_ox_cnc.kicad_sch",
+      "detail": "符号库未解析，未参与几何判定",
+      "confidence": "none",
+      "geometry": "none",
+      "gate_effect": "incomplete"
+    }
+  ],
+  "summary": {
+    "blocks": 0,
+    "reviews": 0,
+    "incomplete": 2,
+    "touches": 0,
+    "overlaps": 0,
+    "pad_overlaps": 0,
+    "unresolved": 2,
+    "verdict": "INCOMPLETE"
+  }
+}

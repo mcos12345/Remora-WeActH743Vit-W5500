@@ -1,0 +1,20 @@
+{
+    "name": "w5500_networking",
+    "version": "1.0.0",
+    "build": {
+        "flags": [
+            "-I ./arch",
+            "-I ./ioLibrary_Driver/Ethernet",
+            "-I ./lwip/src/include",
+            "-I ../../Inc"
+        ],
+        "srcFilter": [
+            "+<arch/*.c>",
+            "+<ioLibrary_Driver/Ethernet/*.c>",
+            "+<ioLibrary_Driver/Ethernet/W5500/*.c>",
+            "+<lwip/src/core/*.c>",
+            "+<lwip/src/core/ipv4/*.c>",
+            "+<lwip/src/netif/ethernet.c>"
+        ]
+    }
+}

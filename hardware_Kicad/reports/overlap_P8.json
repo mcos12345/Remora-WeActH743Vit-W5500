@@ -1,0 +1,29 @@
+{
+  "tool": "pcb_overlap",
+  "version": "0.1",
+  "inputs": [
+    "c:\\Users\\rachi\\Desktop\\rachid\\v3.4\\cnc_breakout_h743_v3.4.kicad_pcb"
+  ],
+  "checks": [
+    {
+      "kind": "pcb",
+      "stats": {
+        "footprints": 100,
+        "missing_courtyard": 0,
+        "hull_fallback": 0,
+        "pads": 353
+      }
+    }
+  ],
+  "findings": [],
+  "summary": {
+    "blocks": 0,
+    "reviews": 0,
+    "incomplete": 0,
+    "touches": 0,
+    "overlaps": 0,
+    "pad_overlaps": 0,
+    "unresolved": 0,
+    "verdict": "PASS"
+  }
+}

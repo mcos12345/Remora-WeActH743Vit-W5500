@@ -1,0 +1,112 @@
+# ==============================================================================
+# Fichier HAL pour CNC Breakout STM32H743 v3.4 + Remora Ethernet (W5500)
+# Cinematique : Portique 4 moteurs (X = joint 0, Y1 = joint 1, Z = joint 2, Y2 = joint 3)
+# Boucle ouverte Step/Dir (sans encodeurs AS5045B) + Broche 0-10V (PWM PA8)
+# ==============================================================================
+
+loadrt [KINS]KINEMATICS
+loadrt [EMCMOT]EMCMOT base_period_nsec=[EMCMOT]BASE_PERIOD servo_period_nsec=[EMCMOT]SERVO_PERIOD num_joints=[KINS]JOINTS
+
+# Composant temps reel Remora Ethernet (frequence PRU = 40 kHz)
+loadrt remora-eth-3.0 PRU_base_freq=[PRU]BASE_FREQ
+
+# Fonctions d'E-Stop et de mise a l'echelle broche 0-10V
+loadrt estop_latch
+loadrt and2 count=1
+loadrt scale count=1
+
+# Ajout des fonctions dans servo-thread (1 kHz)
+addf remora.read         servo-thread
+addf motion-command-handler servo-thread
+addf motion-controller   servo-thread
+addf remora.update-freq  servo-thread
+addf scale.0             servo-thread
+addf estop-latch.0       servo-thread
+addf and2.0              servo-thread
+addf remora.write        servo-thread
+
+# ==============================================================================
+# COMMUNICATION REMORA & ARRET D'URGENCE (E-STOP SUR PE9 -> remora.input.05)
+# PC817C : entree active a l'etat BAS (opto alimente = 0 sur MCU = input.XX.not = 1)
+# Cablage securite (NC) : boucle 24V fermee = OK (input.05 = 0), ouverte = E-Stop (input.05 = 1)
+# ==============================================================================
+net estop-ext-fault     <= remora.input.05              => estop-latch.0.fault-in
+net estop-loopin        <= iocontrol.0.user-enable-out  => estop-latch.0.ok-in
+net estop-reset         <= iocontrol.0.user-request-enable => estop-latch.0.reset
+
+net remora-status       <= remora.status                => and2.0.in1
+net estop-latch-ok      <= estop-latch.0.ok-out         => and2.0.in0
+net emc-enable          <= and2.0.out                   => iocontrol.0.emc-enable-in
+
+net estop-loopin        => remora.enable
+net estop-reset         => remora.reset
+
+# ==============================================================================
+# JOINTS 0..3 : X, Y1 (Gauche), Z, Y2 (Droit)
+# ==============================================================================
+
+# --- Joint 0 : X (STEP=PA0, DIR=PA4, ENA=PE1) ---
+setp remora.joint.0.scale    [JOINT_0]SCALE
+setp remora.joint.0.maxaccel [JOINT_0]STEPGEN_MAXACCEL
+net j0-pos-cmd <= joint.0.motor-pos-cmd  => remora.joint.0.pos-cmd
+net j0-pos-fb  <= remora.joint.0.pos-fb   => joint.0.motor-pos-fb
+net j0-enable  <= joint.0.amp-enable-out => remora.joint.0.enable
+
+# --- Joint 1 : Y1 Gauche (STEP=PA1, DIR=PA5, ENA=PB7) ---
+setp remora.joint.1.scale    [JOINT_1]SCALE
+setp remora.joint.1.maxaccel [JOINT_1]STEPGEN_MAXACCEL
+net j1-pos-cmd <= joint.1.motor-pos-cmd  => remora.joint.1.pos-cmd
+net j1-pos-fb  <= remora.joint.1.pos-fb   => joint.1.motor-pos-fb
+net j1-enable  <= joint.1.amp-enable-out => remora.joint.1.enable
+
+# --- Joint 2 : Z (STEP=PA2, DIR=PA6, ENA=PA15) ---
+setp remora.joint.2.scale    [JOINT_2]SCALE
+setp remora.joint.2.maxaccel [JOINT_2]STEPGEN_MAXACCEL
+net j2-pos-cmd <= joint.2.motor-pos-cmd  => remora.joint.2.pos-cmd
+net j2-pos-fb  <= remora.joint.2.pos-fb   => joint.2.motor-pos-fb
+net j2-enable  <= joint.2.amp-enable-out => remora.joint.2.enable
+
+# --- Joint 3 : Y2 Droit (STEP=PA3, DIR=PA7, ENA=PC7) ---
+setp remora.joint.3.scale    [JOINT_3]SCALE
+setp remora.joint.3.maxaccel [JOINT_3]STEPGEN_MAXACCEL
+net j3-pos-cmd <= joint.3.motor-pos-cmd  => remora.joint.3.pos-cmd
+net j3-pos-fb  <= remora.joint.3.pos-fb   => joint.3.motor-pos-fb
+net j3-enable  <= joint.3.amp-enable-out => remora.joint.3.enable
+
+# ==============================================================================
+# ENTREES OPTO-ISOLEES (PC817C : .not = 1 quand le capteur commute a la masse/opto ON)
+# Remarque : si vos fins de course sont cables en NF (NC), remplacez .not par l'entree directe
+# ==============================================================================
+net x-home-lim   <= remora.input.00.not => joint.0.home-sw-in joint.0.neg-lim-sw-in joint.0.pos-lim-sw-in
+net y1-home-lim  <= remora.input.01.not => joint.1.home-sw-in joint.1.neg-lim-sw-in joint.1.pos-lim-sw-in
+net z-home-lim   <= remora.input.02.not => joint.2.home-sw-in joint.2.pos-lim-sw-in
+net y2-home-lim  <= remora.input.03.not => joint.3.home-sw-in joint.3.neg-lim-sw-in joint.3.pos-lim-sw-in
+
+# Palpeur Z (PC5 -> input.04.not)
+net z-probe      <= remora.input.04.not => motion.probe-input
+
+# Pause avance Feed Hold (PE8 -> input.06.not)
+net feed-hold-in <= remora.input.06.not => motion.feed-hold
+
+# Cycle Start (PE15 -> input.07.not)
+# net cycle-start-in <= remora.input.07.not => halui.program.run
+
+# ==============================================================================
+# BROCHE 0-10V (PA8 TIM1_CH1 via LM358 x3) & SORTIES AUXILIAIRES
+# Echelle PWM_SCALE = 100.0 / MAX_RPM (ex: 0.00416667 pour 24000 RPM => 100% = 10V)
+# ==============================================================================
+setp scale.0.gain   [SPINDLE_0]PWM_SCALE
+setp scale.0.offset 0.0
+
+net spindle-speed-abs <= spindle.0.speed-out-abs => scale.0.in
+net spindle-pwm-pct   <= scale.0.out             => remora.SP.0
+net spindle-enable    <= spindle.0.on            => remora.output.00
+net spindle-rev       <= spindle.0.reverse       => remora.output.01
+
+# Arrosage / Aspiration M8-M9 (PE7 -> output.02)
+net coolant-flood     <= iocontrol.0.coolant-flood => remora.output.02
+
+# Boucle outil manuelle (LinuxCNC standart)
+net tool-change       <= iocontrol.0.tool-change     => iocontrol.0.tool-changed
+net tool-prep-number  <= iocontrol.0.tool-prep-number
+net tool-prepare      <= iocontrol.0.tool-prepare    => iocontrol.0.tool-prepared

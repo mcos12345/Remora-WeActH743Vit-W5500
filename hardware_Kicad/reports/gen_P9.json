@@ -1,0 +1,548 @@
+{
+  "tool": "gen_dru",
+  "version": "0.1",
+  "intent": "c:\\Users\\rachi\\Desktop\\rachid\\v3.4\\design-intent.json",
+  "validation": {
+    "verdict": "PASS",
+    "issues": []
+  },
+  "status": "PROPOSAL",
+  "applicable": true,
+  "lint_ok": true,
+  "reasons": [],
+  "rules": [
+    {
+      "requirement": "edge_clearance",
+      "rule": "auto:edge_clearance",
+      "constraint": "edge_clearance",
+      "level": "MUST",
+      "severity": "error",
+      "values": {
+        "min": 0.5
+      },
+      "formatted": {
+        "min": "0.5mm"
+      },
+      "basis": [
+        "C-001"
+      ],
+      "sources": [
+        "S-001"
+      ],
+      "text": "(rule \"auto:edge_clearance\"\n  (constraint edge_clearance (min 0.5mm)))"
+    },
+    {
+      "requirement": "min_clearance",
+      "rule": "auto:min_clearance",
+      "constraint": "clearance",
+      "level": "MUST",
+      "severity": "error",
+      "values": {
+        "min": 0.35
+      },
+      "formatted": {
+        "min": "0.35mm"
+      },
+      "basis": [
+        "C-001"
+      ],
+      "sources": [
+        "S-001"
+      ],
+      "text": "(rule \"auto:min_clearance\"\n  (constraint clearance (min 0.35mm)))"
+    },
+    {
+      "requirement": "min_track",
+      "rule": "auto:min_track",
+      "constraint": "track_width",
+      "level": "MUST",
+      "severity": "error",
+      "values": {
+        "min": 0.8
+      },
+      "formatted": {
+        "min": "0.8mm"
+      },
+      "basis": [
+        "C-001"
+      ],
+      "sources": [
+        "S-001"
+      ],
+      "text": "(rule \"auto:min_track\"\n  (constraint track_width (min 0.8mm)))"
+    },
+    {
+      "requirement": "min_via_diameter",
+      "rule": "auto:min_via_diameter",
+      "constraint": "via_diameter",
+      "level": "MUST",
+      "severity": "error",
+      "values": {
+        "min": 1.6
+      },
+      "formatted": {
+        "min": "1.6mm"
+      },
+      "basis": [
+        "C-001"
+      ],
+      "sources": [
+        "S-001"
+      ],
+      "text": "(rule \"auto:min_via_diameter\"\n  (constraint via_diameter (min 1.6mm)))"
+    },
+    {
+      "requirement": "min_via_drill",
+      "rule": "auto:min_via_drill",
+      "constraint": "hole_size",
+      "level": "MUST",
+      "severity": "error",
+      "values": {
+        "min": 0.8
+      },
+      "formatted": {
+        "min": "0.8mm"
+      },
+      "basis": [
+        "C-001"
+      ],
+      "sources": [
+        "S-001"
+      ],
+      "text": "(rule \"auto:min_via_drill\"\n  (constraint hole_size (min 0.8mm)))"
+    }
+  ],
+  "unsupported": [],
+  "coverage": {
+    "requirements": 5,
+    "generated": 5,
+    "conflict": 0,
+    "unresolved": 0,
+    "unsupported": 0,
+    "complete": true
+  },
+  "proposal": "# generated from cnc_breakout_h743_v3.4 revision 4 — PROPOSAL, not applied\n(version 1)\n\n(rule \"auto:edge_clearance\"\n  (constraint edge_clearance (min 0.5mm)))\n\n(rule \"auto:min_clearance\"\n  (constraint clearance (min 0.35mm)))\n\n(rule \"auto:min_track\"\n  (constraint track_width (min 0.8mm)))\n\n(rule \"auto:min_via_diameter\"\n  (constraint via_diameter (min 1.6mm)))\n\n(rule \"auto:min_via_drill\"\n  (constraint hole_size (min 0.8mm)))\n",
+  "ast": {
+    "kind": "document",
+    "line": 1,
+    "col": 1,
+    "offset": 0,
+    "tag": "document",
+    "known": true,
+    "items": [
+      {
+        "kind": "list",
+        "line": 2,
+        "col": 1,
+        "offset": 75,
+        "tag": "version",
+        "known": true,
+        "items": [
+          {
+            "kind": "atom",
+            "line": 2,
+            "col": 2,
+            "offset": 76,
+            "value": "version"
+          },
+          {
+            "kind": "atom",
+            "line": 2,
+            "col": 10,
+            "offset": 84,
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "kind": "list",
+        "line": 4,
+        "col": 1,
+        "offset": 88,
+        "tag": "rule",
+        "known": true,
+        "name": "auto:edge_clearance",
+        "items": [
+          {
+            "kind": "atom",
+            "line": 4,
+            "col": 2,
+            "offset": 89,
+            "value": "rule"
+          },
+          {
+            "kind": "string",
+            "line": 4,
+            "col": 7,
+            "offset": 94,
+            "value": "auto:edge_clearance",
+            "raw": "\"auto:edge_clearance\""
+          },
+          {
+            "kind": "list",
+            "line": 5,
+            "col": 3,
+            "offset": 118,
+            "tag": "constraint",
+            "known": true,
+            "name": "edge_clearance",
+            "items": [
+              {
+                "kind": "atom",
+                "line": 5,
+                "col": 4,
+                "offset": 119,
+                "value": "constraint"
+              },
+              {
+                "kind": "atom",
+                "line": 5,
+                "col": 15,
+                "offset": 130,
+                "value": "edge_clearance"
+              },
+              {
+                "kind": "list",
+                "line": 5,
+                "col": 30,
+                "offset": 145,
+                "tag": "constraint_value",
+                "known": true,
+                "name": "min",
+                "items": [
+                  {
+                    "kind": "atom",
+                    "line": 5,
+                    "col": 31,
+                    "offset": 146,
+                    "value": "min"
+                  },
+                  {
+                    "kind": "atom",
+                    "line": 5,
+                    "col": 35,
+                    "offset": 150,
+                    "value": "0.5mm"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "list",
+        "line": 7,
+        "col": 1,
+        "offset": 160,
+        "tag": "rule",
+        "known": true,
+        "name": "auto:min_clearance",
+        "items": [
+          {
+            "kind": "atom",
+            "line": 7,
+            "col": 2,
+            "offset": 161,
+            "value": "rule"
+          },
+          {
+            "kind": "string",
+            "line": 7,
+            "col": 7,
+            "offset": 166,
+            "value": "auto:min_clearance",
+            "raw": "\"auto:min_clearance\""
+          },
+          {
+            "kind": "list",
+            "line": 8,
+            "col": 3,
+            "offset": 189,
+            "tag": "constraint",
+            "known": true,
+            "name": "clearance",
+            "items": [
+              {
+                "kind": "atom",
+                "line": 8,
+                "col": 4,
+                "offset": 190,
+                "value": "constraint"
+              },
+              {
+                "kind": "atom",
+                "line": 8,
+                "col": 15,
+                "offset": 201,
+                "value": "clearance"
+              },
+              {
+                "kind": "list",
+                "line": 8,
+                "col": 25,
+                "offset": 211,
+                "tag": "constraint_value",
+                "known": true,
+                "name": "min",
+                "items": [
+                  {
+                    "kind": "atom",
+                    "line": 8,
+                    "col": 26,
+                    "offset": 212,
+                    "value": "min"
+                  },
+                  {
+                    "kind": "atom",
+                    "line": 8,
+                    "col": 30,
+                    "offset": 216,
+                    "value": "0.35mm"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "list",
+        "line": 10,
+        "col": 1,
+        "offset": 227,
+        "tag": "rule",
+        "known": true,
+        "name": "auto:min_track",
+        "items": [
+          {
+            "kind": "atom",
+            "line": 10,
+            "col": 2,
+            "offset": 228,
+            "value": "rule"
+          },
+          {
+            "kind": "string",
+            "line": 10,
+            "col": 7,
+            "offset": 233,
+            "value": "auto:min_track",
+            "raw": "\"auto:min_track\""
+          },
+          {
+            "kind": "list",
+            "line": 11,
+            "col": 3,
+            "offset": 252,
+            "tag": "constraint",
+            "known": true,
+            "name": "track_width",
+            "items": [
+              {
+                "kind": "atom",
+                "line": 11,
+                "col": 4,
+                "offset": 253,
+                "value": "constraint"
+              },
+              {
+                "kind": "atom",
+                "line": 11,
+                "col": 15,
+                "offset": 264,
+                "value": "track_width"
+              },
+              {
+                "kind": "list",
+                "line": 11,
+                "col": 27,
+                "offset": 276,
+                "tag": "constraint_value",
+                "known": true,
+                "name": "min",
+                "items": [
+                  {
+                    "kind": "atom",
+                    "line": 11,
+                    "col": 28,
+                    "offset": 277,
+                    "value": "min"
+                  },
+                  {
+                    "kind": "atom",
+                    "line": 11,
+                    "col": 32,
+                    "offset": 281,
+                    "value": "0.8mm"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "list",
+        "line": 13,
+        "col": 1,
+        "offset": 291,
+        "tag": "rule",
+        "known": true,
+        "name": "auto:min_via_diameter",
+        "items": [
+          {
+            "kind": "atom",
+            "line": 13,
+            "col": 2,
+            "offset": 292,
+            "value": "rule"
+          },
+          {
+            "kind": "string",
+            "line": 13,
+            "col": 7,
+            "offset": 297,
+            "value": "auto:min_via_diameter",
+            "raw": "\"auto:min_via_diameter\""
+          },
+          {
+            "kind": "list",
+            "line": 14,
+            "col": 3,
+            "offset": 323,
+            "tag": "constraint",
+            "known": true,
+            "name": "via_diameter",
+            "items": [
+              {
+                "kind": "atom",
+                "line": 14,
+                "col": 4,
+                "offset": 324,
+                "value": "constraint"
+              },
+              {
+                "kind": "atom",
+                "line": 14,
+                "col": 15,
+                "offset": 335,
+                "value": "via_diameter"
+              },
+              {
+                "kind": "list",
+                "line": 14,
+                "col": 28,
+                "offset": 348,
+                "tag": "constraint_value",
+                "known": true,
+                "name": "min",
+                "items": [
+                  {
+                    "kind": "atom",
+                    "line": 14,
+                    "col": 29,
+                    "offset": 349,
+                    "value": "min"
+                  },
+                  {
+                    "kind": "atom",
+                    "line": 14,
+                    "col": 33,
+                    "offset": 353,
+                    "value": "1.6mm"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "list",
+        "line": 16,
+        "col": 1,
+        "offset": 363,
+        "tag": "rule",
+        "known": true,
+        "name": "auto:min_via_drill",
+        "items": [
+          {
+            "kind": "atom",
+            "line": 16,
+            "col": 2,
+            "offset": 364,
+            "value": "rule"
+          },
+          {
+            "kind": "string",
+            "line": 16,
+            "col": 7,
+            "offset": 369,
+            "value": "auto:min_via_drill",
+            "raw": "\"auto:min_via_drill\""
+          },
+          {
+            "kind": "list",
+            "line": 17,
+            "col": 3,
+            "offset": 392,
+            "tag": "constraint",
+            "known": true,
+            "name": "hole_size",
+            "items": [
+              {
+                "kind": "atom",
+                "line": 17,
+                "col": 4,
+                "offset": 393,
+                "value": "constraint"
+              },
+              {
+                "kind": "atom",
+                "line": 17,
+                "col": 15,
+                "offset": 404,
+                "value": "hole_size"
+              },
+              {
+                "kind": "list",
+                "line": 17,
+                "col": 25,
+                "offset": 414,
+                "tag": "constraint_value",
+                "known": true,
+                "name": "min",
+                "items": [
+                  {
+                    "kind": "atom",
+                    "line": 17,
+                    "col": 26,
+                    "offset": 415,
+                    "value": "min"
+                  },
+                  {
+                    "kind": "atom",
+                    "line": 17,
+                    "col": 30,
+                    "offset": 419,
+                    "value": "0.8mm"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "lint": {
+    "summary": {
+      "rules": 5,
+      "eligible": 5,
+      "block": 0,
+      "review": 0
+    },
+    "findings": []
+  }
+}

@@ -1,0 +1,43 @@
+# Local history, editor & secrets
+.history/
+opencode.jsonc
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# PlatformIO & compiled binaries
+.pio/
+firmware/Remora-STM32H7xx-PIO/.pio/
+*.o
+*.so
+*.ko
+*.elf
+*.bin
+*.hex
+*.map
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# LinuxCNC runtime & autosave files
+linuxcnc.var
+linuxcnc.var.bak
+autosave.halscope
+position.txt
+
+# KiCad temporary, backup & lock files
+*.lck
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.bak
+fp-info-cache
+
+# Legacy Mercurial metadata (TMCStepper)
+.hg/
+
+# VS Code local caches
+.vscode/.browse.c_cpp.db*
+.vscode/ipch/

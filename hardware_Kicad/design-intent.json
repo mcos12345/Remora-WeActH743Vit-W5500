@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "project_id": "cnc_breakout_h743_v3.4",
+  "revision": 4,
+  "units": {
+    "length": "mm",
+    "voltage": "V",
+    "current": "A",
+    "impedance": "ohm",
+    "frequency": "Hz",
+    "temperature": "C"
+  },
+  "sources": {
+    "S-001": {
+      "type": "fab_profile",
+      "ref": "DIY-2L-1oz-THT-v3.4",
+      "retrieved": "2026-12-08"
+    },
+    "S-002": {
+      "type": "project_constraint",
+      "ref": "cnc_breakout_h743_v3.4.kicad_dru"
+    }
+  },
+  "requirements": {
+    "min_clearance": {
+      "domain": "manufacturing",
+      "direction": "at_least",
+      "level": "MUST",
+      "waiver_policy": "authority_required",
+      "candidates": [
+        {"id": "C-001", "value": 0.35, "authority": "FAB", "level": "MUST", "source": "S-001"}
+      ]
+    },
+    "min_track": {
+      "domain": "manufacturing",
+      "direction": "at_least",
+      "level": "MUST",
+      "waiver_policy": "authority_required",
+      "candidates": [
+        {"id": "C-001", "value": 0.6, "authority": "FAB", "level": "MUST", "source": "S-001"}
+      ]
+    },
+    "min_via_diameter": {
+      "domain": "manufacturing",
+      "direction": "at_least",
+      "level": "MUST",
+      "waiver_policy": "authority_required",
+      "candidates": [
+        {"id": "C-001", "value": 1.6, "authority": "FAB", "level": "MUST", "source": "S-001"}
+      ]
+    },
+    "min_via_drill": {
+      "domain": "manufacturing",
+      "direction": "at_least",
+      "level": "MUST",
+      "waiver_policy": "authority_required",
+      "candidates": [
+        {"id": "C-001", "value": 0.8, "authority": "FAB", "level": "MUST", "source": "S-001"}
+      ]
+    },
+    "edge_clearance": {
+      "domain": "manufacturing",
+      "direction": "at_least",
+      "level": "MUST",
+      "waiver_policy": "authority_required",
+      "candidates": [
+        {"id": "C-001", "value": 0.5, "authority": "FAB", "level": "MUST", "source": "S-001"}
+      ]
+    }
+  },
+  "assumptions": {},
+  "derived": {
+    "constraints": {
+      "min_clearance": {"status": "adopted", "value": 0.35, "basis": ["C-001"], "overridden": []},
+      "min_track": {"status": "adopted", "value": 0.6, "basis": ["C-001"], "overridden": []},
+      "min_via_diameter": {"status": "adopted", "value": 1.6, "basis": ["C-001"], "overridden": []},
+      "min_via_drill": {"status": "adopted", "value": 0.8, "basis": ["C-001"], "overridden": []},
+      "edge_clearance": {"status": "adopted", "value": 0.5, "basis": ["C-001"], "overridden": []}
+    },
+    "netclasses": {},
+    "rule_requirements": {},
+    "verification_requirements": {}
+  }
+}

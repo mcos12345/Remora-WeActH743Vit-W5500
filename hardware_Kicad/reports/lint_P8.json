@@ -1,0 +1,98 @@
+{
+  "file": "c:\\Users\\rachi\\Desktop\\rachid\\v3.4\\cnc_breakout_h743_v3.4.kicad_dru",
+  "comments": [],
+  "errors": [],
+  "rules": [
+    {
+      "name": "DIY_Signal_Clearance_0.35mm",
+      "line": 3,
+      "col": 1,
+      "eligible": false,
+      "reasons": [
+        "子树内含未理解节点"
+      ],
+      "severity": "error",
+      "layer": null,
+      "condition": null,
+      "constraints": {
+        "clearance": "min=0.35mm"
+      }
+    },
+    {
+      "name": "DIY_Min_Track_Width_0.8mm",
+      "line": 8,
+      "col": 1,
+      "eligible": false,
+      "reasons": [
+        "子树内含未理解节点"
+      ],
+      "severity": "error",
+      "layer": null,
+      "condition": null,
+      "constraints": {
+        "track_width": "min=0.8mm"
+      }
+    },
+    {
+      "name": "DIY_GND_Isolation_1.0mm",
+      "line": 13,
+      "col": 1,
+      "eligible": false,
+      "reasons": [
+        "子树内含未理解节点"
+      ],
+      "severity": "error",
+      "layer": null,
+      "condition": "A.NetName == 'GND' || B.NetName == 'GND'",
+      "constraints": {
+        "clearance": "min=1.0mm"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "code": "L009",
+      "effect": "review",
+      "rule": "DIY_Signal_Clearance_0.35mm",
+      "line": 3,
+      "col": 1,
+      "constraint": null,
+      "related_rule": null,
+      "related_line": null,
+      "proof": "规则不可理解，未参与任何确定性推断",
+      "message": "子树内含未理解节点"
+    },
+    {
+      "code": "L009",
+      "effect": "review",
+      "rule": "DIY_Min_Track_Width_0.8mm",
+      "line": 8,
+      "col": 1,
+      "constraint": null,
+      "related_rule": null,
+      "related_line": null,
+      "proof": "规则不可理解，未参与任何确定性推断",
+      "message": "子树内含未理解节点"
+    },
+    {
+      "code": "L009",
+      "effect": "review",
+      "rule": "DIY_GND_Isolation_1.0mm",
+      "line": 13,
+      "col": 1,
+      "constraint": null,
+      "related_rule": null,
+      "related_line": null,
+      "proof": "规则不可理解，未参与任何确定性推断",
+      "message": "子树内含未理解节点"
+    }
+  ],
+  "summary": {
+    "rules": 3,
+    "eligible": 0,
+    "block": 0,
+    "review": 3,
+    "syntax_errors": 0,
+    "aborted": false
+  }
+}

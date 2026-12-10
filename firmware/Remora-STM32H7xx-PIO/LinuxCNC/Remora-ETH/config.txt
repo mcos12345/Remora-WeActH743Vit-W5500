@@ -1,0 +1,180 @@
+{
+	"Board": "CNC Breakout H743 v3.4 (WeAct STM32H743VI + W5500)",
+	"Threads": [
+		{
+			"Thread": "Base",
+			"Frequency": 40000
+		},
+		{
+			"Thread": "Servo",
+			"Frequency": 1000
+		}
+	],
+	"Modules": [
+		{
+			"Thread": "Servo",
+			"Type": "Blink",
+			"Comment": "LED de vie carte WeAct H743 (PE3)",
+			"Pin": "PE_3",
+			"Frequency": 2
+		},
+		{
+			"Thread": "Base",
+			"Type": "Stepgen",
+			"Comment": "Joint 0 - Axe X (DM556 via SN74HCT245N U3.2/A0)",
+			"Joint Number": 0,
+			"Step Pin": "PA_0",
+			"Direction Pin": "PA_4",
+			"Enable Pin": "PE_1"
+		},
+		{
+			"Thread": "Base",
+			"Type": "Stepgen",
+			"Comment": "Joint 1 - Axe Y1 Gauche (DM556 via SN74HCT245N U3.3/A1)",
+			"Joint Number": 1,
+			"Step Pin": "PA_1",
+			"Direction Pin": "PA_5",
+			"Enable Pin": "PB_7"
+		},
+		{
+			"Thread": "Base",
+			"Type": "Stepgen",
+			"Comment": "Joint 2 - Axe Z (DM556 via SN74HCT245N U3.4/A2)",
+			"Joint Number": 2,
+			"Step Pin": "PA_2",
+			"Direction Pin": "PA_6",
+			"Enable Pin": "PA_15"
+		},
+		{
+			"Thread": "Base",
+			"Type": "Stepgen",
+			"Comment": "Joint 3 - Axe Y2 Droit (DM556 via SN74HCT245N U3.5/A3)",
+			"Joint Number": 3,
+			"Step Pin": "PA_3",
+			"Direction Pin": "PA_7",
+			"Enable Pin": "PC_7"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "PWM",
+			"Comment": "Broche 0-10V via RC + LM358 x3 (TIM1_CH1 sur PA8, 20 kHz)",
+			"SP[i]": 0,
+			"PWM Pin": "PA_8",
+			"PWM Max": 256,
+			"Hardware PWM": "True",
+			"Variable Freq": "False",
+			"Period SP[i]": 1,
+			"Period us": 50
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Sortie 00 - Spindle Enable (J7)",
+			"Pin": "PC_4",
+			"Mode": "Output",
+			"Data Bit": 0,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Sortie 01 - Spindle Dir (J7)",
+			"Pin": "PB_0",
+			"Mode": "Output",
+			"Data Bit": 1,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Sortie 02 - Coolant Flood M8 (J7)",
+			"Pin": "PE_7",
+			"Mode": "Output",
+			"Data Bit": 2,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 00 - Limite X (PC817C Pull-Up externe)",
+			"Pin": "PB_12",
+			"Mode": "Input",
+			"Data Bit": 0,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 01 - Limite Y1 (PC817C Pull-Up externe)",
+			"Pin": "PB_13",
+			"Mode": "Input",
+			"Data Bit": 1,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 02 - Limite Z (PC817C Pull-Up externe)",
+			"Pin": "PB_14",
+			"Mode": "Input",
+			"Data Bit": 2,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 03 - Limite Y2 (PC817C Pull-Up externe)",
+			"Pin": "PB_15",
+			"Mode": "Input",
+			"Data Bit": 3,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 04 - Z-Probe (PC817C Pull-Up externe)",
+			"Pin": "PC_5",
+			"Mode": "Input",
+			"Data Bit": 4,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 05 - Arret Urgence E-Stop (PC817C Pull-Up externe)",
+			"Pin": "PE_9",
+			"Mode": "Input",
+			"Data Bit": 5,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 06 - Feed Hold (PC817C Pull-Up externe)",
+			"Pin": "PE_8",
+			"Mode": "Input",
+			"Data Bit": 6,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		},
+		{
+			"Thread": "Servo",
+			"Type": "Digital Pin",
+			"Comment": "Entree 07 - Cycle Start (PC817C Pull-Up externe)",
+			"Pin": "PE_15",
+			"Mode": "Input",
+			"Data Bit": 7,
+			"Invert": "False",
+			"Modifier": "Pull None"
+		}
+	]
+}

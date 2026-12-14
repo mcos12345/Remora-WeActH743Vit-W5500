@@ -1,0 +1,72 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-14T12:17:18",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee",
+            "violations": []
+        },
+        {
+            "path": "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/fdda371b-5f0b-406b-8468-c90b5b17a12f",
+            "violations": []
+        },
+        {
+            "path": "/B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/50817624-cf8f-4484-bb1b-0ecbf3f9d4a9",
+            "violations": []
+        },
+        {
+            "path": "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910",
+            "violations": []
+        },
+        {
+            "path": "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/ff05812c-b0e0-4d40-aab6-5f5cb93f9012",
+            "violations": []
+        },
+        {
+            "path": "/G — Module Ethernet W5500 (Socket 2×5)/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/7722ebb3-9c0d-4c1a-af10-73771d001849",
+            "violations": []
+        },
+        {
+            "path": "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/d083cd2a-2943-4058-8ffa-7b6c97ee178c",
+            "violations": []
+        },
+        {
+            "path": "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/",
+            "uuid_path": "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/e78a0b32-8431-4876-b51f-508935cbb123",
+            "violations": []
+        }
+    ],
+    "source": "cnc_breakout_h743_V1.00.kicad_sch"
+}

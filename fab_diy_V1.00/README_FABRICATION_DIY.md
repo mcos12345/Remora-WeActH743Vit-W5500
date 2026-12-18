@@ -40,10 +40,12 @@ This package contains the complete manufacturing files (**hardware revision `V1.
 
 ### B. Inkjet Printer — APLI 01230 Transparency Film (100 µm)
 
-*Driver settings: Best/Photo quality, Transparency/Glossy Photo media, maximum black density. **UV exposure placement: SMOOTH (unprinted) side against liquid resin, INKED side facing UP toward UV lamp.***
+*Driver settings: Best/Photo quality, Transparency/Glossy Photo media, maximum black density. **UV exposure placement: SMOOTH (unprinted) side against PCB/resin, INKED side facing UP toward UV lamp.***
 
 | Step | PDF File (matching `.svg` included) | Orientation | Polarity | Pad Holes | Physical Placement (ink UP) |
 | :---: | :--- | :---: | :---: | :---: | :--- |
+| **1a (Dry Film)** | `Etape1_FilmSec_JetEncre_F_Cu_NORMAL_NEGATIF_1to1.pdf` | **NORMAL** *(`TOP/F` readable)* | **NEGATIVE** (transparent copper tracks, black isolation) | Small pilot (`1`) | UV blue **Dry Film Photoresist**, **Top copper (`F.Cu`)** |
+| **1b (Dry Film)** | `Etape1_FilmSec_JetEncre_B_Cu_MIROIR_NEGATIF_1to1.pdf` | **MIRRORED** *(`TOP/F` reversed)* | **NEGATIVE** (transparent copper tracks, black isolation) | Small pilot (`1`) | UV blue **Dry Film Photoresist**, **Bottom copper (`B.Cu`)** |
 | **2a** | `Etape2_JetEncre_F_Mask_NORMAL_1to1.pdf` | **NORMAL** *(`TOP/F` readable)* | **NORMAL** (solid black pads, rest transparent) | **None (`0`)** | Green UV mask (**GY-UVH900**), **Top (`F.Mask`)** |
 | **2b** | `Etape2_JetEncre_B_Mask_MIROIR_1to1.pdf` | **MIRRORED** *(`TOP/F` reversed)* | **NORMAL** (solid black pads, rest transparent) | **None (`0`)** | Green UV mask (**GY-UVH900**), **Bottom (`B.Mask`)** |
 | **3** | `Etape3_JetEncre_F_Silkscreen_NORMAL_NEGATIF_1to1.pdf` | **NORMAL** *(`TOP/F` readable)* | **NEGATIVE** (solid black background, transparent text/logo/outlines) | Mask subtracted | White UV silkscreen, **Top (`F.Silkscreen`)** only (`B.Silkscreen` empty) |
@@ -52,7 +54,7 @@ This package contains the complete manufacturing files (**hardware revision `V1.
 
 - `Implantation_Top_1to1.pdf`: Top assembly reference (silkscreen + logo + `F.Fab` outlines + alignment marks).
 - `Plan_Percage_1to1.pdf`: Unified **4-drill** drill map (`0.8 / 1.0 / 1.2 / 4.0 mm`).
-- `bom_V1.00.csv` / `positions_V1.00.csv`: Bill of Materials (`99` components) and placement coordinates.
+- `bom_V1.00.xls` / `bom_V1.00.csv` / `positions_V1.00.csv`: Bill of Materials (`99` components — formatted 2-sheet Excel workbook `BOM_Groupee` + `BOM_Detaillee` ready to print) and placement coordinates.
 - `cnc_breakout_h743_V1.00_gerbers.zip` & `gerbers/`: RS-274X Gerbers + Excellon `.drl` (4 unified drill sizes).
 
 ---

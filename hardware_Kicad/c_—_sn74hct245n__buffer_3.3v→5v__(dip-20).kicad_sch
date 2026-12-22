@@ -5,9 +5,9 @@
 	(uuid "02dc560a-d1ab-42b0-9f5c-30aa6b480910")
 	(paper "A3")
 	(title_block
-		(title "MEEM LinuxCNC Controller H743 V1.00 — Remora ETHERNET")
-		(date "2026-12-14")
-		(rev "V1.00")
+		(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+		(date "2026-12-21")
+		(rev "V1.1")
 		(company "MEEM")
 		(comment 1 "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
 	)
@@ -1284,7 +1284,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 106.68) (xy 257.81 106.68)
+			(xy 273.05 106.68) (xy 223.52 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1524,7 +1524,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 104.14) (xy 257.81 104.14)
+			(xy 273.05 104.14) (xy 223.52 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1644,7 +1644,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 101.6) (xy 257.81 101.6)
+			(xy 273.05 101.6) (xy 223.52 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2016,7 +2016,7 @@
 	)
 	(global_label "SPINDLE_DIR"
 		(shape input)
-		(at 257.81 104.14 180)
+		(at 223.52 104.14 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2039,7 +2039,7 @@
 	)
 	(global_label "COOLANT_FLOOD"
 		(shape input)
-		(at 257.81 106.68 180)
+		(at 223.52 106.68 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2177,7 +2177,7 @@
 	)
 	(global_label "SPINDLE_EN"
 		(shape input)
-		(at 257.81 101.6 180)
+		(at 223.52 101.6 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -2361,7 +2361,7 @@
 			(uuid "3f7ad9ab-0def-47ee-ba57-1b7f7d044f9a")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R7")
 					(unit 1)
@@ -2440,7 +2440,7 @@
 			(uuid "e9333528-e5ef-40f8-8485-e1e3c5ae1754")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R6")
 					(unit 1)
@@ -2517,7 +2517,7 @@
 			(uuid "3ff4d0b6-9e73-48d2-9172-c2b8c2359b2d")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_016")
 					(unit 1)
@@ -2594,7 +2594,7 @@
 			(uuid "ad68be46-33cf-4ca2-87f8-639750a818d8")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_012")
 					(unit 1)
@@ -2671,7 +2671,7 @@
 			(uuid "8fb846b1-daab-452b-9dda-ebeb5b54f2f0")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_001")
 					(unit 1)
@@ -2750,7 +2750,7 @@
 			(uuid "06c6a0d1-c597-465f-a64c-92669f736d29")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R5")
 					(unit 1)
@@ -2829,7 +2829,7 @@
 			(uuid "3b1f9164-2399-4d72-9422-62e2ec9b96ad")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R4")
 					(unit 1)
@@ -2906,7 +2906,7 @@
 			(uuid "b23d3d49-4a9d-4a4f-b011-76d84f78bcf1")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_020")
 					(unit 1)
@@ -2983,7 +2983,7 @@
 			(uuid "357bdaae-0cb9-485a-83bd-d46e0f9e4154")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_018")
 					(unit 1)
@@ -3060,7 +3060,7 @@
 			(uuid "b91580cc-f775-4d00-9ca5-15e563562c87")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_017")
 					(unit 1)
@@ -3137,7 +3137,7 @@
 			(uuid "c8000a89-047b-4a17-ac55-9e24c142f752")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_003")
 					(unit 1)
@@ -3216,7 +3216,7 @@
 			(uuid "36c39620-12fc-4015-b16b-896398d8ae29")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R8")
 					(unit 1)
@@ -3293,7 +3293,7 @@
 			(uuid "3f44f741-6567-413d-8968-1be975c3f790")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_011")
 					(unit 1)
@@ -3372,7 +3372,7 @@
 			(uuid "d58de0f3-15cc-4a73-a6d7-a12372384153")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "C4")
 					(unit 1)
@@ -3451,7 +3451,7 @@
 			(uuid "8396dfbd-c8d0-4cfc-bdfd-b5b46b95e63d")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R10")
 					(unit 1)
@@ -3528,7 +3528,7 @@
 			(uuid "f8f869ca-4581-4bde-8f49-7c30111772ed")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_005")
 					(unit 1)
@@ -3605,7 +3605,7 @@
 			(uuid "36327b13-0a01-456a-8bc8-211134baa0f1")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_015")
 					(unit 1)
@@ -3682,7 +3682,7 @@
 			(uuid "8ba9e394-4f9e-4759-a253-23f4e86bb4f0")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_014")
 					(unit 1)
@@ -3759,7 +3759,7 @@
 			(uuid "5fe2d069-1cd1-4948-865a-5d7fda6f178c")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_004")
 					(unit 1)
@@ -3836,7 +3836,7 @@
 			(uuid "0a920f64-2e41-41a4-bec5-dbe9f377bac1")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_008")
 					(unit 1)
@@ -3913,7 +3913,7 @@
 			(uuid "c43c0e2b-0373-43ec-a6bc-6f04761bab76")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_007")
 					(unit 1)
@@ -3990,7 +3990,7 @@
 			(uuid "cf174788-2c4e-41ea-aa11-23f8f80dcdd2")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_002")
 					(unit 1)
@@ -4067,7 +4067,7 @@
 			(uuid "70994b63-037a-49dc-8cab-9c417d39a5b1")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_022")
 					(unit 1)
@@ -4144,7 +4144,7 @@
 			(uuid "7c76a297-79d6-4cf6-a1e4-21dcda40d051")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_010")
 					(unit 1)
@@ -4223,7 +4223,7 @@
 			(uuid "469b149f-e9d5-43ad-9807-90d3707c03e9")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "C3")
 					(unit 1)
@@ -4300,7 +4300,7 @@
 			(uuid "3ec8a856-0644-45c2-b176-39035d65750a")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_009")
 					(unit 1)
@@ -4379,7 +4379,7 @@
 			(uuid "be70f0ec-d6f1-498c-b6a2-e78284d3b4ec")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R3")
 					(unit 1)
@@ -4458,7 +4458,7 @@
 			(uuid "a1fd006e-ca8a-4f14-b19f-fa1b275d3f3d")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R9")
 					(unit 1)
@@ -4537,7 +4537,7 @@
 			(uuid "f374d12d-f813-49df-a81b-125c24334801")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R12")
 					(unit 1)
@@ -4614,7 +4614,7 @@
 			(uuid "eec5c4d9-ca33-4196-ac15-dbff0b2e81df")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_013")
 					(unit 1)
@@ -4747,7 +4747,7 @@
 			(uuid "30d12081-df02-4df0-b6a0-448dd6902a7b")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "U3")
 					(unit 1)
@@ -4824,7 +4824,7 @@
 			(uuid "70dd7475-f74f-4291-ac45-61c20d742170")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_006")
 					(unit 1)
@@ -4901,7 +4901,7 @@
 			(uuid "a4a3c6cb-5098-4f0f-8f67-669ea705f220")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_019")
 					(unit 1)
@@ -5034,7 +5034,7 @@
 			(uuid "b6b0458e-b2d8-4195-a052-179f5ae68485")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "U2")
 					(unit 1)
@@ -5170,7 +5170,7 @@
 			(uuid "fd6f7124-5855-487d-815a-9310840929b0")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_023")
 					(unit 1)
@@ -5249,7 +5249,7 @@
 			(uuid "28131bc5-fbf9-46ef-9495-ed94f0c13043")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R11")
 					(unit 1)
@@ -5385,7 +5385,7 @@
 			(uuid "ddd4e7b3-f754-4149-829c-d2bfc9f92dcb")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_024")
 					(unit 1)
@@ -5464,7 +5464,7 @@
 			(uuid "a0cce950-4371-4fa2-b40e-89acf3b0d955")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R49")
 					(unit 1)
@@ -5600,7 +5600,7 @@
 			(uuid "defdc97a-b16b-452a-9b2e-740fd264bd5d")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_025")
 					(unit 1)
@@ -5679,7 +5679,7 @@
 			(uuid "256c19b0-d07a-4f71-be9d-692933c4bd3f")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R50")
 					(unit 1)
@@ -5815,7 +5815,7 @@
 			(uuid "98026952-1b47-4f86-84e6-c670dadb8c2b")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "#PWR_02dc56_026")
 					(unit 1)
@@ -5894,9 +5894,427 @@
 			(uuid "c39f44fc-01ae-4683-8c14-a6b20d3efdb8")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
 					(reference "R51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 231.14 101.6)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "86995ee9-2880-5145-b4a5-873312ed732e")
+	)
+	(junction
+		(at 238.76 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fec4098d-7255-533b-9cfa-770bc39598d8")
+	)
+	(junction
+		(at 246.38 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5f2687d2-d770-53f9-9d3e-ea44a77dd066")
+	)
+	(wire
+		(pts
+			(xy 231.14 101.6) (xy 231.14 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c43b855-0baf-5a48-b567-8e114aec7781")
+	)
+	(wire
+		(pts
+			(xy 238.76 104.14) (xy 238.76 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fdc71bb3-633d-5e38-a604-bb7852e70644")
+	)
+	(wire
+		(pts
+			(xy 246.38 106.68) (xy 246.38 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2513998b-d86d-574f-b90a-9b2c0754f43d")
+	)
+	(wire
+		(pts
+			(xy 231.14 125.73) (xy 231.14 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60a9c7c0-c1a2-55ad-8328-995ad37da843")
+	)
+	(wire
+		(pts
+			(xy 238.76 125.73) (xy 238.76 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "732c1526-a506-590f-a5ed-ced5d6f3e165")
+	)
+	(wire
+		(pts
+			(xy 246.38 125.73) (xy 246.38 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99898625-3259-518a-99cc-7d0d58417f0c")
+	)
+	(wire
+		(pts
+			(xy 231.14 129.54) (xy 238.76 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "609f9cfb-c075-528a-8971-be12c0b82c12")
+	)
+	(wire
+		(pts
+			(xy 238.76 129.54) (xy 246.38 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59205325-2df1-5661-bb7f-7046f91aff5b")
+	)
+	(junction
+		(at 238.76 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e61511a-b002-5c62-99da-16f73af20057")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 231.14 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "63efe542-98f1-5b6d-96b8-786a91827509")
+		(property "Reference" "R52"
+			(at 233.172 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 229.108 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 231.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 231.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-down securite reset STM32 (V1.1)"
+			(at 231.14 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a0b5b6b6-9da2-51af-8967-73e3cb9cfef4")
+		)
+		(pin "2"
+			(uuid "eb8f193c-4b4b-59e6-b216-ff82d62a346b")
+		)
+		(instances
+			(project "cnc_breakout_h743_V1.1"
+				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
+					(reference "R52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 238.76 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a014997f-312a-5f1d-8cfc-872e976b4079")
+		(property "Reference" "R53"
+			(at 240.792 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 236.728 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 238.76 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-down securite reset STM32 (V1.1)"
+			(at 238.76 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a74dca1c-9c8e-54f5-bc8a-cc468e49c73b")
+		)
+		(pin "2"
+			(uuid "fbad4023-7397-5d4f-95b5-f6d34c3807ee")
+		)
+		(instances
+			(project "cnc_breakout_h743_V1.1"
+				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
+					(reference "R53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 246.38 121.92 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe44afd5-62d6-5593-b152-39cff8b45f23")
+		(property "Reference" "R54"
+			(at 248.412 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 244.348 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Pull-down securite reset STM32 (V1.1)"
+			(at 246.38 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cdecf558-dca8-5e7d-be18-8fc5207d337e")
+		)
+		(pin "2"
+			(uuid "c76b6145-338e-54e4-bddd-4d70873c41be")
+		)
+		(instances
+			(project "cnc_breakout_h743_V1.1"
+				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
+					(reference "R54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 238.76 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "051e64d9-2b57-5bc3-9bfe-5a8268610e60")
+		(property "Reference" "#PWR_02dc56_099"
+			(at 238.76 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 238.76 133.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 238.76 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 238.76 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 238.76 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38a7ca10-758c-5ee2-9992-d57996c5a270")
+		)
+		(instances
+			(project "cnc_breakout_h743_V1.1"
+				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/02dc560a-d1ab-42b0-9f5c-30aa6b480910"
+					(reference "#PWR_02dc56_099")
 					(unit 1)
 				)
 			)

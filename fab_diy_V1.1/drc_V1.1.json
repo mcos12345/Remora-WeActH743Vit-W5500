@@ -1,0 +1,1982 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-21T15:18:57",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Polarized capacitor')",
+            "items": [
+                {
+                    "description": "Empreinte C15",
+                    "pos": {
+                        "x": 101.44,
+                        "y": 136.78
+                    },
+                    "uuid": "ca7e56f2-1093-4a84-90a2-d601888830e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Polarized capacitor')",
+            "items": [
+                {
+                    "description": "Empreinte C16",
+                    "pos": {
+                        "x": 134.44,
+                        "y": 136.78
+                    },
+                    "uuid": "1c4bc958-ce27-416f-8070-cf36bf0dbda4"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Polarized capacitor')",
+            "items": [
+                {
+                    "description": "Empreinte C17",
+                    "pos": {
+                        "x": 167.44,
+                        "y": 136.78
+                    },
+                    "uuid": "1012402c-d8f6-4a5f-8071-f700c21fe72c"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP1",
+                    "pos": {
+                        "x": 68.44,
+                        "y": 146.78
+                    },
+                    "uuid": "6440897f-9ad6-4666-b639-18688da44095"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP2",
+                    "pos": {
+                        "x": 79.44,
+                        "y": 146.78
+                    },
+                    "uuid": "283f7a93-87f5-4598-a879-cec4302b0af0"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP3",
+                    "pos": {
+                        "x": 101.44,
+                        "y": 142.78
+                    },
+                    "uuid": "6cbc335c-fdce-4832-af3b-0e6681beed79"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP4",
+                    "pos": {
+                        "x": 108.44,
+                        "y": 142.78
+                    },
+                    "uuid": "ff8c7eb3-b5d8-4fdf-aaf6-3629324b2f4b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP5",
+                    "pos": {
+                        "x": 145.44,
+                        "y": 131.78
+                    },
+                    "uuid": "12a5eb85-7196-4df1-9b67-eea072bbc728"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP6",
+                    "pos": {
+                        "x": 172.44,
+                        "y": 146.78
+                    },
+                    "uuid": "c0168bab-1501-4416-91e7-77e21ccaad27"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'test point')",
+            "items": [
+                {
+                    "description": "Empreinte TP7",
+                    "pos": {
+                        "x": 199.44,
+                        "y": 146.78
+                    },
+                    "uuid": "10fb9ff4-9ee1-4f76-92d5-629ff2424a63"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R34",
+                    "pos": {
+                        "x": 51.44,
+                        "y": 135.78
+                    },
+                    "uuid": "9a185035-ea8f-4452-9964-9b7f8d99a5b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R35",
+                    "pos": {
+                        "x": 53.44,
+                        "y": 141.78
+                    },
+                    "uuid": "446044e4-fd7d-4169-a7ee-948b9e537c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R36",
+                    "pos": {
+                        "x": 55.44,
+                        "y": 147.78
+                    },
+                    "uuid": "5708da2b-ac53-4cf1-a8ed-1b29bed5ee0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R37",
+                    "pos": {
+                        "x": 82.44,
+                        "y": 135.78
+                    },
+                    "uuid": "37b8bf8a-d984-4d34-b448-7330fae75734"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R38",
+                    "pos": {
+                        "x": 84.44,
+                        "y": 141.78
+                    },
+                    "uuid": "971ba365-6027-49c6-8ab4-2dbb50c18a1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R39",
+                    "pos": {
+                        "x": 86.44,
+                        "y": 147.78
+                    },
+                    "uuid": "729834b4-0984-4d54-967b-bf7b9e4c73a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R40",
+                    "pos": {
+                        "x": 115.44,
+                        "y": 135.78
+                    },
+                    "uuid": "a60c9086-4c73-4cff-be6c-debb5a876b8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R41",
+                    "pos": {
+                        "x": 117.44,
+                        "y": 141.78
+                    },
+                    "uuid": "b0a5ca78-7cb1-4cea-b889-d7eda191e7c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R42",
+                    "pos": {
+                        "x": 119.44,
+                        "y": 147.78
+                    },
+                    "uuid": "35202726-230a-4cf7-80d9-f69aa7b38b1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R43",
+                    "pos": {
+                        "x": 148.44,
+                        "y": 135.78
+                    },
+                    "uuid": "7360b43d-1a82-4be4-bf10-e565fde1dc46"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R44",
+                    "pos": {
+                        "x": 150.44,
+                        "y": 141.78
+                    },
+                    "uuid": "4be5f6f0-38ff-4c89-bfb5-0013c1cc0a12"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R45",
+                    "pos": {
+                        "x": 152.44,
+                        "y": 147.78
+                    },
+                    "uuid": "442ff52e-dc28-4c80-afba-b61fcfacd214"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R46",
+                    "pos": {
+                        "x": 181.44,
+                        "y": 135.78
+                    },
+                    "uuid": "e94d6b5b-8e1d-41e7-9cf6-5cc11854d2d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R47",
+                    "pos": {
+                        "x": 183.44,
+                        "y": 141.78
+                    },
+                    "uuid": "30f606c2-bcbc-4427-b0d2-dcce8538ce47"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R48",
+                    "pos": {
+                        "x": 185.44,
+                        "y": 147.78
+                    },
+                    "uuid": "c27bb63b-7124-4b50-b8f1-5951a4d5b2f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)')",
+            "items": [
+                {
+                    "description": "Empreinte J18",
+                    "pos": {
+                        "x": 218.44,
+                        "y": 144.78
+                    },
+                    "uuid": "230b68d7-2c59-4514-a62b-84cdad56a2ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        },
+        {
+            "description": "Le champ 'Description' diffère (PCB: '', Schématique 'Resistor')",
+            "items": [
+                {
+                    "description": "Empreinte R33",
+                    "pos": {
+                        "x": 198.44,
+                        "y": 135.78
+                    },
+                    "uuid": "2d5c4d65-4804-4203-a05c-e4999c7769b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "footprint_symbol_field_mismatch"
+        }
+    ],
+    "source": "cnc_breakout_h743_V1.1.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Trou percé trop près d'un autre trou (configuration des contraintes du PCB min 0,5000 mm; réel 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Pad métallisé 2 [GND] de D5",
+                    "pos": {
+                        "x": 221.94,
+                        "y": 110.98
+                    },
+                    "uuid": "9346adcd-f44c-5836-a4f4-d0191d306a7b"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 221.44,
+                        "y": 111.78
+                    },
+                    "uuid": "97205914-8a20-4221-90bc-daf8a3c9cc81"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Trou percé trop près d'un autre trou (configuration des contraintes du PCB min 0,5000 mm; réel 0,0000 mm)",
+            "items": [
+                {
+                    "description": "Pad métallisé 2 [GND] de D5",
+                    "pos": {
+                        "x": 221.94,
+                        "y": 110.98
+                    },
+                    "uuid": "9346adcd-f44c-5836-a4f4-d0191d306a7b"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 221.44,
+                        "y": 111.78
+                    },
+                    "uuid": "97205914-8a20-4221-90bc-daf8a3c9cc81"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "L’empreinte 'D_DO-201AD_P15.24mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D4",
+                    "pos": {
+                        "x": 148.68,
+                        "y": 146.78
+                    },
+                    "uuid": "7cc35235-188f-5917-9ad1-1ef732df3adf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J11",
+                    "pos": {
+                        "x": 221.94,
+                        "y": 91.78
+                    },
+                    "uuid": "0942d705-59e1-489b-ac14-89ea546103be"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C17",
+                    "pos": {
+                        "x": 167.44,
+                        "y": 136.78
+                    },
+                    "uuid": "1012402c-d8f6-4a5f-8071-f700c21fe72c"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP7",
+                    "pos": {
+                        "x": 199.44,
+                        "y": 146.78
+                    },
+                    "uuid": "10fb9ff4-9ee1-4f76-92d5-629ff2424a63"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP5",
+                    "pos": {
+                        "x": 145.44,
+                        "y": 131.78
+                    },
+                    "uuid": "12a5eb85-7196-4df1-9b67-eea072bbc728"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J5",
+                    "pos": {
+                        "x": 121.44,
+                        "y": 156.28
+                    },
+                    "uuid": "1771b6b2-4003-48fd-8b7a-a5207b8e0bfe"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C16",
+                    "pos": {
+                        "x": 134.44,
+                        "y": 136.78
+                    },
+                    "uuid": "1c4bc958-ce27-416f-8070-cf36bf0dbda4"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J18",
+                    "pos": {
+                        "x": 218.44,
+                        "y": 144.78
+                    },
+                    "uuid": "230b68d7-2c59-4514-a62b-84cdad56a2ca"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP2",
+                    "pos": {
+                        "x": 79.44,
+                        "y": 146.78
+                    },
+                    "uuid": "283f7a93-87f5-4598-a879-cec4302b0af0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R33",
+                    "pos": {
+                        "x": 198.44,
+                        "y": 135.78
+                    },
+                    "uuid": "2d5c4d65-4804-4203-a05c-e4999c7769b1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J9",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 75.78
+                    },
+                    "uuid": "30f2e822-63b5-44b9-bfe4-0ba644d12570"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R47",
+                    "pos": {
+                        "x": 183.44,
+                        "y": 141.78
+                    },
+                    "uuid": "30f606c2-bcbc-4427-b0d2-dcce8538ce47"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R42",
+                    "pos": {
+                        "x": 119.44,
+                        "y": 147.78
+                    },
+                    "uuid": "35202726-230a-4cf7-80d9-f69aa7b38b1f"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'MountingHole_4.3mm_M4' ne correspond pas à la copie en librairie 'MountingHole'",
+            "items": [
+                {
+                    "description": "Empreinte H2",
+                    "pos": {
+                        "x": 221.94,
+                        "y": 23.28
+                    },
+                    "uuid": "3597a439-7088-4ac2-a075-8bce1601beac"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R37",
+                    "pos": {
+                        "x": 82.44,
+                        "y": 135.78
+                    },
+                    "uuid": "37b8bf8a-d984-4d34-b448-7330fae75734"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J7",
+                    "pos": {
+                        "x": 187.44,
+                        "y": 156.28
+                    },
+                    "uuid": "3a1afad1-2f32-4d9f-b8d5-082654a53eaf"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R45",
+                    "pos": {
+                        "x": 152.44,
+                        "y": 147.78
+                    },
+                    "uuid": "442ff52e-dc28-4c80-afba-b61fcfacd214"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R35",
+                    "pos": {
+                        "x": 53.44,
+                        "y": 141.78
+                    },
+                    "uuid": "446044e4-fd7d-4169-a7ee-948b9e537c32"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R44",
+                    "pos": {
+                        "x": 150.44,
+                        "y": 141.78
+                    },
+                    "uuid": "4be5f6f0-38ff-4c89-bfb5-0013c1cc0a12"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J3",
+                    "pos": {
+                        "x": 55.44,
+                        "y": 156.28
+                    },
+                    "uuid": "565da911-02d8-4f71-b1a9-a4d9050952da"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R36",
+                    "pos": {
+                        "x": 55.44,
+                        "y": 147.78
+                    },
+                    "uuid": "5708da2b-ac53-4cf1-a8ed-1b29bed5ee0b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP1",
+                    "pos": {
+                        "x": 68.44,
+                        "y": 146.78
+                    },
+                    "uuid": "6440897f-9ad6-4666-b639-18688da44095"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J16",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 127.78
+                    },
+                    "uuid": "69e181a1-58e0-464e-8caf-b77be8db811b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP3",
+                    "pos": {
+                        "x": 101.44,
+                        "y": 142.78
+                    },
+                    "uuid": "6cbc335c-fdce-4832-af3b-0e6681beed79"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R39",
+                    "pos": {
+                        "x": 86.44,
+                        "y": 147.78
+                    },
+                    "uuid": "729834b4-0984-4d54-967b-bf7b9e4c73a1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R43",
+                    "pos": {
+                        "x": 148.44,
+                        "y": 135.78
+                    },
+                    "uuid": "7360b43d-1a82-4be4-bf10-e565fde1dc46"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J2",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 49.78
+                    },
+                    "uuid": "7fb656e1-1f41-4541-9d1c-b6d2ec919ae3"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'PinHeader_2x06_P2.54mm_Vertical_DIY' ne correspond pas à la copie en librairie 'WeActStudio'",
+            "items": [
+                {
+                    "description": "Empreinte J17",
+                    "pos": {
+                        "x": 210.44,
+                        "y": 114.78
+                    },
+                    "uuid": "83e3d6df-4660-4f16-822b-38ef5b9d88a8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'MountingHole_4.3mm_M4' ne correspond pas à la copie en librairie 'MountingHole'",
+            "items": [
+                {
+                    "description": "Empreinte H1",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 23.28
+                    },
+                    "uuid": "869903ad-3f6c-4f1c-af23-988305fc1a56"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J4",
+                    "pos": {
+                        "x": 88.44,
+                        "y": 156.28
+                    },
+                    "uuid": "88c0e9c9-40a8-4624-825c-0ae50b7fa47d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'D_DO-15_P12.70mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D3",
+                    "pos": {
+                        "x": 100.44,
+                        "y": 146.78
+                    },
+                    "uuid": "f5720fba-0a0a-57a9-a273-12dfba8c8c9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R38",
+                    "pos": {
+                        "x": 84.44,
+                        "y": 141.78
+                    },
+                    "uuid": "971ba365-6027-49c6-8ab4-2dbb50c18a1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D2",
+                    "pos": {
+                        "x": 76.44,
+                        "y": 47.78
+                    },
+                    "uuid": "994d52fe-7848-439c-89b9-e09f13a378f2"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R34",
+                    "pos": {
+                        "x": 51.44,
+                        "y": 135.78
+                    },
+                    "uuid": "9a185035-ea8f-4452-9964-9b7f8d99a5b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J6",
+                    "pos": {
+                        "x": 154.44,
+                        "y": 156.28
+                    },
+                    "uuid": "a0306557-0e5a-4967-95e7-c5bafe30f666"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R40",
+                    "pos": {
+                        "x": 115.44,
+                        "y": 135.78
+                    },
+                    "uuid": "a60c9086-4c73-4cff-be6c-debb5a876b8e"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R41",
+                    "pos": {
+                        "x": 117.44,
+                        "y": 141.78
+                    },
+                    "uuid": "b0a5ca78-7cb1-4cea-b889-d7eda191e7c1"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Empreinte U3",
+                    "pos": {
+                        "x": 183.44,
+                        "y": 121.78
+                    },
+                    "uuid": "bc799262-809b-42c2-a641-4b6b4191c5a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'MountingHole_4.3mm_M4' ne correspond pas à la copie en librairie 'MountingHole'",
+            "items": [
+                {
+                    "description": "Empreinte H4",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 156.28
+                    },
+                    "uuid": "be5b1187-9fa4-4d2c-95cb-6949d05c0570"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP6",
+                    "pos": {
+                        "x": 172.44,
+                        "y": 146.78
+                    },
+                    "uuid": "c0168bab-1501-4416-91e7-77e21ccaad27"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R48",
+                    "pos": {
+                        "x": 185.44,
+                        "y": 147.78
+                    },
+                    "uuid": "c27bb63b-7124-4b50-b8f1-5951a4d5b2f9"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D5.0mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C6",
+                    "pos": {
+                        "x": 177.44,
+                        "y": 81.78
+                    },
+                    "uuid": "c2b84522-2ff9-4f7a-9244-cba279cb9f3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'WeActStudio_STM32H743_Mini_2x22' ne correspond pas à la copie en librairie 'WeActStudio'",
+            "items": [
+                {
+                    "description": "Empreinte U1",
+                    "pos": {
+                        "x": 105.44,
+                        "y": 35.78
+                    },
+                    "uuid": "c738a821-99c6-41c8-acc9-a30fca1b9b14"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'CP_Radial_D6.3mm_P2.50mm' ne correspond pas à la copie en librairie 'Capacitor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte C15",
+                    "pos": {
+                        "x": 101.44,
+                        "y": 136.78
+                    },
+                    "uuid": "ca7e56f2-1093-4a84-90a2-d601888830e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J10",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 101.78
+                    },
+                    "uuid": "cbb2ba53-b5b9-4249-8207-e3a8522e9225"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'DIP-8_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Empreinte U4",
+                    "pos": {
+                        "x": 189.44,
+                        "y": 82.78
+                    },
+                    "uuid": "d17c1fd2-36ad-4247-9f81-0c77384e01eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'D_DO-15_P12.70mm_Horizontal' ne correspond pas à la copie en librairie 'Diode_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D5",
+                    "pos": {
+                        "x": 221.94,
+                        "y": 98.28
+                    },
+                    "uuid": "fae6e072-818e-59f4-95f6-40cd51c41572"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'DIP-20_W7.62mm' ne correspond pas à la copie en librairie 'Package_DIP'",
+            "items": [
+                {
+                    "description": "Empreinte U2",
+                    "pos": {
+                        "x": 123.44,
+                        "y": 121.78
+                    },
+                    "uuid": "d8a84ea3-9bd8-43b9-b2dc-2353655dfdee"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'Module_W5500_Ethernet_55x28mm' ne correspond pas à la copie en librairie 'WeActStudio'",
+            "items": [
+                {
+                    "description": "Empreinte J8",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 33.78
+                    },
+                    "uuid": "e1bef7ba-f14a-4c7a-803e-7420b446daec"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'MountingHole_4.3mm_M4' ne correspond pas à la copie en librairie 'MountingHole'",
+            "items": [
+                {
+                    "description": "Empreinte H3",
+                    "pos": {
+                        "x": 221.94,
+                        "y": 156.28
+                    },
+                    "uuid": "e30a1164-fc4e-4587-8179-9e54be8563b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal' ne correspond pas à la copie en librairie 'Resistor_THT'",
+            "items": [
+                {
+                    "description": "Empreinte R46",
+                    "pos": {
+                        "x": 181.44,
+                        "y": 135.78
+                    },
+                    "uuid": "e94d6b5b-8e1d-41e7-9cf6-5cc11854d2d8"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal' ne correspond pas à la copie en librairie 'TerminalBlock_Phoenix'",
+            "items": [
+                {
+                    "description": "Empreinte J1",
+                    "pos": {
+                        "x": 36.94,
+                        "y": 33.78
+                    },
+                    "uuid": "ec51cb89-72e4-4496-ba27-f2e1305c063b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'LED_D3.0mm' ne correspond pas à la copie en librairie 'LED_THT'",
+            "items": [
+                {
+                    "description": "Empreinte D1",
+                    "pos": {
+                        "x": 66.44,
+                        "y": 47.78
+                    },
+                    "uuid": "fb821826-eb93-454c-8980-d10b7c296b4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "L’empreinte 'TestPoint_THTPad_D1.5mm_Drill0.7mm' ne correspond pas à la copie en librairie 'TestPoint'",
+            "items": [
+                {
+                    "description": "Empreinte TP4",
+                    "pos": {
+                        "x": 108.44,
+                        "y": 142.78
+                    },
+                    "uuid": "ff8c7eb3-b5d8-4fdf-aaf6-3629324b2f4b"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        },
+        {
+            "description": "Epaisseur de texte hors de plage (Caractères de police TrueType avec épaisseur de contour insuffisante)",
+            "items": [
+                {
+                    "description": "Texte PCB 'MEEM LinuxCNC Controller H743 V1.1 - Remora ETHERNET 01/2007' surF.Silkscreen",
+                    "pos": {
+                        "x": 129.44,
+                        "y": 20.32
+                    },
+                    "uuid": "b5116ffb-f945-4cd2-93a2-58210b12d3a4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_thickness"
+        },
+        {
+            "description": "Marge de sérigraphie (configuration des contraintes de la sérigraphie isolation 0,1500 mm; réel 0,0788 mm)",
+            "items": [
+                {
+                    "description": "Champ référence de D4",
+                    "pos": {
+                        "x": 141.06,
+                        "y": 143.38
+                    },
+                    "uuid": "7f8e1710-5c24-50cd-abd8-bd0862653510"
+                },
+                {
+                    "description": "Rectangle de D4 sur F.Silkscreen",
+                    "pos": {
+                        "x": 145.93,
+                        "y": 149.43
+                    },
+                    "uuid": "a75fce85-4449-5f15-8019-af237b273364"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle de R9 sur F.Silkscreen",
+                    "pos": {
+                        "x": 104.81,
+                        "y": 102.59
+                    },
+                    "uuid": "743640c5-4911-4e71-8953-c452931ac911"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.44,
+                        "y": 103.78
+                    },
+                    "uuid": "4e3d5ff9-cfdd-4eb8-b82d-9dedc6d53c21"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle de R18 sur F.Silkscreen",
+                    "pos": {
+                        "x": 80.75,
+                        "y": 96.41
+                    },
+                    "uuid": "51170ab1-9f85-485c-ae9d-202b5f7a638e"
+                },
+                {
+                    "description": "Via [E_STOP_MCU] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 86.4526,
+                        "y": 96.4872
+                    },
+                    "uuid": "70596562-ff1e-475b-bda1-0fe435da4ebc"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de J4 sur F.Silkscreen",
+                    "pos": {
+                        "x": 85.78,
+                        "y": 153.98
+                    },
+                    "uuid": "b31039de-760a-4b0e-bc9c-68544e3d0112"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 101.44,
+                        "y": 153.78
+                    },
+                    "uuid": "a65f3364-f089-45e1-88cc-49938cc4688e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C11 sur F.Silkscreen",
+                    "pos": {
+                        "x": 68.82,
+                        "y": 96.41
+                    },
+                    "uuid": "a6ed511c-7cc0-45ac-9ade-a861767631ac"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 71.44,
+                        "y": 95.78
+                    },
+                    "uuid": "a66b27c4-a6b3-4726-a5ca-68eb6d14024f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Cercle de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 168.69,
+                        "y": 136.78
+                    },
+                    "uuid": "454e1ffd-c294-4d7d-a660-326f00c24028"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.49,
+                        "y": 137.82
+                    },
+                    "uuid": "de9a2289-3dd9-43e6-a15d-a46e8cb85a17"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.53,
+                        "y": 137.82
+                    },
+                    "uuid": "5f763458-3faf-488d-ac10-da53c7bc7690"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.57,
+                        "y": 137.82
+                    },
+                    "uuid": "a809625b-d4d1-4945-b673-044296e20fd6"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.61,
+                        "y": 137.82
+                    },
+                    "uuid": "742fb4a8-8c18-4812-86f5-6ae2c5a0d7f6"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.65,
+                        "y": 137.82
+                    },
+                    "uuid": "f2fdd379-0713-4f10-8c23-db868ddbd2eb"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.69,
+                        "y": 137.82
+                    },
+                    "uuid": "e09aca3b-1555-4b4d-a5fe-2b8a608c0064"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.73,
+                        "y": 137.82
+                    },
+                    "uuid": "c62dc423-b280-4957-86a8-0acefa5c70d5"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.77,
+                        "y": 137.82
+                    },
+                    "uuid": "8f01f274-fa22-4f95-88e0-1e9a27f83dd3"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.81,
+                        "y": 137.82
+                    },
+                    "uuid": "46db4f02-d523-45df-b9d7-40438b785af0"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.85,
+                        "y": 137.82
+                    },
+                    "uuid": "51cd20eb-bfc8-4c8a-814a-ca628c45c0ce"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.89,
+                        "y": 137.82
+                    },
+                    "uuid": "85c13f4c-26c8-4360-a629-3bc10c2d9718"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.93,
+                        "y": 137.82
+                    },
+                    "uuid": "1651cc01-8703-4866-8c9f-0be2d1600ccc"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 170.97,
+                        "y": 137.82
+                    },
+                    "uuid": "f2d78ade-413a-487d-a287-24a59c3434a1"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 171.01,
+                        "y": 134.516
+                    },
+                    "uuid": "59fe25f2-0ee5-4677-aa9a-c3f3627e7b03"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 171.05,
+                        "y": 134.557
+                    },
+                    "uuid": "314663fb-970b-49e9-b90b-e678e19a2d10"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 171.09,
+                        "y": 134.599
+                    },
+                    "uuid": "dfba3ebe-d48f-454d-bbcd-36453a7595b3"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 171.13,
+                        "y": 134.643
+                    },
+                    "uuid": "5089d270-9154-4372-8457-6f33def511c2"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 171.17,
+                        "y": 134.689
+                    },
+                    "uuid": "b5ccdbcf-25bb-4ed7-94f5-96976d8a0dd4"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C17 sur F.Silkscreen",
+                    "pos": {
+                        "x": 171.21,
+                        "y": 134.736
+                    },
+                    "uuid": "3ab22e15-8118-4bd6-a6e2-b24f11b1322c"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 171.44,
+                        "y": 139.78
+                    },
+                    "uuid": "54f052b3-7d64-46fd-b434-3c3598333ac5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle de R8 sur F.Silkscreen",
+                    "pos": {
+                        "x": 108.81,
+                        "y": 102.59
+                    },
+                    "uuid": "06f410ec-a6e2-4f11-9261-b223e488e24d"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 105.44,
+                        "y": 103.78
+                    },
+                    "uuid": "4e3d5ff9-cfdd-4eb8-b82d-9dedc6d53c21"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment de C3 sur F.Silkscreen",
+                    "pos": {
+                        "x": 132.81,
+                        "y": 121.66
+                    },
+                    "uuid": "785c44df-3201-4782-a4e1-e9ff63b61b53"
+                },
+                {
+                    "description": "Via [GND] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 133.44,
+                        "y": 123.78
+                    },
+                    "uuid": "6e52ee94-2066-4ba2-887d-8f9b5fd7bb07"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle de R22 sur F.Silkscreen",
+                    "pos": {
+                        "x": 184.25,
+                        "y": 98.41
+                    },
+                    "uuid": "ea047fef-cff2-4fba-a4f9-08f52a8b7172"
+                },
+                {
+                    "description": "Via [X_ENA_3V3] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 187.14,
+                        "y": 98.48
+                    },
+                    "uuid": "d2de79a8-084f-4ade-8804-71fa859cd397"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Rectangle de R22 sur F.Silkscreen",
+                    "pos": {
+                        "x": 184.25,
+                        "y": 98.41
+                    },
+                    "uuid": "ea047fef-cff2-4fba-a4f9-08f52a8b7172"
+                },
+                {
+                    "description": "Via [Y1_ENA_3V3] sur F.Cu - B.Cu",
+                    "pos": {
+                        "x": 184.09,
+                        "y": 101.28
+                    },
+                    "uuid": "dc9eb910-35aa-46c5-8e8a-2ea315e4c365"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

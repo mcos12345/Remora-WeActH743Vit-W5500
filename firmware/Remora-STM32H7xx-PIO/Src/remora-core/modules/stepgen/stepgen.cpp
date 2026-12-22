@@ -123,8 +123,11 @@ void Stepgen::makePulses()
     frequencyCommand = *ptrFrequencyCommand;
     DDSaddValue = frequencyCommand * frequencyScale;
 
-    // Update DIR pin ahead of STEP pulse so DM556 >= 5 us DIR setup time is guaranteed
-    bool dirChanged = false;
+    // Update DIR pin ahead of STEP pulse.
+    // On direction reversal, defer stepping by 1 BaseThread tick (25 us at 40 kHz)
+    // instead of busy-waiting 5 us per axis inside TIM3 ISR: guarantees 25 us DIR
+    // setup time (5x DM556 5 us minimum) with zero cumulative ISR blocking even if
+    // all 4 axes reverse simultaneously.
     if (DDSaddValue != 0)
     {
         bool newForward = (DDSaddValue > 0);
@@ -132,7 +135,7 @@ void Stepgen::makePulses()
         {
             isForward = newForward;
             directionPin.set(isForward);
-            dirChanged = true;
+            return;
         }
     }
 
@@ -147,13 +150,6 @@ void Stepgen::makePulses()
     // If a step is to be made, set the step pin accordingly
     if (stepNow)
     {
-#if defined(DWT) && defined(DWT_CTRL_CYCCNTENA_Msk)
-        if (dirChanged && (DWT->CTRL & DWT_CTRL_CYCCNTENA_Msk))
-        {
-            uint32_t dirStart = DWT->CYCCNT;
-            while ((uint32_t)(DWT->CYCCNT - dirStart) < minPulseCycles) {}
-        }
-#endif
         stepPin.set(true);  // Set the step pin
 #if defined(DWT) && defined(DWT_CTRL_CYCCNTENA_Msk)
         stepStartCycles = DWT->CYCCNT;

@@ -138,11 +138,16 @@ RTAPI_MP_ARRAY_STRING(ctrl_type, JOINTS, "control type (pos or vel)");
 int PRU_base_freq = -1;
 RTAPI_MP_INT(PRU_base_freq, "PRU base thread frequency");
 
+int recv_timeout_us = 1500;
+RTAPI_MP_INT(recv_timeout_us, "UDP receive timeout per transfer in microseconds (default 1500)");
+
 #define DST_PORT 27181
 #define SRC_PORT 27181
 #define SEND_TIMEOUT_US 10
 #define RECV_TIMEOUT_US 10
 #define READ_PCK_DELAY_NS 10000
+#define MIN_RECV_TIMEOUT_US 100
+#define MAX_RECV_TIMEOUT_US 50000
 
 static int udpSocket = -1;
 static int errCount = 0;
@@ -157,7 +162,7 @@ static int UDP_init(void);
 static void update_freq(void *arg, long period);
 static void pru_write(void *arg, long period);
 static void pru_read(void *arg, long period);
-static void pru_transfer(int txSize, int rxSize);
+static bool pru_transfer(int txSize, int rxSize);
 static CONTROL parse_ctrl_type(const char *ctrl);
 
 /***********************************************************************
@@ -515,7 +520,10 @@ static void pru_read(void *arg, long period)
 
     if (*(data->enable)) {
         if ((*(data->reset) && !(data->resetOld)) || *(data->status)) {
-            pru_transfer(sizeof(txData.header), BUFFER_SIZE);
+            if (!pru_transfer(sizeof(txData.header), BUFFER_SIZE)) {
+                data->resetOld = *(data->reset);
+                return;
+            }
 
             switch (rxData.header) {
                 case PRU_DATA:
@@ -535,7 +543,7 @@ static void pru_read(void *arg, long period)
                         }
 
                         *(data->count[i]) = count[i];
-                        *(data->pos_fb[i]) = (float)(count[i]) / data->pos_scale[i];
+                        *(data->pos_fb[i]) = (double)(count[i]) / data->pos_scale[i];
                     }
 
                     for (i = 0; i < VARIABLES; i++) {
@@ -608,7 +616,9 @@ static void pru_write(void *arg, long period)
     }
 
     if (*(data->status)) {
-        pru_transfer(BUFFER_SIZE, sizeof(rxData.header));
+        if (!pru_transfer(BUFFER_SIZE, sizeof(rxData.header))) {
+            return;
+        }
 
         switch (rxData.header) {
             case PRU_DATA:
@@ -632,31 +642,50 @@ static void pru_write(void *arg, long period)
     }
 }
 
-static void pru_transfer(int txSize, int rxSize)
+static bool pru_transfer(int txSize, int rxSize)
 {
-    int ret;
+    ssize_t ret;
     long long t1, t2;
+    long long timeoutNs;
+    int clampedUs = recv_timeout_us;
+
+    if (clampedUs < MIN_RECV_TIMEOUT_US) clampedUs = MIN_RECV_TIMEOUT_US;
+    if (clampedUs > MAX_RECV_TIMEOUT_US) clampedUs = MAX_RECV_TIMEOUT_US;
+    timeoutNs = (long long)clampedUs * 1000LL;
 
     ret = send(udpSocket, txData.txBuffer, txSize, 0);
-    (void)ret;
+    if (ret != txSize) {
+        errCount++;
+        if (errCount > 2) {
+            *(data->status) = 0;
+            rtapi_print("Ethernet SEND ERROR (ret=%zd/%d): %s\n", ret, txSize, strerror(errno));
+        }
+        return false;
+    }
 
     t1 = rtapi_get_time();
     do {
         ret = recv(udpSocket, rxData.rxBuffer, rxSize, 0);
-        if (ret < 0) rtapi_delay(READ_PCK_DELAY_NS);
+        if (ret == rxSize) {
+            errCount = 0;
+            return true;
+        }
+        if (ret >= 0) {
+            /* Short/truncated UDP datagram: reject rather than consuming stale buffer bytes */
+            errno = EMSGSIZE;
+            break;
+        }
+        rtapi_delay(READ_PCK_DELAY_NS);
         t2 = rtapi_get_time();
-    } while ((ret < 0) && ((t2 - t1) < 200LL * 1000LL * 1000LL));
+    } while ((t2 - t1) < timeoutNs);
 
-    if (ret > 0) {
-        errCount = 0;
-    } else {
-        errCount++;
-    }
-
+    errCount++;
     if (errCount > 2) {
         *(data->status) = 0;
-        rtapi_print("Ethernet ERROR: %s\n", strerror(errno));
+        rtapi_print("Ethernet RECV ERROR (timeout=%dus, ret=%zd/%d): %s\n",
+                    clampedUs, ret, rxSize, strerror(errno));
     }
+    return false;
 }
 
 static CONTROL parse_ctrl_type(const char *ctrl)

@@ -47,6 +47,94 @@
 void SystemClock_Config(void);
 static void MPU_Config(void);
 
+#ifdef HAL_IWDG_MODULE_ENABLED
+static IWDG_HandleTypeDef g_hiwdg{};
+static bool g_iwdgStarted = false;
+#endif
+
+static void printResetCause(void)
+{
+    uint32_t rsr = RCC->RSR;
+    printf("\n[BOOT] MEEM LinuxCNC Controller H743 V1.1 — Reset cause (RSR=0x%08lX):", (unsigned long)rsr);
+    if (rsr & RCC_RSR_IWDG1RSTF) printf(" IWDG1");
+    if (rsr & RCC_RSR_SFTRSTF)   printf(" SFT");
+    if (rsr & RCC_RSR_PORRSTF)   printf(" POR");
+    if (rsr & RCC_RSR_PINRSTF)   printf(" PIN");
+    if (rsr & RCC_RSR_BORRSTF)   printf(" BOR");
+    if (rsr & RCC_RSR_WWDG1RSTF) printf(" WWDG1");
+    printf("\n");
+    __HAL_RCC_CLEAR_RESET_FLAGS();
+}
+
+void Remora_ForceSafeOutputs(void)
+{
+    /* Stop realtime step/servo timers immediately */
+    TIM3->CR1 &= ~TIM_CR1_CEN;
+    TIM2->CR1 &= ~TIM_CR1_CEN;
+
+#ifdef BOARD_WEACT_H743
+    /* Force all 4 DM556 ENABLE outputs HIGH (disabled, active-low drivers):
+     * X=PE1, Y1=PB7, Z=PA15, Y2=PC7 */
+    if (__HAL_RCC_GPIOE_IS_CLK_ENABLED()) {
+        GPIOE->BSRR = GPIO_PIN_1;                         /* X_ENA = HIGH (off) */
+        GPIOE->BSRR = ((uint32_t)GPIO_PIN_7 << 16);       /* COOLANT_FLOOD = LOW */
+    }
+    if (__HAL_RCC_GPIOB_IS_CLK_ENABLED()) {
+        GPIOB->BSRR = GPIO_PIN_7;                         /* Y1_ENA = HIGH (off) */
+        /* Only drive PB0 (SPINDLE_DIR) LOW if configured as push-pull output
+         * (on TestBench build, PB0 is WIZ_INT input) */
+        if ((GPIOB->MODER & 0x3UL) == 0x1UL) {
+            GPIOB->BSRR = ((uint32_t)GPIO_PIN_0 << 16);
+        }
+    }
+    if (__HAL_RCC_GPIOA_IS_CLK_ENABLED()) {
+        GPIOA->BSRR = GPIO_PIN_15;                        /* Z_ENA = HIGH (off) */
+        /* STEP PA0..PA3 and SPINDLE_PWM PA8 = LOW */
+        GPIOA->BSRR = ((uint32_t)(GPIO_PIN_0 | GPIO_PIN_1 | GPIO_PIN_2 | GPIO_PIN_3 | GPIO_PIN_8) << 16);
+    }
+    if (__HAL_RCC_GPIOC_IS_CLK_ENABLED()) {
+        GPIOC->BSRR = GPIO_PIN_7;                         /* Y2_ENA = HIGH (off) */
+        GPIOC->BSRR = ((uint32_t)GPIO_PIN_4 << 16);       /* SPINDLE_EN = LOW */
+    }
+    if (__HAL_RCC_TIM1_IS_CLK_ENABLED()) {
+        TIM1->CCR1 = 0UL;                                 /* Spindle PWM duty = 0% */
+    }
+#endif
+}
+
+void Remora_Watchdog_Start(void)
+{
+#ifdef HAL_IWDG_MODULE_ENABLED
+    if (g_iwdgStarted) {
+        return;
+    }
+    /* Freeze IWDG1 when halted by ST-Link debugger */
+    DBGMCU->APB4FZ1 |= DBGMCU_APB4FZ1_DBG_IWDG1;
+
+    /* LSI ~32 kHz (17..47 kHz), prescaler /64 -> ~500 Hz (2 ms/tick).
+     * Reload 1500 -> ~3.0 s typical (~2.04 s worst-case at 47 kHz LSI),
+     * safely above STM32H7 128 KB Flash sector erase time during TFTP updates
+     * while guaranteeing automatic hardware reset on any firmware lockup. */
+    g_hiwdg.Instance       = IWDG1;
+    g_hiwdg.Init.Prescaler = IWDG_PRESCALER_64;
+    g_hiwdg.Init.Window    = IWDG_WINDOW_DISABLE;
+    g_hiwdg.Init.Reload    = 1500U;
+    if (HAL_IWDG_Init(&g_hiwdg) == HAL_OK) {
+        g_iwdgStarted = true;
+        printf("[SAFE] Hardware IWDG1 enabled (~3.0 s)\n");
+    }
+#endif
+}
+
+void Remora_Watchdog_Feed(void)
+{
+#ifdef HAL_IWDG_MODULE_ENABLED
+    if (g_iwdgStarted) {
+        HAL_IWDG_Refresh(&g_hiwdg);
+    }
+#endif
+}
+
 #ifdef USE_USB_CDC
 #include "usb_cdc_log.h"
 #endif
@@ -85,7 +173,10 @@ int main(void)
     DWT->CYCCNT = 0UL;
     DWT->CTRL |= DWT_CTRL_CYCCNTENA_Msk;
 
-    /* Enable instruction cache                                               */
+    /* Enable instruction cache ONLY.
+     * NOTE: D-Cache is intentionally left DISABLED so SPI2 DMA (W5500) buffers
+     * stay coherent without manual SCB_CleanInvalidateDCache() or custom MPU
+     * non-cacheable SRAM sections. Do NOT enable D-Cache without reconfiguring MPU. */
     SCB_InvalidateICache();
     SCB_EnableICache();
 
@@ -96,9 +187,11 @@ int main(void)
     uart->init();
 
 #ifdef USE_USB_CDC
-    /* Non-blocking virtual USB CDC console on PA11/PA12 (HSI48+CRS) for PC logs */
+    /* Non-blocking virtual USB CDC on PA11/PA12 (HSI48+CRS) for PC logs */
     USB_CDC_Init();
 #endif
+
+    printResetCause();
 
 #ifdef ETH_CTRL
     /* ── LinuxCNC comms Ethernet (W5500 over SPI2) ───────────────────────── */
@@ -336,8 +429,16 @@ void MPU_Config(void)
 /* ── Error handler ───────────────────────────────────────────────────────── */
 void Error_Handler(void)
 {
-    printf("error\n\r");
     __disable_irq();
+    Remora_ForceSafeOutputs();
+    printf("\r\n[FATAL] Error_Handler -> outputs forced safe, resetting MCU...\r\n");
+    /* Short DWT delay (~5 ms) for UART byte shift-out, then clean system reset */
+    if (DWT->CTRL & DWT_CTRL_CYCCNTENA_Msk) {
+        uint32_t start = DWT->CYCCNT;
+        uint32_t waitCycles = (SystemCoreClock / 1000UL) * 5UL;
+        while ((uint32_t)(DWT->CYCCNT - start) < waitCycles) {}
+    }
+    NVIC_SystemReset();
     while (1) {}
 }
 

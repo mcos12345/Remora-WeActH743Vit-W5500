@@ -1,4 +1,6 @@
 #include "W5500_Networking.h"
+#include "remora-core/remora.h"
+#include "main.h"
 #ifdef USE_USB_CDC
 #include "usb_cdc_log.h"
 #endif
@@ -140,79 +142,70 @@ namespace network
 
     void udp_data_callback(void *arg, struct udp_pcb *upcb, struct pbuf *p, const ip_addr_t *addr, u16_t port)
     {
+        (void)arg;
+        if (p == NULL)
+        {
+            return;
+        }
+
+        /* Validate minimum header size before reading PRU command */
+        if (p->tot_len < sizeof(int32_t))
+        {
+            pbuf_free(p);
+            return;
+        }
+
+        rxData_t localRx{};
+        txData_t localTx{};
         uint16_t txlen = 0;
-        struct pbuf *txBuf;
 
-        /*
-        The pre Remora-core port used a ping pong buffer, but this was used throughout the core, which ours doesnt have.
-        instead we'll implement parts of a ring buffer. This doesn't mean the PRU will handle it, just detect it 
-        because the memcpy into the RX Buffer still works on the latest packet. 
-        */ 
+        int32_t rxHeader = 0;
+        pbuf_copy_partial(p, &rxHeader, sizeof(rxHeader), 0);
 
-        uint8_t next_head = (head + 1) & (RING_BUFFER_SIZE - 1);
-
-        if (next_head == tail) 
+        if (rxHeader == Config::pruRead)
         {
-            dropped_packets++;
-            printf("Warning, PRU is dropping packets. Dropped Packets: %d\n", dropped_packets);
-        } 
-        else 
-        {
-            // disabling the actual storage to the ring buffer for now
-            // ring_buffer[head].len = p->len;     // Copy payload into ring slot
-            //memcpy((void *)ring_buffer[head].data, p->payload, std::min((size_t)p->len, sizeof(rxData_t))); // ensures proper alignment to size of rxData_t which is alinged to 32 bytes
-            head = next_head;
-        }
-        
-        // ours will just process the latest entry. Again this doesn't handle the lost packet, parts of the ring buffer is just there to detect it. The PRU will always read the latest packet
-        assert(((uintptr_t)network::ptr_eth_comms->ptrRxData % alignof(rxData_t)) == 0);                   // rxBuffer is aligned to 32bits. Could easily end up in a situation where other platform builds don't respect this
-        size_t copyLen = std::min(static_cast<size_t>(p->len), sizeof(rxData_t));
-        pbuf_copy_partial(p, (void *)network::ptr_eth_comms->ptrRxData, static_cast<u16_t>(copyLen), 0);
+            /* PRU_READ sends 4-byte header only; never overwrite ptrRxData payload */
+            __disable_irq();
+            std::memcpy(&localTx, const_cast<const txData_t*>(network::ptr_eth_comms->ptrTxData), sizeof(txData_t));
+            __enable_irq();
 
-        //received a PRU request
-        if (network::ptr_eth_comms->ptrRxData->header == Config::pruRead)
-        {
-            network::ptr_eth_comms->ptrTxData->header = Config::pruData;
+            localTx.header = Config::pruData;
             txlen = Config::dataBuffSize;
             network::ptr_eth_comms->flag_new_data();
         }
-        else if (network::ptr_eth_comms->ptrRxData->header == Config::pruWrite)
+        else if (rxHeader == Config::pruWrite)
         {
-            network::ptr_eth_comms->ptrTxData->header = Config::pruAcknowledge;
-            txlen = Config::dataBuffSize;
-            network::ptr_eth_comms->flag_new_data();
+            /* PRU_WRITE must contain the full 64-byte rxData_t payload */
+            if (p->tot_len == Config::dataBuffSize)
+            {
+                pbuf_copy_partial(p, &localRx, Config::dataBuffSize, 0);
+
+                __disable_irq();
+                std::memcpy(const_cast<rxData_t*>(network::ptr_eth_comms->ptrRxData), &localRx, sizeof(rxData_t));
+                std::memcpy(&localTx, const_cast<const txData_t*>(network::ptr_eth_comms->ptrTxData), sizeof(txData_t));
+                __enable_irq();
+
+                localTx.header = Config::pruAcknowledge;
+                txlen = Config::dataBuffSize;
+                network::ptr_eth_comms->flag_new_data();
+            }
         }
 
         if (txlen > 0)
         {
-            // allocate pbuf from RAM
-            txBuf = pbuf_alloc(PBUF_TRANSPORT, txlen, PBUF_RAM);
+            struct pbuf *txBuf = pbuf_alloc(PBUF_TRANSPORT, txlen, PBUF_RAM);
 
             if (txBuf != NULL)
             {
-                // copy the data into the buffer
-                pbuf_take(txBuf, (char*)&network::ptr_eth_comms->ptrTxData->txBuffer, txlen);
-
-                // Connect to the remote client
+                pbuf_take(txBuf, &localTx.txBuffer, txlen);
                 udp_connect(upcb, addr, port);
-
-                // Send a Reply to the Client
                 udp_send(upcb, txBuf);
-
-                // free the UDP connection, so we can accept new clients
                 udp_disconnect(upcb);
-
-                // Free the p_tx buffer
                 pbuf_free(txBuf);
             }
         }
 
-        // Free the p buffer
         pbuf_free(p);
-
-        // since these memory operations are blocking, only update the tail if we reach the end of this function. The idea is that the dropped packets algo above will only cause use issues if the interrupt is refired before this function completes
-        // TODO - see if we can fire an update callback instead to update the tail once Remora has finished processing the data. 
-        tail = (tail + 1) & (RING_BUFFER_SIZE - 1);        
     }
 
     void network_initialize(wiz_NetInfo net_info)
@@ -269,7 +262,6 @@ namespace lwip
     int32_t send_lwip(uint8_t sn, uint8_t *buf, uint16_t len)
     {
         uint16_t freesize = 0;
-        //uint8_t tmp = getSn_SR(sn);
         getSn_SR(sn);
 
         freesize = getSn_TxMAX(sn);
@@ -278,23 +270,34 @@ namespace lwip
 
         wiz_send_data(sn, buf, len);
         setSn_CR(sn, Sn_CR_SEND);
-        while (getSn_CR(sn))
-            ;
 
+        const uint32_t crTimeoutCycles = (SystemCoreClock / 1000UL) * 5UL;   /* 5 ms */
+        uint32_t start = DWT->CYCCNT;
+        while (getSn_CR(sn))
+        {
+            if ((uint32_t)(DWT->CYCCNT - start) >= crTimeoutCycles)
+            {
+                return -1;
+            }
+        }
+
+        const uint32_t txTimeoutCycles = (SystemCoreClock / 1000UL) * 10UL;  /* 10 ms */
+        start = DWT->CYCCNT;
         while (1)
         {
             uint8_t IRtemp = getSn_IR(sn);
             if (IRtemp & Sn_IR_SENDOK)
             {
                 setSn_IR(sn, Sn_IR_SENDOK);
-                // printf("Packet sent ok\n");
                 break;
             }
             else if (IRtemp & Sn_IR_TIMEOUT)
             {
                 setSn_IR(sn, Sn_IR_TIMEOUT);
-                // printf("Socket is closed\n");
-                //  There was a timeout
+                return -1;
+            }
+            if ((uint32_t)(DWT->CYCCNT - start) >= txTimeoutCycles)
+            {
                 return -1;
             }
         }
@@ -336,14 +339,16 @@ namespace lwip
 
     err_t netif_output(struct netif *netif, struct pbuf *p)
     {
+        (void)netif;
         uint32_t tot_len = 0;
-
-        memset(tx_frame, 0x00, sizeof(tx_frame));
 
         for (struct pbuf *q = p; q != NULL; q = q->next)
         {
+            if ((tot_len + q->len) > sizeof(tx_frame))
+            {
+                return ERR_BUF;
+            }
             memcpy(tx_frame + tot_len, q->payload, q->len);
-
             tot_len += q->len;
 
             if (q->len == q->tot_len)
@@ -352,15 +357,18 @@ namespace lwip
             }
         }
 
-        if (tot_len < 60)
+        if (tot_len < 60U)
         {
-            // pad
-            tot_len = 60;
+            /* Zero-pad short Ethernet frames only (instead of clearing full 1542 B) */
+            memset(tx_frame + tot_len, 0x00, 60U - tot_len);
+            tot_len = 60U;
         }
 
-        ethernet_frame_crc(tx_frame, tot_len); // originally stored: uint32_t crc = ethernet_frame_crc(tx_frame, tot_len);
-
-        send_lwip(0, tx_frame, tot_len);
+        /* Note: W5500 appends the 4-byte Ethernet FCS in hardware; no software CRC32 needed */
+        if (send_lwip(SOCKET_MACRAW, tx_frame, static_cast<uint16_t>(tot_len)) < 0)
+        {
+            return ERR_IF;
+        }
 
         return ERR_OK;
     }
@@ -530,20 +538,28 @@ namespace wiznet
                 ;
         }
     #elif (_WIZCHIP_ == W5500)
-        /* Read version register */
-        uint8_t ver = getVERSIONR();
-        printf("W5500 VERSIONR = 0x%02x (expected 0x04)\n", ver);
-        if (ver != 0x04)
+        /* Read version register with bounded reset retries */
+        uint8_t ver = 0;
+        for (int attempt = 1; attempt <= 5; ++attempt)
         {
-            printf(" ACCESS ERR : VERSION != 0x04, read value = 0x%02x\n", ver);
-
-            while (1)
+            ver = getVERSIONR();
+            printf("W5500 VERSIONR = 0x%02x (expected 0x04, attempt %d/5)\n", ver, attempt);
+            if (ver == 0x04)
             {
-#ifdef USE_USB_CDC
-                USB_CDC_Poll();
-#endif
-                delay_ms(1);
+                return;
             }
+#ifdef USE_USB_CDC
+            USB_CDC_Poll();
+#endif
+            wizchip_reset();
+        }
+        printf(" ACCESS ERR : VERSION != 0x04 after 5 attempts (last=0x%02x)\n", ver);
+        while (1)
+        {
+#ifdef USE_USB_CDC
+            USB_CDC_Poll();
+#endif
+            delay_ms(10);
         }
     #endif
     }
@@ -708,7 +724,7 @@ namespace tftp
         tftp_connection_args *args = (tftp_connection_args *)_args;
         static uint8_t data_buffer[512] __attribute__((aligned(32))); // the size of a TFTP block, zero-padded on each write
 
-        if (pkt_buf == NULL || args == NULL || pkt_buf->len != pkt_buf->tot_len)
+        if (pkt_buf == NULL || args == NULL || pkt_buf->len != pkt_buf->tot_len || pkt_buf->len < TFTP_DATA_PKT_HDR_LEN)
         {
             if (pkt_buf != NULL)
             {
@@ -736,6 +752,7 @@ namespace tftp
             // Write received 512-byte TFTP block into flash if within upload region
             if ((Flash_Write_Address + 512U) <= Platform_Config::JSON_upload_end_address)
             {
+                Remora_Watchdog_Feed();
                 uint8_t status = static_cast<uint8_t>(unlock_flash());
 #if defined(STM32H7xx)
                 if (status == HAL_OK)
@@ -754,6 +771,7 @@ namespace tftp
                 }
 #endif
                 lock_flash();
+                Remora_Watchdog_Feed();
 
                 // Increment the write address
                 Flash_Write_Address = Flash_Write_Address + 512U;
@@ -825,10 +843,12 @@ namespace tftp
         udp_recv(upcb, IAP_wrq_recv_callback, args);
 
         total_count = 0;
+        Remora_Watchdog_Feed();
         if((unlock_flash()) == 0) {
             mass_erase_upload_storage();
         }
-        lock_flash();        
+        lock_flash();
+        Remora_Watchdog_Feed();
 
         Flash_Write_Address = Platform_Config::JSON_upload_start_address;
 
@@ -851,40 +871,59 @@ namespace tftp
     static void IAP_tftp_recv_callback(void *arg, struct udp_pcb *upcb, struct pbuf *pkt_buf,
                             const ip_addr_t *addr, u16_t port)
     {
+        (void)arg;
+        (void)upcb;
         tftp_opcode op;
         struct udp_pcb *upcb_tftp_data;
         err_t err;
 
-        /* create new UDP PCB structure */
-        upcb_tftp_data = udp_new();
-        if (!upcb_tftp_data)
+        if (pkt_buf == NULL)
         {
-            /* Error creating PCB. Out of Memory  */
             return;
         }
 
-        /* bind to port 0 to receive next available free port */
-        /* NOTE:  This is how TFTP works.  There is a UDP PCB for the standard port
-        * 69 which al transactions begin communication on, however, _all_ subsequent
-        * transactions for a given "stream" occur on another port  */
-        err = udp_bind(upcb_tftp_data, IP_ADDR_ANY, 0);
-        if (err != ERR_OK)
+        if (pkt_buf->len < TFTP_OPCODE_LEN)
         {
-            /* Unable to bind to port */
+            pbuf_free(pkt_buf);
+            return;
+        }
+
+        /* Safety: never allow Flash erase / TFTP config write while CNC is actively running */
+        if (Remora::isMachineRunning())
+        {
+            printf("[SAFE] TFTP request rejected while CNC is in Running state\n");
+            pbuf_free(pkt_buf);
             return;
         }
 
         op = IAP_tftp_decode_op((char*)pkt_buf->payload);
         if (op != TFTP_WRQ)
         {
-            /* remove PCB */
-            udp_remove(upcb_tftp_data);
+            pbuf_free(pkt_buf);
+            return;
         }
-        else
+
+        /* create new UDP PCB structure */
+        upcb_tftp_data = udp_new();
+        if (!upcb_tftp_data)
         {
-            /* Start the TFTP write mode*/
-            IAP_tftp_process_write(upcb_tftp_data, addr, port);
+            /* Error creating PCB. Out of Memory */
+            pbuf_free(pkt_buf);
+            return;
         }
+
+        /* bind to port 0 to receive next available free port */
+        err = udp_bind(upcb_tftp_data, IP_ADDR_ANY, 0);
+        if (err != ERR_OK)
+        {
+            /* Unable to bind to port: clean up both PCB and pbuf */
+            udp_remove(upcb_tftp_data);
+            pbuf_free(pkt_buf);
+            return;
+        }
+
+        /* Start the TFTP write mode */
+        IAP_tftp_process_write(upcb_tftp_data, addr, port);
         pbuf_free(pkt_buf);
     }
 

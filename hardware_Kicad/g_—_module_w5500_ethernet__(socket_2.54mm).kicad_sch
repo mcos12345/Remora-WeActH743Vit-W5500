@@ -5,9 +5,9 @@
 	(uuid "7722ebb3-9c0d-4c1a-af10-73771d001849")
 	(paper "A4")
 	(title_block
-		(title "MEEM LinuxCNC Controller H743 V1.00 — Remora ETHERNET")
-		(date "2026-12-14")
-		(rev "V1.00")
+		(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+		(date "2026-12-21")
+		(rev "V1.1")
 		(company "MEEM")
 		(comment 1 "G — Module Ethernet W5500 (Socket 2×5)")
 	)
@@ -1291,7 +1291,7 @@
 			(uuid "8dff2703-a0d0-4170-8481-ecc46988bc1b")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/7722ebb3-9c0d-4c1a-af10-73771d001849"
 					(reference "#PWR_7722eb_003")
 					(unit 1)
@@ -1370,7 +1370,7 @@
 			(uuid "baccdb19-6ec3-492f-8d8e-938ee2fd59c6")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/7722ebb3-9c0d-4c1a-af10-73771d001849"
 					(reference "R13")
 					(unit 1)
@@ -1473,7 +1473,7 @@
 			(uuid "775fc295-9bd4-4f47-ace1-ef5e2df360b9")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/7722ebb3-9c0d-4c1a-af10-73771d001849"
 					(reference "J8")
 					(unit 1)
@@ -1550,7 +1550,7 @@
 			(uuid "727ab68a-2a2e-48fb-967f-8dbaa895b8c0")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/7722ebb3-9c0d-4c1a-af10-73771d001849"
 					(reference "#PWR_7722eb_001")
 					(unit 1)
@@ -1627,7 +1627,7 @@
 			(uuid "1d0cf074-fad7-4604-ab2e-b9ecffb4f2d4")
 		)
 		(instances
-			(project "cnc_breakout_h743_V1.00"
+			(project "cnc_breakout_h743_V1.1"
 				(path "/694290d1-64d1-4bcf-9dc7-9337c935c3ee/7722ebb3-9c0d-4c1a-af10-73771d001849"
 					(reference "#PWR_7722eb_002")
 					(unit 1)

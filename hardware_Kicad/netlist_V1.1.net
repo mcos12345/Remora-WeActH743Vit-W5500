@@ -1,0 +1,10212 @@
+(export
+	(version "E")
+	(design
+		(source "/home/rachid4476/Desktop/v3.4/hardware_Kicad/cnc_breakout_h743_V1.1.kicad_sch")
+		(date "2026-12-21T15:18:43")
+		(tool "Eeschema 10.0.8")
+		(textvar
+			(name "AUTEUR") "RACHID ESSAYEH")
+		(textvar
+			(name "PROJET") "CNC Breakout WeAct H743")
+		(textvar
+			(name "VERSION") "v2")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "cnc_breakout_h743_V1.1.kicad_sch")
+				(comment
+					(number "1")
+					(value "CNC Breakout STM32H743 — 4× DM556 + W5500 Ethernet (SPI2) + LM358 0-10V + 2× 74HCT245 (sans encodeurs)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+			(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+				(comment
+					(number "1")
+					(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "3")
+			(name "/B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)/")
+			(tstamps "/50817624-cf8f-4484-bb1b-0ecbf3f9d4a9/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "cnc_breakout_weact_stm32h743_—_grblhal.kicad_sch")
+				(comment
+					(number "1")
+					(value "B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "4")
+			(name "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+			(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+				(comment
+					(number "1")
+					(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "5")
+			(name "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+			(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "moteurs.kicad_sch")
+				(comment
+					(number "1")
+					(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "6")
+			(name "/G — Module Ethernet W5500 (Socket 2×5)/")
+			(tstamps "/7722ebb3-9c0d-4c1a-af10-73771d001849/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "g_—_module_w5500_ethernet__(socket_2.54mm).kicad_sch")
+				(comment
+					(number "1")
+					(value "G — Module Ethernet W5500 (Socket 2×5)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "7")
+			(name "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+			(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+				(comment
+					(number "1")
+					(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "8")
+			(name "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+			(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			(title_block
+				(title "MEEM LinuxCNC Controller H743 V1.1 — Remora ETHERNET")
+				(company "MEEM")
+				(rev "V1.1")
+				(date "2026-12-21")
+				(source "j_—_options_ox_cnc.kicad_sch")
+				(comment
+					(number "1")
+					(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "a8ed8c67-8910-4afb-a6bf-85cce5b51fdb")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "fdd784ce-20ab-4d28-8f72-0477ff8fc616")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C15")
+			(value "100uF_16V")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(description "Polarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "e31bb49c-f24d-4d71-a061-894927c2a85e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C16")
+			(value "100uF_16V")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(description "Polarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "251319e1-3566-4958-b872-770432c9c503")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C17")
+			(value "10uF_25V")
+			(footprint "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+			(description "Polarized capacitor")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D6.3mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "7928be2d-19fc-405f-b289-b0a228434653")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "LED_Verte_3V3")
+			(footprint "LED_THT:LED_D3.0mm")
+			(fields
+				(field
+					(name "Footprint") "LED_THT:LED_D3.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "e4001bc5-486b-4ba2-b697-ccbbd3aac7ca")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D2")
+			(value "LED_Rouge_5V")
+			(footprint "LED_THT:LED_D3.0mm")
+			(fields
+				(field
+					(name "Footprint") "LED_THT:LED_D3.0mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "LED")
+				(description "Light emitting diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "LED diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "LED* LED_SMD:* LED_THT:*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "c34b8483-2c70-4a4f-8624-605d7c7bb77b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D3")
+			(value "P6KE15CA")
+			(footprint "Diode_THT:D_DO-15_P12.70mm_Horizontal")
+			(description "Zener diode")
+			(fields
+				(field
+					(name "Footprint") "Diode_THT:D_DO-15_P12.70mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "17563479-0078-4c41-971a-02db89e317f8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D4")
+			(value "1N5822RL")
+			(footprint "Diode_THT:D_DO-201AD_P15.24mm_Horizontal")
+			(datasheet "http://www.vishay.com/docs/88525/1n5817.pdf")
+			(description "40V 3A Schottky Barrier Rectifier Diode, DO-201AD")
+			(fields
+				(field
+					(name "Footprint") "Diode_THT:D_DO-201AD_P15.24mm_Horizontal")
+				(field
+					(name "Datasheet") "http://www.vishay.com/docs/88525/1n5817.pdf")
+				(field
+					(name "Description") "40V 3A Schottky Barrier Rectifier Diode, DO-201AD")
+			)
+			(libsource
+				(lib "Diode")
+				(part "1N5819")
+				(description "40V 1A Schottky Barrier Rectifier Diode, DO-41")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode Schottky")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "D*DO?41*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "d3374f79-4561-4c43-9cb5-359fac7be3f6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "PWR_IN_5V")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "ee83f7c1-5566-49a8-93f4-0f6ac12aea1d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "PWR_AUX_3V3_12V")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "49d84ad9-382e-4282-982d-aaa5b41da21f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "e682a6b3-2cf4-4c0e-913f-72ef1d0f1867")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "7254c9ea-7ea9-4280-8426-af6252be9bdc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP1")
+			(value "+5V")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "9de0096d-57e9-4169-9465-016dff958e9d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP2")
+			(value "+3V3")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "13afeb72-63e0-4419-8420-81cd69294edf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP3")
+			(value "+12V")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "49851f72-e1a3-4af6-8b81-204d153555c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP4")
+			(value "GND")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "10fdb796-4900-49e7-bee9-8edcf8aebff3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP5")
+			(value "Z_ENA_3V3")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "dfc073de-7500-4473-858e-b3ae0c43a7a5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP6")
+			(value "SPINDLE_PWM")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "fffc1338-1650-4244-a633-5223df18d516")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "TP7")
+			(value "VFD_0_10V")
+			(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+			(description "test point")
+			(fields
+				(field
+					(name "Footprint") "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(libsource
+				(lib "Connector")
+				(part "TestPoint")
+				(description "test point")
+			)
+			(property
+				(name "Sheetname")
+				(value "A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "a_—_alimentation__(12v_in_→_5v_+_3.3v).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "test point tp")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Pin* Test*")
+			)
+			(sheetpath
+				(names "/A — Alimentation & LEDs Témoins (+5V, +3.3V, +12V)/")
+				(tstamps "/fdda371b-5f0b-406b-8468-c90b5b17a12f/")
+			)
+			(tstamps "d3a04e1d-9c3a-4ea8-bcce-3642f12ea00e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J17")
+			(value "EXT_GPIO_2x6")
+			(footprint "WeActStudio:PinHeader_2x06_P2.54mm_Vertical_DIY")
+			(description "Header 2x6 2.54mm extension GPIO 3.3V")
+			(fields
+				(field
+					(name "Footprint") "WeActStudio:PinHeader_2x06_P2.54mm_Vertical_DIY")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Header 2x6 2.54mm extension GPIO 3.3V")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x06_Odd_Even")
+				(description "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "cnc_breakout_weact_stm32h743_—_grblhal.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)/")
+				(tstamps "/50817624-cf8f-4484-bb1b-0ecbf3f9d4a9/")
+			)
+			(tstamps "04f03f9b-7bb1-45d8-9b5a-eab51b6ab191")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "WeAct_STM32H743VIT6")
+			(footprint "WeActStudio:WeActStudio_STM32H743_Mini_2x22")
+			(fields
+				(field
+					(name "Footprint") "WeActStudio:WeActStudio_STM32H743_Mini_2x22")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WeActStudio")
+				(part "WeActStudio_STM32H743")
+				(description "WeAct Mini STM32H743VIT6 — Brochage officiel IntLib (33.02mm)")
+			)
+			(property
+				(name "Sheetname")
+				(value "B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "cnc_breakout_weact_stm32h743_—_grblhal.kicad_sch")
+			)
+			(sheetpath
+				(names "/B — MCU WeAct Studio Mini STM32H743VIT6 (88 broches)/")
+				(tstamps "/50817624-cf8f-4484-bb1b-0ecbf3f9d4a9/")
+			)
+			(tstamps "4e5541ff-0072-41e8-ad20-c3296d975c4b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "87")
+						)
+						(pin
+							(num "88")
+						)
+						(pin
+							(num "85")
+						)
+						(pin
+							(num "86")
+						)
+						(pin
+							(num "83")
+						)
+						(pin
+							(num "84")
+						)
+						(pin
+							(num "81")
+						)
+						(pin
+							(num "82")
+						)
+						(pin
+							(num "79")
+						)
+						(pin
+							(num "80")
+						)
+						(pin
+							(num "77")
+						)
+						(pin
+							(num "78")
+						)
+						(pin
+							(num "75")
+						)
+						(pin
+							(num "76")
+						)
+						(pin
+							(num "73")
+						)
+						(pin
+							(num "74")
+						)
+						(pin
+							(num "71")
+						)
+						(pin
+							(num "72")
+						)
+						(pin
+							(num "69")
+						)
+						(pin
+							(num "70")
+						)
+						(pin
+							(num "67")
+						)
+						(pin
+							(num "68")
+						)
+						(pin
+							(num "65")
+						)
+						(pin
+							(num "66")
+						)
+						(pin
+							(num "63")
+						)
+						(pin
+							(num "64")
+						)
+						(pin
+							(num "61")
+						)
+						(pin
+							(num "62")
+						)
+						(pin
+							(num "59")
+						)
+						(pin
+							(num "60")
+						)
+						(pin
+							(num "57")
+						)
+						(pin
+							(num "58")
+						)
+						(pin
+							(num "55")
+						)
+						(pin
+							(num "56")
+						)
+						(pin
+							(num "53")
+						)
+						(pin
+							(num "54")
+						)
+						(pin
+							(num "51")
+						)
+						(pin
+							(num "52")
+						)
+						(pin
+							(num "49")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "46")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "ae452ab0-4e51-4e54-ae70-dfcf315ad9ef")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C4")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "4f53af3e-52c2-4331-a0e8-e79d9e727950")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "bc4c1da0-d6cc-42da-839d-1da8209d32f5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "19f42ecd-2c56-4da4-9846-0f8da3604b0e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R5")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "17791b37-a157-496f-8b32-02ebc23628a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R6")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "02e610b7-d10c-42f2-96ff-80203a28045c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R7")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "0251b53d-b94b-4d32-9052-ba47331fe826")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R8")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "3f95b832-8e76-4985-a73f-9f7923d10280")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R9")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "c2d0971d-e0fb-4a06-82f7-9e73afd6b27f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R10")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "51499c9b-a460-4f72-ad68-4145dbefaa20")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R11")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "c489b7e7-e2b6-4c82-a304-a43c93341d87")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R12")
+			(value "20k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "c4fbe686-ebb7-417a-8d35-12d48ccf32dc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R49")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "927354ff-8bca-45b7-8c5d-a9d24bb6ded4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R50")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "9cbcf0bb-0c5f-42d7-aef0-dab4eb520da1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R51")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "0dcca3c2-3903-4fb7-b3e1-15a058c172ea")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R52")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Pull-down securite reset STM32 (V1.1)")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Pull-down securite reset STM32 (V1.1)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "63efe542-98f1-5b6d-96b8-786a91827509")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R53")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Pull-down securite reset STM32 (V1.1)")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Pull-down securite reset STM32 (V1.1)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "a014997f-312a-5f1d-8cfc-872e976b4079")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R54")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Pull-down securite reset STM32 (V1.1)")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Pull-down securite reset STM32 (V1.1)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "fe44afd5-62d6-5593-b152-39cff8b45f23")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "74HCT245")
+			(footprint "Package_DIP:DIP-20_W7.62mm")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-20_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "74xx")
+				(part "74LS245")
+				(description "Octal BUS Transceivers, 3-State outputs")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "TTL BUS 3State")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP?20*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "ffea359f-1ab8-4feb-be44-c332ba9c652d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U3")
+			(value "74HCT245")
+			(footprint "Package_DIP:DIP-20_W7.62mm")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-20_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "74xx")
+				(part "74LS245")
+				(description "Octal BUS Transceivers, 3-State outputs")
+			)
+			(property
+				(name "Sheetname")
+				(value "C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "c_—_sn74hct245n__buffer_3.3v→5v__(dip-20).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "TTL BUS 3State")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "DIP?20*")
+			)
+			(sheetpath
+				(names "/C — Buffers 3.3V→5V SN74HCT245N (U2 + U3 DIP-20)/")
+				(tstamps "/02dc560a-d1ab-42b0-9f5c-30aa6b480910/")
+			)
+			(tstamps "e87a7613-42d9-4352-b4e5-ad72b6da805f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "AXIS_X_DM556")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "e003767b-27d2-4a31-8180-a35636b85f07")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "AXIS_Y1_DM556")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "8c0cc99b-2891-4f8c-a1a3-e8d834d5c1f2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J5")
+			(value "AXIS_Z_DM556")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "70576ca9-efec-4ff2-a2c3-40abf8ae495a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J6")
+			(value "AXIS_Y2_DM556")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "82ccd95d-a385-40bc-adb5-b149d4490974")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J7")
+			(value "AUX_SPINDLE_5V")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "badf4fb0-f8ad-493d-a00b-231e9f75bd8d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R34")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "3ecdeb67-1f01-43ae-9c11-45f9728f5cdf")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R35")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "ccf22b9d-27c5-47a9-91b0-eb433e57bbde")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R36")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "687f439f-f958-4634-8f73-ab84e31ccba0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R37")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "7d7424b3-a3b9-4f18-bed6-4d79a77f5da6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R38")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "875abe7b-7504-42bd-b277-9473d9c5be3e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R39")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "1e7102cb-fdc1-491b-9469-5aa31c9f24ac")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R40")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "bb614b96-91e2-49d2-b9cc-3d4fdec14c32")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R41")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "2ff5aca0-5caa-4bea-84aa-3eb8becbf44c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R42")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "64caed09-c06a-4e23-bf68-3d4896abb7bc")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R43")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "ea35055e-8937-4b88-acdc-0f9ba5e3c7f2")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R44")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "726f84b8-0728-4b9e-8a7e-c92ca5c4665a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R45")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "d6f0f4f0-4311-4ab0-b122-317da48cadf3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R46")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "4d25613d-390e-4688-bd98-6b49c867ae68")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R47")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "b3702ee6-a11b-42ce-8436-fad659b7937f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R48")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V")
+			)
+			(property
+				(name "Sheetfile")
+				(value "moteurs.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/E — Drivers Moteurs DM556 & Sorties Auxiliaires 5V/")
+				(tstamps "/ff05812c-b0e0-4d40-aab6-5f5cb93f9012/")
+			)
+			(tstamps "beca4f20-ff4f-45fb-b8e6-1ebb266d6fd1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J8")
+			(value "W5500_Ethernet")
+			(footprint "WeActStudio:Module_W5500_Ethernet_55x28mm")
+			(fields
+				(field
+					(name "Footprint") "WeActStudio:Module_W5500_Ethernet_55x28mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_02x05_Odd_Even")
+				(description "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "G — Module Ethernet W5500 (Socket 2×5)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "g_—_module_w5500_ethernet__(socket_2.54mm).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_2x??_*")
+			)
+			(sheetpath
+				(names "/G — Module Ethernet W5500 (Socket 2×5)/")
+				(tstamps "/7722ebb3-9c0d-4c1a-af10-73771d001849/")
+			)
+			(tstamps "785d7d44-f03e-4bb0-91f1-3a197890e973")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R13")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "G — Module Ethernet W5500 (Socket 2×5)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "g_—_module_w5500_ethernet__(socket_2.54mm).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/G — Module Ethernet W5500 (Socket 2×5)/")
+				(tstamps "/7722ebb3-9c0d-4c1a-af10-73771d001849/")
+			)
+			(tstamps "607e8fb0-67cf-44a9-9e3f-3635de5ec3b8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C7")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "4d7e1511-ac4e-4e31-980b-9d6cf24839d3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C8")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "3e5c222f-7b95-4df3-a498-a5ae0b8c2080")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C9")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "c5c8f49a-bc7d-419f-ab4e-def87ff49e42")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C10")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "587781b0-9cb5-4d17-aef1-ee5b707a6727")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C11")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "c8f46a21-589d-47f0-8ff7-bc8f0c93d47d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C12")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "01f9883d-3166-4a19-a0f5-1944c9a8184f")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C13")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "244c60f1-c440-46e4-9bdc-d6a87d91ac78")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C14")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "6a24a59c-46c4-4bd9-9043-d8fc1797c813")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J9")
+			(value "OPTO_IN_LIMITS")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "a554da0b-547e-4141-925a-7b2fc2b47a5c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J10")
+			(value "OPTO_IN_CTRL")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "76e719e4-fe2c-4fb2-be0a-66b2e9fc83c8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J16")
+			(value "OPTO_PWR_3V3_GND")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-4-5.08_1x04_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "61bf06f4-08f9-4124-a407-805795e13d49")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J18")
+			(value "ESTOP_NC")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "add3cd3b-83df-4b82-916f-70e57f3e0621")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R14")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "ad2379bd-072a-412f-b3c7-0c5a68c26ece")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R15")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "fd5be3c2-d4d5-4d8c-982f-b40be19e8cb8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R16")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "791c0370-2377-439b-9dee-abd4f2c90681")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R17")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "25193c1f-7d11-4d40-a7e2-b93c257f6e20")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R18")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "ae6ca3a8-d89a-498b-bea9-39bb2ef64cda")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R19")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "c610a5ca-4043-4441-996b-07977eb62505")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R23")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "01976d98-4fa6-49e8-8583-8077cce96ed4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R24")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "c9db1e3c-8cb3-460f-b93e-fa5a6832fee8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R25")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "c386f0d8-e2b6-46d6-81d1-9bf95074ca70")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R26")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "d61d9457-f6c2-43d0-b30b-050b96e4eb15")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R27")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "5bc2c314-c2e0-4c35-9033-76ecefb49212")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R28")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "691d6b60-3553-49c4-8ace-34407a2030a8")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R29")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "060877d1-5d2e-4405-87ac-913eb82730fe")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R30")
+			(value "47k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "8e6b7f22-a066-45e3-b107-a37b242c44df")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R31")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "fbd88dd4-700c-49ae-8da8-dfaaba32878a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R32")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "h_—_entrées_cnc__(r_pull-up_10kω_+_c_filtre_100nf).kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/H — Entrées CNC 8× PC817 (GND/3V3 + Pull-Up 47kΩ + Filtre 100nF)/")
+				(tstamps "/d083cd2a-2943-4058-8ffa-7b6c97ee178c/")
+			)
+			(tstamps "beef4336-0e8e-438f-b38f-3b7ceb1192d6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C5")
+			(value "100nF")
+			(footprint "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C")
+				(description "Unpolarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "68fcb9aa-f0c3-4210-bc23-e07839153a4e")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C6")
+			(value "1uF_50V")
+			(footprint "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm")
+			(fields
+				(field
+					(name "Footprint") "Capacitor_THT:CP_Radial_D5.0mm_P2.50mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "C_Polarized")
+				(description "Polarized capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "CP_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "1e32882e-9370-4fef-b1fe-0911cbe0b0dd")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D5")
+			(value "P6KE15CA")
+			(footprint "Diode_THT:D_DO-15_P12.70mm_Horizontal")
+			(description "Zener diode")
+			(fields
+				(field
+					(name "Footprint") "Diode_THT:D_DO-15_P12.70mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(libsource
+				(lib "Device")
+				(part "D_Zener")
+				(description "Zener diode")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "diode")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "TO-???* *_Diode_* *SingleDiode* D_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "016327d4-a92b-4f1a-860a-1cf468c3e9a4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J11")
+			(value "VFD_0_10V")
+			(footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x02")
+				(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "25746a10-3cef-41b9-ab8d-6834bf8edba1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R20")
+			(value "1k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "127971a5-69d5-41e8-8b19-688e06f7872d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R21")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "4f6f46bc-1552-4e5b-a92c-7346716cfb0b")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R22")
+			(value "20k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "0118af31-9f44-441f-bbcd-3ffa08d5f77a")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R33")
+			(value "100")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "3cede30f-3909-44b0-886b-19e2549d1556")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R55")
+			(value "10k")
+			(footprint "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+			(description "Pull-down securite reset STM32 (V1.1)")
+			(fields
+				(field
+					(name "Footprint") "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Pull-down securite reset STM32 (V1.1)")
+			)
+			(libsource
+				(lib "Device")
+				(part "R")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "528e475b-483b-51b5-91b5-20686326ada7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U4")
+			(value "LM358")
+			(footprint "Package_DIP:DIP-8_W7.62mm")
+			(fields
+				(field
+					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description")
+				)
+			)
+			(libsource
+				(lib "WeActStudio")
+				(part "LM358")
+				(description "Low-Power, Dual Operational Amplifiers, DIP-8")
+			)
+			(property
+				(name "Sheetname")
+				(value "J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)")
+			)
+			(property
+				(name "Sheetfile")
+				(value "j_—_options_ox_cnc.kicad_sch")
+			)
+			(sheetpath
+				(names "/J — Sortie Analogique Broche 0–10 V (LM358 + RC 1k/1µF)/")
+				(tstamps "/e78a0b32-8431-4876-b51f-508935cbb123/")
+			)
+			(tstamps "bb42cb0d-101a-4685-b97f-ea63a21467be")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "7")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "74xx")
+			(part "74LS245")
+			(description "Octal BUS Transceivers, 3-State outputs")
+			(docs "http://www.ti.com/lit/gpn/sn74LS245")
+			(footprints
+				(fp "DIP?20*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "74LS245")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/gpn/sn74LS245")
+				(field
+					(name "Description") "Octal BUS Transceivers, 3-State outputs")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "A->B")
+					(type "input")
+				)
+				(pin
+					(num "2")
+					(name "A0")
+					(type "tri_state")
+				)
+				(pin
+					(num "3")
+					(name "A1")
+					(type "tri_state")
+				)
+				(pin
+					(num "4")
+					(name "A2")
+					(type "tri_state")
+				)
+				(pin
+					(num "5")
+					(name "A3")
+					(type "tri_state")
+				)
+				(pin
+					(num "6")
+					(name "A4")
+					(type "tri_state")
+				)
+				(pin
+					(num "7")
+					(name "A5")
+					(type "tri_state")
+				)
+				(pin
+					(num "8")
+					(name "A6")
+					(type "tri_state")
+				)
+				(pin
+					(num "9")
+					(name "A7")
+					(type "tri_state")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "11")
+					(name "B7")
+					(type "tri_state")
+				)
+				(pin
+					(num "12")
+					(name "B6")
+					(type "tri_state")
+				)
+				(pin
+					(num "13")
+					(name "B5")
+					(type "tri_state")
+				)
+				(pin
+					(num "14")
+					(name "B4")
+					(type "tri_state")
+				)
+				(pin
+					(num "15")
+					(name "B3")
+					(type "tri_state")
+				)
+				(pin
+					(num "16")
+					(name "B2")
+					(type "tri_state")
+				)
+				(pin
+					(num "17")
+					(name "B1")
+					(type "tri_state")
+				)
+				(pin
+					(num "18")
+					(name "B0")
+					(type "tri_state")
+				)
+				(pin
+					(num "19")
+					(name "CE")
+					(type "input")
+				)
+				(pin
+					(num "20")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector")
+			(part "TestPoint")
+			(description "test point")
+			(footprints
+				(fp "Pin*")
+				(fp "Test*")
+			)
+			(fields
+				(field
+					(name "Reference") "TP")
+				(field
+					(name "Value") "TestPoint")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "test point")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x02")
+			(description "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x02")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x05_Odd_Even")
+			(description "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x05_Odd_Even")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_02x06_Odd_Even")
+			(description "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_2x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_02x06_Odd_Even")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, double row, 02x06, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "Pin_11")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "Pin_12")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C")
+			(description "Unpolarized capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Unpolarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "C_Polarized")
+			(description "Polarized capacitor")
+			(footprints
+				(fp "CP_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C_Polarized")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Polarized capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "D_Zener")
+			(description "Zener diode")
+			(footprints
+				(fp "TO-???*")
+				(fp "*_Diode_*")
+				(fp "*SingleDiode*")
+				(fp "D_*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "D_Zener")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Zener diode")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "LED")
+			(description "Light emitting diode")
+			(footprints
+				(fp "LED*")
+				(fp "LED_SMD:*")
+				(fp "LED_THT:*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "LED")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Light emitting diode")
+				(field
+					(name "Sim.Pins") "1=K 2=A")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "R")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Diode")
+			(part "1N5819")
+			(description "40V 1A Schottky Barrier Rectifier Diode, DO-41")
+			(docs "http://www.vishay.com/docs/88525/1n5817.pdf")
+			(footprints
+				(fp "D*DO?41*")
+			)
+			(fields
+				(field
+					(name "Reference") "D")
+				(field
+					(name "Value") "1N5819")
+				(field
+					(name "Footprint") "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal")
+				(field
+					(name "Datasheet") "http://www.vishay.com/docs/88525/1n5817.pdf")
+				(field
+					(name "Description") "40V 1A Schottky Barrier Rectifier Diode, DO-41")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "K")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "A")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "WeActStudio")
+			(part "LM358")
+			(description "Low-Power, Dual Operational Amplifiers, DIP-8")
+			(docs "http://www.ti.com/lit/ds/symlink/lm358.pdf")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "LM358")
+				(field
+					(name "Footprint") "Package_DIP:DIP-8_W7.62mm")
+				(field
+					(name "Datasheet") "http://www.ti.com/lit/ds/symlink/lm358.pdf")
+				(field
+					(name "Description") "Low-Power, Dual Operational Amplifiers, DIP-8")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "OUT1")
+					(type "output")
+				)
+				(pin
+					(num "2")
+					(name "IN1-")
+					(type "input")
+				)
+				(pin
+					(num "3")
+					(name "IN1+")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "IN2+")
+					(type "input")
+				)
+				(pin
+					(num "6")
+					(name "IN2-")
+					(type "input")
+				)
+				(pin
+					(num "7")
+					(name "OUT2")
+					(type "output")
+				)
+				(pin
+					(num "8")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "WeActStudio")
+			(part "WeActStudio_STM32H743")
+			(description "WeAct Mini STM32H743VIT6 — Brochage officiel IntLib (33.02mm)")
+			(docs "https://github.com/WeActStudio/WeActStudio.MiniSTM32H7xx")
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "STM32H743VIT6")
+				(field
+					(name "Footprint") "WeActStudio:WeActStudio_STM32H743_Mini_2x22")
+				(field
+					(name "Datasheet") "https://github.com/WeActStudio/WeActStudio.MiniSTM32H7xx")
+				(field
+					(name "Description") "WeAct Mini STM32H743VIT6 — Brochage officiel IntLib (33.02mm)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "PE3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "4")
+					(name "PE2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "5")
+					(name "PE5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "6")
+					(name "PE4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "7")
+					(name "VBAT")
+					(type "power_in")
+				)
+				(pin
+					(num "8")
+					(name "PE6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "9")
+					(name "NRST")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "PC13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "11")
+					(name "PC1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "12")
+					(name "PC0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "13")
+					(name "PC3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "14")
+					(name "PC2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "15")
+					(name "VREF+")
+					(type "power_in")
+				)
+				(pin
+					(num "16")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "17")
+					(name "PA1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "18")
+					(name "PA0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "19")
+					(name "PA3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "20")
+					(name "PA2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "21")
+					(name "PA5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "22")
+					(name "PA4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "23")
+					(name "PA7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "24")
+					(name "PA6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "25")
+					(name "PC5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "26")
+					(name "PC4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "27")
+					(name "PB1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "28")
+					(name "PB0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "29")
+					(name "PE7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "30")
+					(name "PB2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "31")
+					(name "PE9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "32")
+					(name "PE8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "33")
+					(name "PE11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "34")
+					(name "PE10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "35")
+					(name "PE13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "36")
+					(name "PE12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "37")
+					(name "PE15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "38")
+					(name "PE14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "39")
+					(name "PB11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "40")
+					(name "PB10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "41")
+					(name "+5V")
+					(type "power_in")
+				)
+				(pin
+					(num "42")
+					(name "+3V3")
+					(type "passive")
+				)
+				(pin
+					(num "43")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "44")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "45")
+					(name "PB12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "46")
+					(name "PB13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "47")
+					(name "PB14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "48")
+					(name "PB15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "49")
+					(name "PD8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "50")
+					(name "PD9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "51")
+					(name "PD10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "52")
+					(name "PD11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "53")
+					(name "PD12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "54")
+					(name "PD13")
+					(type "bidirectional")
+				)
+				(pin
+					(num "55")
+					(name "PD14")
+					(type "bidirectional")
+				)
+				(pin
+					(num "56")
+					(name "PD15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "57")
+					(name "PC6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "58")
+					(name "PC7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "59")
+					(name "PC8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "60")
+					(name "PC9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "61")
+					(name "PA8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "62")
+					(name "PA9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "63")
+					(name "PA10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "64")
+					(name "PA11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "65")
+					(name "PA12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "66")
+					(name "PA15")
+					(type "bidirectional")
+				)
+				(pin
+					(num "67")
+					(name "PC10")
+					(type "bidirectional")
+				)
+				(pin
+					(num "68")
+					(name "PC11")
+					(type "bidirectional")
+				)
+				(pin
+					(num "69")
+					(name "PC12")
+					(type "bidirectional")
+				)
+				(pin
+					(num "70")
+					(name "PD0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "71")
+					(name "PD1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "72")
+					(name "PD2")
+					(type "bidirectional")
+				)
+				(pin
+					(num "73")
+					(name "PD3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "74")
+					(name "PD4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "75")
+					(name "PD5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "76")
+					(name "PD6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "77")
+					(name "PD7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "78")
+					(name "PB3")
+					(type "bidirectional")
+				)
+				(pin
+					(num "79")
+					(name "PB4")
+					(type "bidirectional")
+				)
+				(pin
+					(num "80")
+					(name "PB5")
+					(type "bidirectional")
+				)
+				(pin
+					(num "81")
+					(name "PB6")
+					(type "bidirectional")
+				)
+				(pin
+					(num "82")
+					(name "PB7")
+					(type "bidirectional")
+				)
+				(pin
+					(num "83")
+					(name "PB8")
+					(type "bidirectional")
+				)
+				(pin
+					(num "84")
+					(name "PB9")
+					(type "bidirectional")
+				)
+				(pin
+					(num "85")
+					(name "PE0")
+					(type "bidirectional")
+				)
+				(pin
+					(num "86")
+					(name "PE1")
+					(type "bidirectional")
+				)
+				(pin
+					(num "87")
+					(name "+5V")
+					(type "power_in")
+				)
+				(pin
+					(num "88")
+					(name "GND")
+					(type "power_in")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "74xx")
+			(uri "${KICAD10_SYMBOL_DIR}/74xx.kicad_sym")
+		)
+		(library
+			(logical "Connector")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+		)
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+		(library
+			(logical "Diode")
+			(uri "${KICAD10_SYMBOL_DIR}/Diode.kicad_sym")
+		)
+		(library
+			(logical "WeActStudio")
+			(uri "${KIPRJMOD}/WeActStudio_STM32H743.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "C16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J16")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J16")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J17")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R30")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R49")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R50")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R51")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "41")
+				(pinfunction "+5V_41")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "87")
+				(pinfunction "+5V_87")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "A->B_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "20")
+				(pinfunction "VCC_20")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "1")
+				(pinfunction "A->B_1")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "20")
+				(pinfunction "VCC_20")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "3")
+			(name "+12V")
+			(class "Default")
+			(node
+				(ref "C17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D4")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "8")
+				(pinfunction "VCC_8")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "4")
+			(name "COOLANT_FLOOD")
+			(class "Default")
+			(node
+				(ref "R54")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "29")
+				(pinfunction "PE7_29")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "8")
+				(pinfunction "A6_8")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "5")
+			(name "COOLANT_FLOOD_5V")
+			(class "Default")
+			(node
+				(ref "R48")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "12")
+				(pinfunction "B6_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "6")
+			(name "CYCLE_START")
+			(class "Default")
+			(node
+				(ref "R32")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "37")
+				(pinfunction "PE15_37")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "7")
+			(name "ETH_CS")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "R13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "80")
+				(pinfunction "PB5_80")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "8")
+			(name "ETH_INT")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "70")
+				(pinfunction "PD0_70")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "9")
+			(name "ETH_RST")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "49")
+				(pinfunction "PD8_49")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "10")
+			(name "E_STOP_MCU")
+			(class "Default")
+			(node
+				(ref "J18")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "31")
+				(pinfunction "PE9_31")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "11")
+			(name "FEED_HOLD")
+			(class "Default")
+			(node
+				(ref "R31")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "32")
+				(pinfunction "PE8_32")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "12")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C13")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D2")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D3")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D5")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J16")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J16")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J17")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J18")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J5")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J6")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J7")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J8")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R21")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R5")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R52")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R53")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R54")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R55")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "GND_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "43")
+				(pinfunction "GND_43")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "44")
+				(pinfunction "GND_44")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "88")
+				(pinfunction "GND_88")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "19")
+				(pinfunction "CE_19")
+				(pintype "input")
+			)
+			(node
+				(ref "U3")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U3")
+				(pin "19")
+				(pinfunction "CE_19")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "4")
+				(pinfunction "GND_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U4")
+				(pin "5")
+				(pinfunction "IN2+_5")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(D1-A)")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(D2-A)")
+			(class "Default")
+			(node
+				(ref "D2")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(D4-A)")
+			(class "Default")
+			(node
+				(ref "D4")
+				(pin "2")
+				(pinfunction "A_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(J3-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R34")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(J3-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R35")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(J3-Pin_3)")
+			(class "Default")
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R36")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(J4-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R37")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(J4-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R38")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(J4-Pin_3)")
+			(class "Default")
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R39")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(J5-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R40")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(J5-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R41")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "Net-(J5-Pin_3)")
+			(class "Default")
+			(node
+				(ref "J5")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R42")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "25")
+			(name "Net-(J6-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R43")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "26")
+			(name "Net-(J6-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R44")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "27")
+			(name "Net-(J6-Pin_3)")
+			(class "Default")
+			(node
+				(ref "J6")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R45")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "28")
+			(name "Net-(J7-Pin_1)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R46")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "29")
+			(name "Net-(J7-Pin_2)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R47")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "30")
+			(name "Net-(J7-Pin_3)")
+			(class "Default")
+			(node
+				(ref "J7")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R48")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "31")
+			(name "Net-(J9-Pin_1)")
+			(class "Default")
+			(node
+				(ref "C7")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R14")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R23")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "32")
+			(name "Net-(J9-Pin_2)")
+			(class "Default")
+			(node
+				(ref "C8")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R15")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R24")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "33")
+			(name "Net-(J9-Pin_3)")
+			(class "Default")
+			(node
+				(ref "C9")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R16")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R25")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "34")
+			(name "Net-(J9-Pin_4)")
+			(class "Default")
+			(node
+				(ref "C10")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J9")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R17")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R26")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "35")
+			(name "Net-(J10-Pin_1)")
+			(class "Default")
+			(node
+				(ref "C11")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J10")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R18")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R27")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "36")
+			(name "Net-(J10-Pin_2)")
+			(class "Default")
+			(node
+				(ref "C12")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J10")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R19")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R28")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "37")
+			(name "Net-(J10-Pin_3)")
+			(class "Default")
+			(node
+				(ref "C13")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J10")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R29")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R31")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "38")
+			(name "Net-(J10-Pin_4)")
+			(class "Default")
+			(node
+				(ref "C14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J10")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R30")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R32")
+				(pin "2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "39")
+			(name "Net-(U3-A7)")
+			(class "Default")
+			(node
+				(ref "R12")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "9")
+				(pinfunction "A7_9")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "40")
+			(name "Net-(U4-IN1+)")
+			(class "Default")
+			(node
+				(ref "C6")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R20")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "3")
+				(pinfunction "IN1+_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "41")
+			(name "Net-(U4-IN1-)")
+			(class "Default")
+			(node
+				(ref "R21")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R22")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "2")
+				(pinfunction "IN1-_2")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "42")
+			(name "Net-(U4-IN2-)")
+			(class "Default")
+			(node
+				(ref "U4")
+				(pin "6")
+				(pinfunction "IN2-_6")
+				(pintype "input")
+			)
+			(node
+				(ref "U4")
+				(pin "7")
+				(pinfunction "OUT2_7")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "43")
+			(name "Net-(U4-OUT1)")
+			(class "Default")
+			(node
+				(ref "R22")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R33")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U4")
+				(pin "1")
+				(pinfunction "OUT1_1")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "44")
+			(name "PB1")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "11")
+				(pinfunction "Pin_11_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "27")
+				(pinfunction "PB1_27")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "45")
+			(name "PC0")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "12")
+				(pinfunction "Pin_12_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "PC0_12")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "46")
+			(name "PC1")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "PC1_11")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "47")
+			(name "PD9")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "50")
+				(pinfunction "PD9_50")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "48")
+			(name "PD10")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "51")
+				(pinfunction "PD10_51")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "49")
+			(name "PD14")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "55")
+				(pinfunction "PD14_55")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "50")
+			(name "PD15")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "56")
+				(pinfunction "PD15_56")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "51")
+			(name "PE4")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "PE4_6")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "52")
+			(name "PE5")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "PE5_5")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "53")
+			(name "PE6")
+			(class "Default")
+			(node
+				(ref "J17")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "PE6_8")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "54")
+			(name "SPI2_MISO")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "PC2_14")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "55")
+			(name "SPI2_MOSI")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "PC3_13")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "56")
+			(name "SPI2_SCK")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "40")
+				(pinfunction "PB10_40")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "57")
+			(name "SPINDLE_DIR")
+			(class "Default")
+			(node
+				(ref "R53")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "28")
+				(pinfunction "PB0_28")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "7")
+				(pinfunction "A5_7")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "58")
+			(name "SPINDLE_DIR_5V")
+			(class "Default")
+			(node
+				(ref "R47")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "13")
+				(pinfunction "B5_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "59")
+			(name "SPINDLE_EN")
+			(class "Default")
+			(node
+				(ref "R52")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "26")
+				(pinfunction "PC4_26")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "60")
+			(name "SPINDLE_EN_5V")
+			(class "Default")
+			(node
+				(ref "R46")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "14")
+				(pinfunction "B4_14")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "61")
+			(name "SPINDLE_PWM")
+			(class "Default")
+			(node
+				(ref "R20")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R55")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP6")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "61")
+				(pinfunction "PA8_61")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "62")
+			(name "VFD_0_10V")
+			(class "Default")
+			(node
+				(ref "D5")
+				(pin "1")
+				(pinfunction "K_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J11")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "R33")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP7")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "63")
+			(name "X_DIR_3V3")
+			(class "Default")
+			(node
+				(ref "R7")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "22")
+				(pinfunction "PA4_22")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "6")
+				(pinfunction "A4_6")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "64")
+			(name "X_DIR_5V")
+			(class "Default")
+			(node
+				(ref "R35")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "14")
+				(pinfunction "B4_14")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "65")
+			(name "X_ENA_3V3")
+			(class "Default")
+			(node
+				(ref "R11")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "86")
+				(pinfunction "PE1_86")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "2")
+				(pinfunction "A0_2")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "66")
+			(name "X_ENA_5V")
+			(class "Default")
+			(node
+				(ref "R36")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "18")
+				(pinfunction "B0_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "67")
+			(name "X_LIMIT_MCU")
+			(class "Default")
+			(node
+				(ref "R14")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "45")
+				(pinfunction "PB12_45")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "68")
+			(name "X_STEP_3V3")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "18")
+				(pinfunction "PA0_18")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "A0_2")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "69")
+			(name "X_STEP_5V")
+			(class "Default")
+			(node
+				(ref "R34")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "18")
+				(pinfunction "B0_18")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "70")
+			(name "Y1_DIR_3V3")
+			(class "Default")
+			(node
+				(ref "R8")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "21")
+				(pinfunction "PA5_21")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "7")
+				(pinfunction "A5_7")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "71")
+			(name "Y1_DIR_5V")
+			(class "Default")
+			(node
+				(ref "R38")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "13")
+				(pinfunction "B5_13")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "72")
+			(name "Y1_ENA_3V3")
+			(class "Default")
+			(node
+				(ref "R49")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "82")
+				(pinfunction "PB7_82")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "3")
+				(pinfunction "A1_3")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "73")
+			(name "Y1_ENA_5V")
+			(class "Default")
+			(node
+				(ref "R39")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "17")
+				(pinfunction "B1_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "74")
+			(name "Y1_LIMIT_MCU")
+			(class "Default")
+			(node
+				(ref "R15")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "46")
+				(pinfunction "PB13_46")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "75")
+			(name "Y1_STEP_3V3")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "17")
+				(pinfunction "PA1_17")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "A1_3")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "76")
+			(name "Y1_STEP_5V")
+			(class "Default")
+			(node
+				(ref "R37")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "17")
+				(pinfunction "B1_17")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "77")
+			(name "Y2_DIR_3V3")
+			(class "Default")
+			(node
+				(ref "R10")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "23")
+				(pinfunction "PA7_23")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "9")
+				(pinfunction "A7_9")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "78")
+			(name "Y2_DIR_5V")
+			(class "Default")
+			(node
+				(ref "R44")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "11")
+				(pinfunction "B7_11")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "79")
+			(name "Y2_ENA_3V3")
+			(class "Default")
+			(node
+				(ref "R51")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "58")
+				(pinfunction "PC7_58")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "5")
+				(pinfunction "A3_5")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "80")
+			(name "Y2_ENA_5V")
+			(class "Default")
+			(node
+				(ref "R45")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "15")
+				(pinfunction "B3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "81")
+			(name "Y2_LIMIT_MCU")
+			(class "Default")
+			(node
+				(ref "R17")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "48")
+				(pinfunction "PB15_48")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "82")
+			(name "Y2_STEP_3V3")
+			(class "Default")
+			(node
+				(ref "R6")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "19")
+				(pinfunction "PA3_19")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "5")
+				(pinfunction "A3_5")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "83")
+			(name "Y2_STEP_5V")
+			(class "Default")
+			(node
+				(ref "R43")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "15")
+				(pinfunction "B3_15")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "84")
+			(name "Z_DIR_3V3")
+			(class "Default")
+			(node
+				(ref "R9")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "24")
+				(pinfunction "PA6_24")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "8")
+				(pinfunction "A6_8")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "85")
+			(name "Z_DIR_5V")
+			(class "Default")
+			(node
+				(ref "R41")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "12")
+				(pinfunction "B6_12")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "86")
+			(name "Z_ENA_3V3")
+			(class "Default")
+			(node
+				(ref "R50")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "TP5")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "66")
+				(pinfunction "PA15_66")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U3")
+				(pin "4")
+				(pinfunction "A2_4")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "87")
+			(name "Z_ENA_5V")
+			(class "Default")
+			(node
+				(ref "R42")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U3")
+				(pin "16")
+				(pinfunction "B2_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "88")
+			(name "Z_LIMIT_MCU")
+			(class "Default")
+			(node
+				(ref "R16")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "47")
+				(pinfunction "PB14_47")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "89")
+			(name "Z_PROBE_MCU")
+			(class "Default")
+			(node
+				(ref "R18")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "25")
+				(pinfunction "PC5_25")
+				(pintype "bidirectional")
+			)
+		)
+		(net
+			(code "90")
+			(name "Z_STEP_3V3")
+			(class "Default")
+			(node
+				(ref "R5")
+				(pin "2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "20")
+				(pinfunction "PA2_20")
+				(pintype "bidirectional")
+			)
+			(node
+				(ref "U2")
+				(pin "4")
+				(pinfunction "A2_4")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "91")
+			(name "Z_STEP_5V")
+			(class "Default")
+			(node
+				(ref "R40")
+				(pin "1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "16")
+				(pinfunction "B2_16")
+				(pintype "tri_state")
+			)
+		)
+		(net
+			(code "92")
+			(name "unconnected-(J8-Pin_1-Pad1)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "93")
+			(name "unconnected-(J8-Pin_10-Pad10)")
+			(class "Default")
+			(node
+				(ref "J8")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "94")
+			(name "unconnected-(U1-+3V3-Pad1)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "+3V3_1")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "95")
+			(name "unconnected-(U1-+3V3-Pad42)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "42")
+				(pinfunction "+3V3_42")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "96")
+			(name "unconnected-(U1-NRST-Pad9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "NRST_9")
+				(pintype "input+no_connect")
+			)
+		)
+		(net
+			(code "97")
+			(name "unconnected-(U1-PA9-Pad62)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "62")
+				(pinfunction "PA9_62")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "98")
+			(name "unconnected-(U1-PA10-Pad63)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "63")
+				(pinfunction "PA10_63")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "99")
+			(name "unconnected-(U1-PA11-Pad64)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "64")
+				(pinfunction "PA11_64")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "100")
+			(name "unconnected-(U1-PA12-Pad65)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "65")
+				(pinfunction "PA12_65")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "101")
+			(name "unconnected-(U1-PB2-Pad30)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "30")
+				(pinfunction "PB2_30")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "102")
+			(name "unconnected-(U1-PB3-Pad78)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "78")
+				(pinfunction "PB3_78")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "103")
+			(name "unconnected-(U1-PB4-Pad79)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "79")
+				(pinfunction "PB4_79")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "104")
+			(name "unconnected-(U1-PB6-Pad81)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "81")
+				(pinfunction "PB6_81")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "105")
+			(name "unconnected-(U1-PB8-Pad83)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "83")
+				(pinfunction "PB8_83")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "106")
+			(name "unconnected-(U1-PB9-Pad84)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "84")
+				(pinfunction "PB9_84")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "107")
+			(name "unconnected-(U1-PB11-Pad39)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "39")
+				(pinfunction "PB11_39")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "108")
+			(name "unconnected-(U1-PC6-Pad57)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "57")
+				(pinfunction "PC6_57")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "109")
+			(name "unconnected-(U1-PC8-Pad59)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "59")
+				(pinfunction "PC8_59")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "110")
+			(name "unconnected-(U1-PC9-Pad60)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "60")
+				(pinfunction "PC9_60")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "111")
+			(name "unconnected-(U1-PC10-Pad67)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "67")
+				(pinfunction "PC10_67")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "112")
+			(name "unconnected-(U1-PC11-Pad68)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "68")
+				(pinfunction "PC11_68")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "113")
+			(name "unconnected-(U1-PC12-Pad69)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "69")
+				(pinfunction "PC12_69")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "114")
+			(name "unconnected-(U1-PC13-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "PC13_10")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "115")
+			(name "unconnected-(U1-PD1-Pad71)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "71")
+				(pinfunction "PD1_71")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "116")
+			(name "unconnected-(U1-PD2-Pad72)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "72")
+				(pinfunction "PD2_72")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "117")
+			(name "unconnected-(U1-PD3-Pad73)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "73")
+				(pinfunction "PD3_73")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "118")
+			(name "unconnected-(U1-PD4-Pad74)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "74")
+				(pinfunction "PD4_74")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "119")
+			(name "unconnected-(U1-PD5-Pad75)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "75")
+				(pinfunction "PD5_75")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "120")
+			(name "unconnected-(U1-PD6-Pad76)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "76")
+				(pinfunction "PD6_76")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "121")
+			(name "unconnected-(U1-PD7-Pad77)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "77")
+				(pinfunction "PD7_77")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "122")
+			(name "unconnected-(U1-PD11-Pad52)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "52")
+				(pinfunction "PD11_52")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "123")
+			(name "unconnected-(U1-PD12-Pad53)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "53")
+				(pinfunction "PD12_53")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "124")
+			(name "unconnected-(U1-PD13-Pad54)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "54")
+				(pinfunction "PD13_54")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "125")
+			(name "unconnected-(U1-PE0-Pad85)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "85")
+				(pinfunction "PE0_85")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "126")
+			(name "unconnected-(U1-PE2-Pad4)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "PE2_4")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "127")
+			(name "unconnected-(U1-PE3-Pad3)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "PE3_3")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "128")
+			(name "unconnected-(U1-PE10-Pad34)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "34")
+				(pinfunction "PE10_34")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "129")
+			(name "unconnected-(U1-PE11-Pad33)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "33")
+				(pinfunction "PE11_33")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "130")
+			(name "unconnected-(U1-PE12-Pad36)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "36")
+				(pinfunction "PE12_36")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "131")
+			(name "unconnected-(U1-PE13-Pad35)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "35")
+				(pinfunction "PE13_35")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "132")
+			(name "unconnected-(U1-PE14-Pad38)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "38")
+				(pinfunction "PE14_38")
+				(pintype "bidirectional+no_connect")
+			)
+		)
+		(net
+			(code "133")
+			(name "unconnected-(U1-VBAT-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "VBAT_7")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "134")
+			(name "unconnected-(U1-VREF+-Pad15)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "VREF+_15")
+				(pintype "power_in+no_connect")
+			)
+		)
+		(net
+			(code "135")
+			(name "unconnected-(U3-B7-Pad11)")
+			(class "Default")
+			(node
+				(ref "U3")
+				(pin "11")
+				(pinfunction "B7_11")
+				(pintype "tri_state+no_connect")
+			)
+		)
+	)
+)

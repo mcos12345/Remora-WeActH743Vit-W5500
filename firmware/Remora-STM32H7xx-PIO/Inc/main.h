@@ -52,6 +52,9 @@ extern "C" {
 /* Exported functions prototypes ---------------------------------------------*/
 void Error_Handler(void);
 void MX_SPI1_Init(void);
+void Remora_ForceSafeOutputs(void);
+void Remora_Watchdog_Start(void);
+void Remora_Watchdog_Feed(void);
 
 /* USER CODE BEGIN EFP */
 

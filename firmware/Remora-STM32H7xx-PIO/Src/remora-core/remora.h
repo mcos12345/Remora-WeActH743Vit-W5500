@@ -57,6 +57,8 @@ private:
 
     bool threadsRunning = false;
 
+    static volatile bool machineRunning;
+
     void updateHeader();
     void transitionToState(State);
 	void printStateEntry(State);
@@ -85,6 +87,8 @@ public:
     uint32_t getServoFreq(void) { return servoFreq; /* return servoThread->getFrequency(); */}    
     void setStatus(uint8_t status) { remoraStatus = status; }
     uint8_t getStatus() { return remoraStatus; }
+
+    static bool isMachineRunning() { return machineRunning; }
 
     volatile txData_t* getTxData() { return &txData; }
     volatile rxData_t* getRxData() { return &rxData; }

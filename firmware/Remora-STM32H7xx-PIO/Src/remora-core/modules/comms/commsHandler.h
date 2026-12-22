@@ -10,9 +10,9 @@
 class CommsHandler : public Module {
 private:
 	std::unique_ptr<CommsInterface> interface;
-	bool data;
-	uint8_t noDataCount;
-	bool status;
+	volatile bool data;
+	volatile uint8_t noDataCount;
+	volatile bool status;
 
 public:
 	CommsHandler();

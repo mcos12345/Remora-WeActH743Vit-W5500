@@ -142,6 +142,7 @@ void STM32H7_EthComms::init(void)
     rstPin = new Pin(rstPortAndPin, OUTPUT);
     rstPin->set(true);
 
+    /* W5500 INT pin configured as input pull-up (reserved for future EXTI mode; polling active) */
     if (!intPortAndPin.empty()) {
         intPin = new Pin(intPortAndPin, INPUT, PULLUP);
     }
@@ -186,10 +187,25 @@ void STM32H7_EthComms::tasks(void)
 #endif
 }
 
+static inline bool waitSpiReadyWithTimeout(SPI_HandleTypeDef* hspi, uint32_t timeoutMs)
+{
+    uint32_t start = DWT->CYCCNT;
+    uint32_t limit = (SystemCoreClock / 1000UL) * timeoutMs;
+    while (HAL_SPI_GetState(hspi) != HAL_SPI_STATE_READY) {
+        if ((uint32_t)(DWT->CYCCNT - start) >= limit) {
+            HAL_SPI_Abort(hspi);
+            return false;
+        }
+    }
+    return true;
+}
+
 uint8_t STM32H7_EthComms::spiTransferByte(uint8_t txByte)
 {
     SPI_TypeDef* spi = spiHandle.Instance;
-    while (HAL_SPI_GetState(&spiHandle) != HAL_SPI_STATE_READY) {}
+    if (!waitSpiReadyWithTimeout(&spiHandle, 5UL)) {
+        return 0xFFU;
+    }
 
     if (spi->CR1 & SPI_CR1_SPE) {
         CLEAR_BIT(spi->CR1, SPI_CR1_SPE);
@@ -204,10 +220,23 @@ uint8_t STM32H7_EthComms::spiTransferByte(uint8_t txByte)
     SET_BIT(spi->CR1, SPI_CR1_SPE);
     SET_BIT(spi->CR1, SPI_CR1_CSTART);
 
-    while ((spi->SR & SPI_SR_TXP) == 0UL) {}
+    const uint32_t timeoutCycles = (SystemCoreClock / 1000UL) * 2UL; /* 2 ms max for 1 SPI byte */
+    uint32_t start = DWT->CYCCNT;
+    while ((spi->SR & SPI_SR_TXP) == 0UL) {
+        if ((uint32_t)(DWT->CYCCNT - start) >= timeoutCycles) {
+            CLEAR_BIT(spi->CR1, SPI_CR1_SPE);
+            return 0xFFU;
+        }
+    }
     *(__IO uint8_t*)&spi->TXDR = txByte;
 
-    while ((spi->SR & SPI_SR_EOT) == 0UL) {}
+    start = DWT->CYCCNT;
+    while ((spi->SR & SPI_SR_EOT) == 0UL) {
+        if ((uint32_t)(DWT->CYCCNT - start) >= timeoutCycles) {
+            CLEAR_BIT(spi->CR1, SPI_CR1_SPE);
+            return 0xFFU;
+        }
+    }
     uint8_t rxByte = *(__IO uint8_t*)&spi->RXDR;
 
     spi->IFCR = SPI_IFCR_EOTC | SPI_IFCR_TXTFC;
@@ -236,11 +265,14 @@ void STM32H7_EthComms::DMA_write(uint8_t* data, uint16_t len)
         return;
     }
 
-    while (HAL_SPI_GetState(&spiHandle) != HAL_SPI_STATE_READY) {}
-    if (HAL_SPI_Transmit_DMA(&spiHandle, data, len) != HAL_OK) {
-        Error_Handler();
+    if (!waitSpiReadyWithTimeout(&spiHandle, 5UL)) {
+        return;
     }
-    while (HAL_SPI_GetState(&spiHandle) != HAL_SPI_STATE_READY) {}
+    if (HAL_SPI_Transmit_DMA(&spiHandle, data, len) != HAL_OK) {
+        HAL_SPI_Abort(&spiHandle);
+        return;
+    }
+    (void)waitSpiReadyWithTimeout(&spiHandle, 5UL);
 }
 
 void STM32H7_EthComms::DMA_read(uint8_t* data, uint16_t len)
@@ -253,11 +285,14 @@ void STM32H7_EthComms::DMA_read(uint8_t* data, uint16_t len)
         return;
     }
 
-    while (HAL_SPI_GetState(&spiHandle) != HAL_SPI_STATE_READY) {}
-    if (HAL_SPI_Receive_DMA(&spiHandle, data, len) != HAL_OK) {
-        Error_Handler();
+    if (!waitSpiReadyWithTimeout(&spiHandle, 5UL)) {
+        return;
     }
-    while (HAL_SPI_GetState(&spiHandle) != HAL_SPI_STATE_READY) {}
+    if (HAL_SPI_Receive_DMA(&spiHandle, data, len) != HAL_OK) {
+        HAL_SPI_Abort(&spiHandle);
+        return;
+    }
+    (void)waitSpiReadyWithTimeout(&spiHandle, 5UL);
 }
 
 void STM32H7_EthComms::flag_new_data(void)

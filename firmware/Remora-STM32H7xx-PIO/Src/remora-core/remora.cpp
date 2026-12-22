@@ -22,10 +22,15 @@
 #include "../irqHandlers.h"
 #include "interrupt/interrupt.h"
 #include "json/jsonConfigHandler.h"
+#include "main.h"
+#ifdef USE_USB_CDC
+#include "usb_cdc_log.h"
+#endif
 
 // unions for TX and RX data
 volatile txData_t txData;
 volatile rxData_t rxData;
+volatile bool Remora::machineRunning = false;
 
 Remora::Remora(std::shared_ptr<CommsHandler> commsHandler,
                std::unique_ptr<pruTimer> baseTimer,
@@ -82,6 +87,13 @@ void Remora::transitionToState(State newState)
         printStateEntry(newState);
         prevState = currentState;
         currentState = newState;
+        machineRunning = (newState == ST_RUNNING);
+        if (newState == ST_IDLE) {
+            Remora_Watchdog_Start();
+#ifdef USE_USB_CDC
+            USB_CDC_EndBootLog();
+#endif
+        }
     }
 }
 
@@ -154,12 +166,15 @@ void Remora::startThread(const std::unique_ptr<pruThread>& thread, const char* n
 
 void Remora::resetBuffer(volatile uint8_t* buffer, size_t size)
 {
+    __disable_irq();
     memset((void*)buffer, 0, size);
+    __enable_irq();
 }
 
 void Remora::run()
 {
     while (true) {
+        Remora_Watchdog_Feed();
         updateHeader();
 
         if (remoraStatus & 0x80) {
@@ -200,10 +215,13 @@ void Remora::run()
         if (JsonConfigHandler::new_flash_json)
         {
             printf("Checking new configuration file\n");
+            Remora_Watchdog_Feed();
             if (configHandler->json_check_length_and_CRC() > 0)
             {
                 printf("Moving new config file to Flash storage\n");
+                Remora_Watchdog_Feed();
                 configHandler->store_json_in_flash();
+                Remora_Watchdog_Feed();
 
                 // force a reset to load new JSON configuration
                 printf("Success. Forcing reboot now...\n");

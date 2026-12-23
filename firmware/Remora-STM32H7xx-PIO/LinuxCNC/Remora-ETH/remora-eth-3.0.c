@@ -653,7 +653,7 @@ static bool pru_transfer(int txSize, int rxSize)
     if (clampedUs > MAX_RECV_TIMEOUT_US) clampedUs = MAX_RECV_TIMEOUT_US;
     timeoutNs = (long long)clampedUs * 1000LL;
 
-    ret = send(udpSocket, txData.txBuffer, txSize, 0);
+    ret = send(udpSocket, txData.txBuffer, txSize, MSG_DONTWAIT);
     if (ret != txSize) {
         errCount++;
         if (errCount > 2) {
@@ -665,7 +665,7 @@ static bool pru_transfer(int txSize, int rxSize)
 
     t1 = rtapi_get_time();
     do {
-        ret = recv(udpSocket, rxData.rxBuffer, rxSize, 0);
+        ret = recv(udpSocket, rxData.rxBuffer, rxSize, MSG_DONTWAIT);
         if (ret == rxSize) {
             errCount = 0;
             return true;

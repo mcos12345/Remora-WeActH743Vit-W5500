@@ -8,14 +8,14 @@ loadrt [KINS]KINEMATICS
 loadrt [EMCMOT]EMCMOT base_period_nsec=[EMCMOT]BASE_PERIOD servo_period_nsec=[EMCMOT]SERVO_PERIOD num_joints=[KINS]JOINTS
 
 # Remora Ethernet realtime component (PRU base frequency = 40 kHz)
-loadrt remora-eth-3.0 PRU_base_freq=[PRU]BASE_FREQ
+loadrt remora-eth-3.0 PRU_base_freq=[PRU]BASE_FREQ recv_timeout_us=2000
 
 # E-Stop latch and 0-10V spindle scaling functions
 loadrt estop_latch
 loadrt and2 count=1
 loadrt scale count=1
 
-# Add realtime functions to servo-thread (500 Hz / 2 ms)
+# Add realtime functions to servo-thread (200 Hz / 5 ms)
 addf remora.read         servo-thread
 addf motion-command-handler servo-thread
 addf motion-controller   servo-thread
